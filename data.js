@@ -1,5 +1,5 @@
 window.SNEAKER_DATA = {
- "updatedAt": "2026-11-29 12:52",
+ "updatedAt": "2026-11-30 00:38",
  "sources": {
   "releases": "Sole Retriever (JSON-LD)",
   "news": [
@@ -30,6 +30,32 @@ window.SNEAKER_DATA = {
  "news": [
   {
    "id": 1,
+   "title": "Timberland x Aimé Leon Dore 推出以 C.F. Stead 斜紋壓花皮革重新演繹的 6-Inch Boot",
+   "source": "Hypebeast 中文",
+   "date": "2026-11-29",
+   "content": "摘要 Timberland 與 Aimé Leon Dore 迎來第 5 度合作，重塑經典的 6-Inch Waterproof Boot鞋面採用頂級防水 C.F. Stead 皮革，印有斜紋織物質感的壓紋與 Aimé Leon Dore 的專屬標誌 FW26 系列亦包含一款牛皮麂皮配合撞色皮革衣領的 Canvas Leather Barn Jacket 名稱： Aimé Leon Dore x Timberland 6-Inch Waterproof Boot配色： Black、WheatSKU： 待定建議售價： $260 美元發售日期： 現已發售購買連結： ALD、TimberlandTimberland 與 Aimé Leon Dore 在雙方第 5 度合作中，重新演繹了 Timberland 6-Inch Waterproof Boot。這是該紐約品牌首次為這款於 1973 年面世的經典工作靴進行重新設計。這款秋冬系列靴款提供「Wheat」和「Black」兩種配色，並同步推出一件聯乘麂皮工裝外套。Aimé Leon Dore 的設計改動主要集中在鞋面，採用源自 C.F. Stead 的高級防水皮革製成。皮革上壓印了模仿斜紋布料對角紋理的圖案，為這款熟悉的靴子增添了質感表面，同時不損其防風雨性能。鞋身上飾有定制壓花 Aimé Leon Dore 標誌，彰顯聯乘身份。在全新皮革之下，這款靴子保留了 6-Inch 鞋款數十年來所依賴的性能特點。TimberDry 防水薄膜可阻擋水分，400 克輕量保暖物料則能鎖住熱能。抗疲勞 EVA 緩震鞋墊為長時間行走在混凝土路面上提供舒適感。耐用的橡膠外底保留了 Timberland 標誌性的凸耳圖案，確保在潮濕的冬季街道上擁有良好抓地力。The Canvas Leather Barn Jacket 則令整個膠囊系列更為完整。這款外套由柔軟的牛皮麂皮製成，並配以對比色皮革衣領。前袋上壓印有聯乘皮革貼片，其他較小的品牌細節則貫穿整件衣物。Timberland x Aimé Leon Dore 系列現已於 ALD 及 Timberla",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F11%2Ftimberland-aime-leon-dore-fall-winter-fw-2026-collaboration-collection-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/11/timberland-aime-leon-dore-fall-winter-fw-2026-collaboration-collection-release-info",
+   "lang": "zh",
+   "relatedBrands": [
+    "TIMBERLAND"
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Nike Dunk Low「Christmas」最新配色採用亮面松綠漆皮包覆",
+   "source": "Hypebeast 中文",
+   "date": "2026-11-29",
+   "content": "名稱：Nike Dunk Low「Christmas」配色：Pine Green/White-Varsity Red型號：JF8010-302建議售價：$115 美元發售日期：2026 年 12 月 4 日發售點：NikeNike Dunk Low「Christmas」以松綠、白與學院紅為經典輪廓注入節慶氣息，並透過漆皮材質突顯其與一般雙色鞋款的不同之處。這對女裝專屬鞋款保留了 Peter Moore 於 1985 年的原版設計，但在材質上作出改變，將搶眼的亮面細節置於最顯眼的位置。漆皮無疑是此鞋款的最大亮點。每個覆面均以亮面的松綠色漆皮裁製而成，在光線下折射出 Dunk 常見的平滑或荔枝紋皮革所欠缺的光澤。將漆皮僅應用於覆面部分，能把反光效果保留在勾勒 Dunk 鞋身輪廓的裁片上，令這經典外型看起來比平常更加俐落。學院紅色則負責點綴細節。該色調覆蓋了 Swoosh 標誌、鞋帶與鞋跟拉環，並延伸至連接鞋身與底部的橡膠外底。紅色與綠色覆面互相映襯，卻不會爭奪視覺焦點，讓聖誕主題鮮明而不顯浮誇。餘下部分則由白色包辦。它填補了整個鞋面的底層，並向下延伸至中底，為綠色與紅色提供了一個中性的基調。這三種顏色分佈得相當均勻，讓鞋款既散發節日氣氛，又能維持 Dunk 一貫的純粹風格。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F11%2Fnike-dunk-low-christmas-2026-jf8010-302-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/11/nike-dunk-low-christmas-2026-jf8010-302-release-info",
+   "lang": "zh",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 3,
    "title": "Nike Mind 001 最新「Electric Green」配色將搶眼色彩藏於鞋底",
    "source": "Hypebeast 中文",
    "date": "2026-11-29",
@@ -42,7 +68,20 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 2,
+   "id": 4,
+   "title": "The Nike Dunk Low \"Christmas\" Wraps Up in Glossy Pine Green Patent",
+   "source": "Hypebeast",
+   "date": "2026-11-29",
+   "content": "Name: Nike Dunk Low \"Christmas\"Colorway: Pine Green/White-Varsity RedSKU: JF8010-302MSRP: $115 USDRelease Date: December 4, 2026Where to Buy: NikeThe Nike Dunk Low \"Christmas\" gives the classic silhouette a holiday makeover in Pine Green/White-Varsity Red, with patent leather setting it apart from the standard two-tone pairs. The women's-exclusive release keeps Peter Moore's 1985 design intact and changes the materials, putting the shine where you'll notice it first.The patent leather is what makes this pair. Every overlay is cut from glossy Pine Green patent, which catches the light in a way the Dunk's usual smooth or tumbled leathers don't. Using it only on the overlays keeps the reflective finish on the panels that define the Dunk's shape, so the familiar outline looks sharper than usual.Varsity Red handles the accents. The shade covers the Swooshes, laces and heel tabs, then repeats ",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F27%2Fnike-dunk-low-christmas-2026-jf8010-302-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/11/nike-dunk-low-christmas-2026-jf8010-302-release-info",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 5,
    "title": "The Nike Mind 001 \"Electric Green\" Hides Its Loudest Color Underfoot",
    "source": "Hypebeast",
    "date": "2026-11-29",
@@ -55,7 +94,20 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 3,
+   "id": 6,
+   "title": "The Grinch Isn't Ready for These Nike Dunks",
+   "source": "Highsnobiety",
+   "date": "2026-11-29",
+   "content": "Keep the holiday spirit loud and unapologetic with the Nike Dunk Low Christmas.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/nike-dunk-low-christmas/",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 7,
    "title": "Denim Tears 攜手 Timberland 推出聯乘 6-Inch Boot 及 Field Boot 鞋款",
    "source": "Hypebeast 中文",
    "date": "2026-11-28",
@@ -68,7 +120,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 4,
+   "id": 8,
    "title": "adidas Made a Beautiful Intrecciato Slip-on on Its Own",
    "source": "Highsnobiety",
    "date": "2026-11-28",
@@ -81,7 +133,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 5,
+   "id": 9,
    "title": "adidas' Most Stylish Military Sneaker Is Skate-able Now",
    "source": "Highsnobiety",
    "date": "2026-11-28",
@@ -94,7 +146,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 6,
+   "id": 10,
    "title": "Paisaboys' Mega-Textural Nike Skate Shoes Are Wildly Good",
    "source": "Highsnobiety",
    "date": "2026-11-28",
@@ -107,7 +159,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 7,
+   "id": 11,
    "title": "Nike Weaves Together Pretty Pink “Bottega” Jordans",
    "source": "Highsnobiety",
    "date": "2026-11-28",
@@ -121,7 +173,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 8,
+   "id": 12,
    "title": "New Balance’s Waterproof Skate Shoe Is Basically a Thrash-able Winter Boot",
    "source": "Highsnobiety",
    "date": "2026-11-28",
@@ -135,7 +187,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 9,
+   "id": 13,
    "title": "ASICS Made a Mutant Runner With a Chocolate Center",
    "source": "Highsnobiety",
    "date": "2026-11-28",
@@ -148,7 +200,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 10,
+   "id": 14,
    "title": "Martine Rose 攜手 Nike 推出融合正裝與田徑元素全新聯乘鞋款",
    "source": "Hypebeast 中文",
    "date": "2026-11-27",
@@ -161,7 +213,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 11,
+   "id": 15,
    "title": "Cactus Plant Flea Market x Nike Flea 1「Barley」官方照片釋出",
    "source": "Hypebeast 中文",
    "date": "2026-11-27",
@@ -174,7 +226,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 12,
+   "id": 16,
    "title": "JW Anderson 推出首款運動鞋 復古設計靈感注入 Anchor",
    "source": "Hypebeast 中文",
    "date": "2026-11-27",
@@ -185,7 +237,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 13,
+   "id": 17,
    "title": "BAPE STA 25 週年中國限定版採用黑色及裂紋銀細節",
    "source": "Hypebeast 中文",
    "date": "2026-11-27",
@@ -196,7 +248,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 14,
+   "id": 18,
    "title": "Martine Rose’s Latest Nike Is All Business, With a Little Track and Field",
    "source": "Hypebeast",
    "date": "2026-11-27",
@@ -209,7 +261,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 15,
+   "id": 19,
    "title": "FREE THE YOUTH Unveils Friends & Family Exclusive Air Jordan 16 Evoking the EVA Unit-01",
    "source": "Hypebeast",
    "date": "2026-11-27",
@@ -222,7 +274,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 16,
+   "id": 20,
    "title": "Official Images of the Cactus Plant Flea Market x Nike Flea 1 \"Barley\"",
    "source": "Hypebeast",
    "date": "2026-11-27",
@@ -235,7 +287,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 17,
+   "id": 21,
    "title": "JW Anderson Debuts Its First-Ever Sneaker With the Vintage-Inspired Anchor",
    "source": "Hypebeast",
    "date": "2026-11-27",
@@ -246,7 +298,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 18,
+   "id": 22,
    "title": "Salomon Launches Fall/Winter 2026 Holiday Capsule Featuring All-Weather Models",
    "source": "Hypebeast",
    "date": "2026-11-27",
@@ -259,7 +311,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 19,
+   "id": 23,
    "title": "Kith x UNITED ARROWS & SONS x New Balance Unveil the 990v3 Made in USA",
    "source": "Hypebeast",
    "date": "2026-11-27",
@@ -272,7 +324,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 20,
+   "id": 24,
    "title": "BAPE STA's 25th Anniversary China Exclusive Goes Black With Crackled Silver",
    "source": "Hypebeast",
    "date": "2026-11-27",
@@ -283,7 +335,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 21,
+   "id": 25,
    "title": "Ducks of a Feather and Nike SB Celebrate Oregon’s Legendary Traditions",
    "source": "Nice Kicks",
    "date": "2026-11-27",
@@ -296,7 +348,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 22,
+   "id": 26,
    "title": "Nike Mind 001 推出朱古力啡色獨立節點鞋底「Palomino」配色",
    "source": "Hypebeast 中文",
    "date": "2026-11-26",
@@ -309,7 +361,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 23,
+   "id": 27,
    "title": "Lil Uzi Vert 以幻彩紗線重塑 Vans Authentic 44 最新「Pink Cosmos」鞋款",
    "source": "Hypebeast 中文",
    "date": "2026-11-26",
@@ -322,7 +374,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 24,
+   "id": 28,
    "title": "Maison Kitsuné 攜手 Paraboot 推出 2026 秋冬聯乘 Chambord 經典鞋款",
    "source": "Hypebeast 中文",
    "date": "2026-11-26",
@@ -333,7 +385,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 25,
+   "id": 29,
    "title": "The Nike Mind 001 Sets Its Moving Nodes in Chocolate Brown for \"Palomino\"",
    "source": "Hypebeast",
    "date": "2026-11-26",
@@ -346,31 +398,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 26,
-   "title": "Lil Uzi Vert Weaves a Rainbow of Thread Into the Vans Authentic 44 \"Pink Cosmos\"",
-   "source": "Hypebeast",
-   "date": "2026-11-26",
-   "content": "Name: Lil Uzi Vert x Vans Authentic 44 “Pink Cosmos”Colorway: Pink/Multi-ColorSKU: VN0010WY3TDMSRP: TBCRelease Date: Holiday 2026Lil Uzi Vert's Vans Authentic 44 \"Pink Cosmos\" is reportedly set to close out the year, giving one of the label's most pared-back silhouettes a heavily textured finish. The pair arrives as the rapper steps back into the spotlight with new music, so his latest era comes with footwear to match.The upper is made from a dense weave of multicolored threads. So many shades are packed in that the surface reads as tactile rather than printed, and it changes depending on how close you look. Pink is the loudest of the bunch, and it doesn't stay in the weave. It runs onto the eyelets and wraps the ankle collar, so the colorway holds together from toe to heel.Branding is kept to a few deliberate touches, which leaves most of the work to the woven upper. Inside, the insole ",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F26%2FLil-Uzi-Vert-Vans-Authentic-44-Pink-Cosmos-VN0010WY3TD-Official-Images-0.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/11/lil-uzi-vert-vans-authentic-44-pink-cosmos-vn0010wy3td-official-images",
-   "lang": "en",
-   "relatedBrands": [
-    "VANS"
-   ]
-  },
-  {
-   "id": 27,
-   "title": "Maison Kitsuné and Paraboot Rework the Classic Chambord for Fall/Winter 2026",
-   "source": "Hypebeast",
-   "date": "2026-11-26",
-   "content": "Summary Maison Kitsuné and Paraboot reunite to reinterpret the classic Chambord derby.Glossy brown leather pairs with white contrast stitching and asymmetrical logo tabs.Priced at approx. $670 USD, it launches November 28 in limited quantities. Name: Maison Kitsuné x Paraboot “Chambord”Colorway: BrownSKU: TBCMSRP: ¥106,700 JPY (approx. $670 USD)Release Date: November 28Where to Buy: Maison KitsunéMaison Kitsuné and Paraboot have reunited for their second footwear collaboration. First previewed as part of Maison Kitsuné’s Fall/Winter 2026 collection, the release sees the duo reinterpret Paraboot’s signature Chambord derby, taking the French brand’s silhouette and reframing it through a casual preppy lens.Built around the Chambord’s rounded U-tip paneling, the shoe uses glossy brown leather rich with tonal shading. Crisp white stitching traces the contours and runs across the upper at a 45",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F26%2Fmaison-kitsun-x-paraboot-collab-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/11/maison-kitsune-paraboot-collab-release-info",
-   "lang": "en",
-   "relatedBrands": []
-  },
-  {
-   "id": 28,
+   "id": 30,
    "title": "LISA 於 F1 Las Vegas Grand Prix 率先著用 Nike Zoom Streak 3 全新「Black/Red」配色",
    "source": "Hypebeast 中文",
    "date": "2026-11-25",
@@ -380,32 +408,6 @@ window.SNEAKER_DATA = {
    "lang": "zh",
    "relatedBrands": [
     "NIKE"
-   ]
-  },
-  {
-   "id": 29,
-   "title": "Cactus Plant Flea Market x Nike Flea 1 最新「Cave Purple」官方照片釋出",
-   "source": "Hypebeast 中文",
-   "date": "2026-11-25",
-   "content": "鞋款名稱： Cactus Plant Flea Market x Nike Flea 1「Cave Purple」配色： Cave Purple/Dark Raisin-Purple Dynasty產品編號： IU5238-500建議售價： $180 美元發售日期： 2026 年 12 月Cactus Plant Flea Market 與 Nike 正式釋出 Flea 1「Cave Purple」的官方照片，其配色標示為 Cave Purple/Dark Raisin-Purple Dynasty。此配色讓鞋款由上至下皆以同色調的紫色包覆，並加入紋理豐富的鞋底，為整體帶來粗獷、彷彿未完成的視覺效果。麂皮材質構成大部分的鞋面，透過一系列幾何裁片將鞋身包覆於柔和的紫色之中。這些裁片展現了 Flea 1 的設計根源，明顯致敬 Dunk 與 Air Force 1，儘管 CPFM 巧妙地將整體輪廓與兩者區分開來。厚實的鞋領與巨大的鞋舌增加了腳踝周圍的份量，賦予鞋款厚重且充滿緩震感的輪廓。鞋底是整體結構中最與別不同的部分。深紫色的鞋底並非採用乾淨平滑的杯型外底，而是呈現出猶如乾涸泥土般粗糙、凹凸不平的表面，令鞋款一開箱便帶有舊化效果。它的色調也比鞋面稍深，避免了同色系設計顯得單調。鞋身後方保留了對比設計。鞋跟處點綴黑白色的陰陽標誌，成為唯一打破紫色主調的細節，而 CPFM 的品牌標誌則散佈於設計的其他部分。「Cave Purple」是雙方為假日季節準備的兩款 Flea 1 配色之一，另一款為「Barley」版本，而 LeBron James 早前亦在官方發布前被捕捉到穿上這對紫色版本。敬請設定提醒，緊貼 Hypebeast Drops 掌握最新發售情報。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F11%2FCactus-Plant-Flea-Market-cpfm-Nike-Flea-1-Cave-Purple-IU5238-500-Official-Images-0.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/11/cactus-plant-flea-market-cpfm-nike-flea-1-cave-purple-iu5238-500-official-images",
-   "lang": "zh",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 30,
-   "title": "Ronnie Fieg 與 ASICS 最新《Star Wars》聯乘鞋款注入 Darth Vader 元素",
-   "source": "Hypebeast 中文",
-   "date": "2026-11-24",
-   "content": "摘要 Ronnie Fieg 與 ASICS 重溫雙方於 2008 年發佈的「Black Patent」，正式推出以 Darth Vader 為靈感的 GEL-LYTE III Remastered。這款「Castlerock」配色採用磨砂革打孔設計、皮革覆層、紅色點綴及角色圖案鞋墊，並配備紀念鞋盒。鞋款售價為 $220 美元，將於 11 月 25 日透過 Kith 全球發售。 名稱： STAR WARS x Ronnie Fieg for ASICS GEL-LYTE III Remastered「Darth Vader」配色： CastlerockSKU： 1203B520-020建議零售價： $220 美元發售日期： 11 月 20 日（Kith London 率先發售），11 月 25 日（全球發售）發售點： KithRonnie Fieg 與 ASICS 再度合作，推出 GEL-LYTE III Remastered「Castlerock」配色，這款《Star Wars》官方聯乘之作從整個系列中的 Darth Vader 形象汲取靈感。此鞋款回顧了 Fieg 效力 David Z. 期間與 ASICS 共同設計的 2008 年「Black Patent」GEL-LYTE III，當年該版本因非官方地神似這位 Sith Lord 而為人熟知。這雙重塑版本忠於前作，將沖孔磨砂布底層與優質皮革覆面結合，並於鞋身兩側飾有標誌性的 Tiger Stripes。鞋眼與邊緣處點綴的紅色打破了深色調的沉悶，巧妙地呼應了 Vader 的經典配色，同時又不會過於像戲服。聯乘細節點綴了鞋款的內外設計。鞋跟處飾有 Fieg 與 ASICS 的聯乘標誌，側跟則保留了標準的 GEL-LYTE 字樣。鞋內配備印有 Darth Vader 插圖的鞋墊，並壓印了 Kith、ASICS 與《Star Wars》的三方品牌標誌。鞋款採用與 2008 年版本相同的鞋帶，並隨附獨特的紀念鞋盒。STAR WARS x Ronnie Fieg for ASICS GEL-LYTE III Remaster",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F11%2Fstar-wars-ronnie-fieg-asics-gel-lyte-iii-remastered-darth-vader-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/11/star-wars-ronnie-fieg-asics-gel-lyte-iii-remastered-darth-vader-1203b520-020-release-info",
-   "lang": "zh",
-   "relatedBrands": [
-    "ASICS"
    ]
   },
   {
