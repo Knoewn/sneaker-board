@@ -1,5 +1,5 @@
 window.SNEAKER_DATA = {
- "updatedAt": "2026-11-30 13:28",
+ "updatedAt": "2026-12-01 04:40",
  "sources": {
   "releases": "Sole Retriever (JSON-LD)",
   "news": [
@@ -18,17 +18,197 @@ window.SNEAKER_DATA = {
   "ADIDAS",
   "ASICS",
   "JORDAN",
-  "NEW BALANCE",
   "NIKE",
   "PUMA",
-  "SALOMON",
   "TIMBERLAND",
-  "VANS"
+  "UGG"
  ],
  "releases": [],
  "news": [
   {
    "id": 1,
+   "title": "Devin Booker 進入「壞孩子」名單，Nike Book 2「Christmas」官方照片釋出",
+   "source": "Hypebeast 中文",
+   "date": "2026-11-30",
+   "content": "摘要 Nike Basketball 正式發佈 Nike Book 2「Christmas」官方圖片，將 Devin Booker 列入其 2026 節日系列的「Naughty」陣營此鞋款在傳統繫帶系統之上，採用光澤半透明的拉鏈罩面，並融和模糊漸變的 Black 與 Bright Crimson 配色這款節日限定新作提供男裝尺碼，預計於 2026 年 12 月登陸 Nike.com 及指定 Nike Basketball 零售商，售價為 $155 美元 名稱： Nike Book 2「Christmas」配色： Bright Crimson/Black-Electric GreenSKU： IO7943-600建議售價： $155 美元發售日期： 2026 年 12 月購買點： NikeNike 正式發表了 Nike Book 2「Christmas」，隨住 Nike Basketball 將 2026 年節日系列簽名鞋款分為兩組，Devin Booker 被編入「壞孩子（Naughty）」名單之中。官方圖片顯示，其設計手法與即將推出的 Nike Sabrina 4 相似，兩款鞋均採用拉鍊護罩覆蓋鞋面。Book 2 採用帶有光澤的半透明外殼包覆，在整個鞋面上呈現出黑色與鮮紅色交織的模糊效果。拉鍊位於正中央，拉開後展露隱藏在下方的傳統鞋帶系統。黑色的 Swoosh 標誌、同色中底以及鮮紅色橡膠外底奠定了大膽的配色基礎，而鞋舌上的金屬綠色「BOOK」標誌則帶來微妙的節日氣息。節日主題一直延續到鞋子內部，內側鞋舌標籤印有「Naughty」字樣，並以白色縫線劃掉。為了令整個季節性設計更加圓滿，Nike 為這對鞋配備了一個印有 Booker 標誌的金屬聖誕裝飾吊牌，以及一個印有特別版「Nike 12.25 Label」標誌的紅色索繩袋。Nike Book 2「Christmas」將於 2026 年 12 月發售。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F11%2Fnike-book-2-christmas-io7943-600-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/11/nike-book-2-christmas-io7943-600-release-info",
+   "lang": "zh",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Caitlin Clark 首款聖誕球鞋：Nike Caitlin 1「Christmas」正式曝光",
+   "source": "Hypebeast 中文",
+   "date": "2026-11-30",
+   "content": "摘要 Nike Basketball 將其 2026 年佳節系列劃分為紅色「Naughty」與綠色「Nice」兩大陣營，並將 Caitlin Clark 與 LeBron James、Kevin Durant 以及 Ja Morant 一起歸入綠色陣營作為 Clark 個人簽名鞋款的首款聖誕節配色，Caitlin 1 採用全「Electric Green」鞋面，搭配銀色中底及半透明綠色外底這款中性鞋型附贈微型飾物吊牌及紅色防塵袋，預計於 2026 年 12 月登場，售價為 $140 美元 名稱： Nike Caitlin 1「Christmas」配色： Electric Green/Bright Crimson-Black-Metallic SilverSKU： JA4289-300建議售價： $140 美元發售日期： 2026 年 12 月發售點： NikeNike 宣佈 Caitlin Clark 的 Nike Caitlin 1「Christmas」將加入其 2026 年假日系列。今年，Nike Basketball 並未為每位運動員設計專屬的節日主題，而是將其簽名球鞋陣容整合至統一的「Naughty」和「Nice」概念中——將球星們分為紅色與綠色陣營。Giannis Antetokounmpo、Sabrina Ionescu 和 Devin Booker 代表了紅色的「Naughty」陣容，而 Clark 則與 LeBron James、Kevin Durant 和 Ja Morant 一同登上了綠色的「Nice」名單。這是她個人簽名鞋款的首個聖誕版本，整個 Caitlin 1 鞋面皆採用了 Electric Green 配色。銀色細節點綴於中底，打破了明亮的色調，隨後在半透明外底再次回歸綠色。為完善節日氣氛，這雙鞋還配有微型聖誕裝飾吊牌。每套球鞋亦包含一個紅色防塵袋，上面印有指南針風格的圖案及特別的 Nike「12.25」品牌標誌。Nike Caitlin 1「Christmas」將於 2026 年 12 月發售。 Click here to view ful",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F11%2Fnike-caitlin-1-christmas-JA4289-300-official-look-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/11/nike-caitlin-1-christmas-ja4289-300-official-look-release-info",
+   "lang": "zh",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Nike 為 Kevin Durant 打造 KD 19 全新深色「Lightning Bolt」配色",
+   "source": "Hypebeast 中文",
+   "date": "2026-11-30",
+   "content": "摘要 Nike Basketball 正為 Kevin Durant 的第 19 代個人簽名鞋款推出暗色調的「Lightning Bolt」配色鞋款採用 Off-Noir 鞋面，佈滿綠色和白色閃電圖案，並搭配 Volt 色調點綴與半透明大底此鞋款提供男裝尺碼，預計將於 2026 年 12 月登場，售價為 $155 美元 名稱： Nike KD 19「Lightning Bolt」配色： Off-Noir/Treeline-Stadium Green-Life LimeSKU： IZ9936-001建議售價： $155 美元發售日期： 2026 年 12 月發售點： NikeNike 準備以 KD 19「Lightning Bolt」擴展 Kevin Durant 的第 19 代簽名鞋款陣容。繼早前於黑色星期五發售的白色「Lightning」版本後，這款於年末假期登場的深色版本對同一閃電主題帶來了更大膽的詮釋。在 Off-Noir 鞋面上，綠白相間的閃電紋理從前到後延伸，幾乎覆蓋了整個鞋身。與 11 月 27 日發售的版本相比，深色的背景使閃電圖案更加突出，賦予這雙鞋與眾不同的視覺特色。銳利的 Volt 熒光黃色細節點綴了充滿棱角的側邊面板，而前掌附近則飾有迷你 Swoosh 標誌。為保持整體設計的沉穩感，Nike 以黑色鞋帶、印有 KD 標誌的同色系鞋舌，以及半透明橡膠外底作結。Nike KD 19「Lightning Bolt」預計將於 2026 年 12 月正式發售。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F11%2Fnike-kd-19-lightning-bolt-IZ9936-001-first-look-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/11/nike-kd-19-lightning-bolt-iz9936-001-first-look-release-info",
+   "lang": "zh",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 4,
+   "title": "東京為題：atmos x ASICS 全新聯乘鞋款 GEL-TOKYO",
+   "source": "Hypebeast 中文",
+   "date": "2026-11-30",
+   "content": "鞋款名稱： atmos x ASICS GEL-TOKYO「From Harajuku to the World」配色： Black、Brown、Beige、Grey、Blue商品編號： 待定建議售價： 待定發售日期： 2026 年 12 月atmos 與 ASICS 再次攜手合作，帶來全新聯乘鞋型。這款命名為 GEL-TOKYO 的鞋款旨在向東京致敬，並以「From Harajuku to the World」為主題推出，紀念這間名所的 Harajuku 根源及其對全球街頭文化的持續影響。首發陣容採用麂皮鞋面打造，提供 Black、Brown、Beige、Grey 與 Blue 等 5 種配色選擇。鞋墊印有「From Harajuku to the World」字樣，直接呼應 atmos 的起源，而鞋款的完整外觀在官方發布前仍處於保密階段。atmos x ASICS GEL-TOKYO「From Harajuku to the World」系列預計於今年 12 月在日本透過 ASICS 官方網站、atmos 實體店鋪及 atmos 官方網站正式發售。官方售價、商品編號及具體發售日期預計將於稍後公布。 View this post on InstagramA post shared by atmos Japan Official (@atmos_japan) Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F11%2Fatmos-x-asics-gel-tokyo-from-harajuku-to-the-world-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/11/atmos-asics-gel-tokyo-from-harajuku-to-the-world-release-info",
+   "lang": "zh",
+   "relatedBrands": [
+    "ASICS"
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Nike Air Force 1 Low 最新配色「Cream Hairy Suede」從鞋頭至中底換上毛絨質感",
+   "source": "Hypebeast 中文",
+   "date": "2026-11-30",
+   "content": "名稱：Nike Air Force 1 Low「Cream Hairy Suede」配色：Cream II/Dark Smoke Grey-TawnySKU：JF0682-200建議售價：待定發售日期：2026 年假日季Nike Air Force 1 Low「Cream Hairy Suede」為這款經典籃球鞋型換上毛茸茸的冬裝。這款即將登場的新鞋幾乎整雙都使用了長毛材質，讓 AF1 熟悉的皮革佈局變成了一場柔軟、同色調的質感探索。大部分 AF1 的改造都止步於鞋面，但這次不同。這種長毛絨面革不僅延伸至裁片之外，更包覆了整個中底，因此這雙鞋從鞋領向下看就像是一體成型的毛絨單品。深色橡膠外底是唯一採用不同表面的部分，為柔軟的結構提供了堅實的基礎。這款配色運用這種單一材質來劃分鞋身。Dark Smoke Grey 包圍著奶油色鞋頭，沿著鞋帶孔延伸並包裹後跟，勾勒出這款鞋型最為人熟知的線條。奶油色絨面革填滿了側身裁片和 Swoosh 標誌，並與鞋舌相呼應，保持整體色調輕盈，同時以灰色突顯結構。這種材質明顯比平時更長、更蓬鬆。它的纖維比 11 月發布的 Air Jordan 11「Green Screen」更長，賦予這雙鞋一種更具拉絨感、幾乎像抓毛絨的質感。平常的細節依然隱藏在底下：鞋頭的打孔設計和 Nike Air 品牌標誌。設定提醒，前往 Hypebeast Drops 搶先了解即將發售的最新單品。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F11%2FNike-Air-Force-1-Low-Cream-Hairy-Suede-JF0682-200-Official-Images-1.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/11/nike-air-force-1-low-cream-hairy-suede-jf0682-200-official-images",
+   "lang": "zh",
+   "relatedBrands": [
+    "JORDAN",
+    "NIKE"
+   ]
+  },
+  {
+   "id": 6,
+   "title": "atmos x Merrell Moab 3 Synthetic GTX 最新「Foxtail Camo」聯乘鞋款正式登場",
+   "source": "Hypebeast 中文",
+   "date": "2026-11-30",
+   "content": "鞋款名稱： atmos x Merrell Moab 3 SYNTHETIC GTX®「Foxtail Camo」配色： 待定商品編號： 待定定價： ¥26,400 日圓（約 $165 美元）發售日期： 12 月 12 日發售地點： atmos Tokyoatmos 與 Merrell 迎來首度合作，以限量「Foxtail Camo」版本重新演繹經典登山鞋 Moab 3 Synthetic GTX。設計以融入自然同時在街頭脫穎而出為主題，將鞋款的合成鞋面披上柔和的大地色調，並覆蓋 Merrell 原創的植物圖案「Foxtail Camo」。這種極具臨場感的森林風印花為鞋面營造出豐富的質感效果，在崎嶇山徑與城市環境之間無縫過渡。在低調的大地色系之上，鞋底加入了引人注目的高能見度橙色點綴，為實用輪廓注入充滿活力的街頭氣息。這款聯乘鞋款配備防水透氣的 GORE-TEX® 薄膜，以及專為全地形提供可靠抓地力而設計的堅固 Vibram® 外底。為提升功能性，鞋款在鞋舌處巧妙地加入了隱藏式口袋，方便存放小型裝備或配件，展現出富有趣味的聯乘心思。atmos x Merrell Moab 3 Synthetic GTX®「Foxtail Camo」在日本獨家限量 500 雙，將於 2026 年 12 月 12 日透過指定 atmos 門市及 atmos 官方網站發售，並會率先進行網上抽籤。敬請設定提醒，並密切留意 Hypebeast Drops 的最新發售消息。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F11%2Fatmos-merrell-moab-3-synthetic-gore-tex-foxtail-camo-collaboration-release-info-0.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/11/atmos-merrell-moab-3-synthetic-gore-tex-foxtail-camo-collaboration-release-info",
+   "lang": "zh",
+   "relatedBrands": []
+  },
+  {
+   "id": 7,
+   "title": "Nike Air Rift 最新「Camo」配色正式登場",
+   "source": "Hypebeast 中文",
+   "date": "2026-11-30",
+   "content": "名稱： Nike Air Rift「Camo」配色： Hemp/Black/Olive Flak/Vivid OrangeSKU： IX5723-200建議售價： ¥12,100 JPY（約 $75 USD），待定（美國）發售日期： 現已發售（日本），待定（美國）購買連結： Nike Japan，NikeNike Air Rift「Camo」將分趾輪廓換上林地迷彩圖案，將軍事風格與鮮明的橙色點綴完美結合。這雙女裝款式官方命名為 Hemp/Black-Olive Flak-Vivid Orange，結合迷彩鞋面與大地色系，並加入了搶眼的細節。鞋面採用棕褐色梭織布料製成，印有橄欖綠、啡色及黑色的林地迷彩圖案。一塊純素色布料巧妙地中斷了圖案的延續，令迷彩不至於覆蓋全鞋，為繁複的表面增添對比層次。開口處的黑色飾邊則保持邊緣俐落乾淨。Air Rift 經典的綁帶系統以黑色呈現。織帶橫跨腳背並包覆後跟，賦予這雙低筒鞋如涼鞋般穩固的穿著體驗。靠近分趾處飾有 Vivid Orange 橙色 Swoosh 標誌，這也是鞋面上最為亮眼的部分，讓你輕鬆從一般迷彩鞋款中脫穎而出。內部同樣延續橙色主題。兩隻鞋墊皆以 Vivid Orange 點綴，但設計卻不對稱。一隻鞋墊印有黑色 Swoosh 標誌，另一隻則帶有「nikesport」字樣，只有在脫下鞋子時才能欣賞到這個隱藏細節。鞋底搭載雕塑感十足的奶油色中底，側邊帶有「AIR」字樣。下方搭配橡膠外底包覆至鞋頭，前腳掌底部加入小型圓滑凸紋，為這款平底設計提供額外抓地力。立即設定提醒，搶先掌握 Hypebeast Drops 的最新發售消息。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F11%2FNike-Air-Rift-Camo-IX5723-200-Official-Images-japan-release-info-0.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/11/nike-air-rift-camo-ix5723-200-official-images-japan-release-info",
+   "lang": "zh",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 8,
+   "title": "Official Images of the Nike Book 2 \"Christmas\" Place Devin Booker on the Naughty List",
+   "source": "Hypebeast",
+   "date": "2026-11-30",
+   "content": "Summary Nike Basketball has unveiled official images of the Nike Book 2 \"Christmas,\" placing Devin Booker on the \"Naughty\" side of its 2026 holiday collectionThe silhouette features a glossy, translucent zippered shroud in a blurred mix of Black and Bright Crimson over a traditional lacing systemAvailable in men's sizing, the festive release drops in December 2026 via Nike.com and select Nike Basketball retailers for $155 USD Name: Nike Book 2 \"Christmas\"Colorway: Bright Crimson/Black-Electric GreenSKU: IO7943-600MSRP: $155 USDRelease Date: December 2026Where to Buy: NikeNike has officially unveiled the Nike Book 2 \"Christmas,\" placing Devin Booker on the \"Naughty\" list as Nike Basketball splits its 2026 holiday collection into two distinct groups of signature shoes. Official imagery reveals a design approach similar to the upcoming Nike Sabrina 4, with both silhouettes utilizing a zippe",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F30%2Fnike-book-2-christmas-io7943-600-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/11/nike-book-2-christmas-io7943-600-release-info",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 9,
+   "title": "Caitlin Clark Joins Nike Basketball's \"Nice\" List With the Nike Caitlin 1 \"Christmas\"",
+   "source": "Hypebeast",
+   "date": "2026-11-30",
+   "content": "Summary Nike Basketball is dividing its 2026 holiday collection into red \"Naughty\" and green \"Nice\" rosters, placing Caitlin Clark on the green side alongside LeBron James, Kevin Durant, and Ja MorantMarking Clark's first Christmas release with her signature shoe, the Caitlin 1 features an all-Electric Green upper paired with a silver midsole and translucent green outsoleThe unisex silhouette comes packaged with a miniature ornament hangtag and a red dustbag, dropping in December 2026 for $140 USD Name: Nike Caitlin 1 \"Christmas\"Colorway: Electric Green/Bright Crimson-Black-Metallic SilverSKU: JA4289-300MSRP: $140 USDRelease Date: December 2026Where to Buy: NikeNike is bringing Caitlin Clark into its 2026 holiday lineup with the Nike Caitlin 1 \"Christmas.\" Rather than giving each athlete an individual holiday theme this year, Nike Basketball is uniting its signature roster under a cohesi",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F30%2Fnike-caitlin-1-christmas-JA4289-300-official-look-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/11/nike-caitlin-1-christmas-ja4289-300-official-look-release-info",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 10,
+   "title": "Nike Dresses Kevin Durant's KD 19 in a Dark \"Lightning Bolt\" Colorway",
+   "source": "Hypebeast",
+   "date": "2026-11-30",
+   "content": "Summary Nike Basketball is expanding Kevin Durant's 19th signature line with a darker \"Lightning Bolt\" colorwayThe silhouette pairs an Off-Noir upper covered in green and white lightning strikes with Volt accents and a semi-translucent outsoleAvailable in men's sizing, the sneaker is expected to drop in December 2026 for $155 USD Name: Nike KD 19 \"Lightning Bolt\"Colorway: Off-Noir/Treeline-Stadium Green-Life LimeSKU: IZ9936-001MSRP: $155 USDRelease Date: December 2026Where to Buy: NikeNike is set to expand Kevin Durant’s 19th signature lineup with the KD 19 \"Lightning Bolt.\" Following the white \"Lightning\" edition that dropped on Black Friday, this darker holiday iteration delivers a bolder take on the same electrifying theme.Across the Off-Noir upper, green and white lightning strikes stretch from front to back, covering nearly every inch of the silhouette. Compared to the November 27 r",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F30%2Fnike-kd-19-lightning-bolt-IZ9936-001-first-look-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/11/nike-kd-19-lightning-bolt-iz9936-001-first-look-release-info",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 11,
+   "title": "Tokyo Takes Center Stage on the New atmos and ASICS GEL-TOKYO",
+   "source": "Hypebeast",
+   "date": "2026-11-30",
+   "content": "Name: atmos x ASICS GEL-TOKYO “From Harajuku to the World”Colorway: Black, Brown, Beige, Grey, BlueSKU: TBCMSRP: TBCRelease Date: December 2026atmos and ASICS are joining forces once again, this time to debut an all-new footwear silhouette. Dubbed the GEL-TOKYO in tribute to Tokyo, the model launches under the banner “From Harajuku to the World,” honoring the boutique’s Harajuku roots and its ongoing influence across global street culture.Built with suede uppers, the debut lineup spans five colorways: Black, Brown, Beige, Grey, and Blue. Inside, the footbeds are stamped with “From Harajuku to the World” text, nodding directly to atmos’s origins, while full visuals of the shoe remain under wraps ahead of an official unveiling.The atmos x ASICS GEL-TOKYO “From Harajuku to the World” collection is slated to launch in Japan this December via the official ASICS online store, atmos brick-and-m",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F30%2Fatmos-x-asics-gel-tokyo-from-harajuku-to-the-world-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/11/atmos-asics-gel-tokyo-from-harajuku-to-the-world-release-info",
+   "lang": "en",
+   "relatedBrands": [
+    "ASICS"
+   ]
+  },
+  {
+   "id": 12,
+   "title": "Nike Air Force 1 Low \"Cream Hairy Suede\" Goes Fuzzy From Toe to Midsole",
+   "source": "Hypebeast",
+   "date": "2026-11-30",
+   "content": "Name: Nike Air Force 1 Low “Cream Hairy Suede”Colorway: Cream II/Dark Smoke Grey-TawnySKU: JF0682-200MSRP: TBCRelease Date: Holiday 2026The Nike Air Force 1 Low \"Cream Hairy Suede\" gives the classic court silhouette a fuzzy winter coat. The upcoming pair uses one shaggy material across almost the whole shoe, so the AF1's familiar leather layout becomes a soft, tonal study in texture.Most AF1 makeovers stop at the upper, but this one doesn't. The hairy suede extends past the paneling and wraps the midsole too, so the shoe reads as a single plush piece from the collar down. The dark rubber outsole is the only part with a different surface, and it gives the soft build a solid base.The colorway uses that one material to divide up the shoe. Dark Smoke Grey frames the cream toe box, runs along the lace holes and wraps the heel, outlining the silhouette's best-known lines. Cream suede fills the",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F30%2FNike-Air-Force-1-Low-Cream-Hairy-Suede-JF0682-200-Official-Images-1.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/11/nike-air-force-1-low-cream-hairy-suede-jf0682-200-official-images",
+   "lang": "en",
+   "relatedBrands": [
+    "JORDAN",
+    "NIKE"
+   ]
+  },
+  {
+   "id": 13,
+   "title": "atmos x Merrell Camouflage the Moab 3 Synthetic GTX in \"Foxtail Camo\"",
+   "source": "Hypebeast",
+   "date": "2026-11-30",
+   "content": "Name: atmos x Merrell Moab 3 SYNTHETIC GTX® “Foxtail Camo”Colorway: TBCSKU: TBCMSRP: ¥26,400 JPY (approx. $165 USD)Release Date: December 12Where to Buy: atmos Tokyoatmos and Merrell have teamed up for the first time, reworking the hiking staple Moab 3 Synthetic GTX in a limited \"Foxtail Camo\" edition.Guided by the theme of blending into nature while standing out on the streets, the design wraps the sneaker’s synthetic upper in an earthy, muted palette overlaid with Merrell’s original botanical “Foxtail Camo” pattern. This immersive, woodland-inspired print creates a rich textural effect across the upper, seamlessly transitioning from rugged trail environments to urban settings.Grounding the subdued earth tones, the sole unit introduces striking, high-visibility orange accents that inject a vibrant streetwear edge into the utilitarian profile. The collaborative silhouette comes fully equ",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F30%2Fatmos-merrell-moab-3-synthetic-gore-tex-foxtail-camo-collaboration-release-info-0.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/11/atmos-merrell-moab-3-synthetic-gore-tex-foxtail-camo-collaboration-release-info",
+   "lang": "en",
+   "relatedBrands": [
+    "UGG"
+   ]
+  },
+  {
+   "id": 14,
+   "title": "The Nike Air Rift \"Camo\" Splits Woodland Print With a Hit of Vivid Orange",
+   "source": "Hypebeast",
+   "date": "2026-11-30",
+   "content": "Name: Nike Air Rift “Camo”Colorway: Hemp/Black/Olive Flak/Vivid OrangeSKU: IX5723-200MSRP: ¥12,100 JPY (approx. $75 USD), TBC (US)Release Date: Available now (Japan), TBC (US)Where to Buy: Nike Japan, NikeThe Nike Air Rift \"Camo\" dresses the split-toe silhouette in woodland print, setting the military pattern against sharp orange accents. Officially named Hemp/Black-Olive Flak-Vivid Orange, the women’s pair combines a camo upper with earthy neutrals and a few high-visibility details.The upper is built on a tan woven textile printed with woodland camo in olive, brown and black. A plain tan fabric panel interrupts the pattern so the print doesn't cover the whole shoe, adding contrast to the busy surface. Black trim around the openings keeps the edges clean.The Air Rift's familiar strap system is rendered in black. Webbing straps cross the instep and wrap the heel, giving the low-profile sh",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F30%2FNike-Air-Rift-Camo-IX5723-200-Official-Images-japan-release-info-0.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/11/nike-air-rift-camo-ix5723-200-official-images-japan-release-info",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 15,
    "title": "JICHOI Reinterprets ASICS SportStyle's HYPERSYNC — Introducing a New Laceless Closure System",
    "source": "Hypebeast",
    "date": "2026-11-30",
@@ -41,7 +221,94 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 2,
+   "id": 16,
+   "title": "Inside the adidas EVO SL 2: What Changed, What Didn’t and Why",
+   "source": "Nice Kicks",
+   "date": "2026-11-30",
+   "content": "The adidas EVO SL is one of the most successful running shoes of all time and the three stripes is looking to continue its… The post Inside the adidas EVO SL 2: What Changed, What Didn’t and Why appeared first on Nice Kicks .",
+   "image": "https://www.nicekicks.com/files/2026/11/adidas-adizero-evo-sl-2-nardo-1.jpg",
+   "link": "https://www.nicekicks.com/adidas-adizero-evo-sl-2-everything-you-need-to-know/",
+   "lang": "en",
+   "relatedBrands": [
+    "ADIDAS"
+   ]
+  },
+  {
+   "id": 17,
+   "title": "adidas’ Military-Skate Shoe Crossover Is Crispy-Clean",
+   "source": "Highsnobiety",
+   "date": "2026-11-30",
+   "content": "adidas releases a BW Army ADV skate shoe in \"Cloud White,\" & it's almost too crisp for the skate park.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/adidas-bw-army-adv-cloud-white/",
+   "lang": "en",
+   "relatedBrands": [
+    "ADIDAS"
+   ]
+  },
+  {
+   "id": 18,
+   "title": "Your Next Holy Grail Might Be Hiding in Plain Sight",
+   "source": "Highsnobiety",
+   "date": "2026-11-30",
+   "content": "From rare sneaker collaborations to collectible streetwear and unexpected finds, take a look at some of the most interesting pieces available and coming soon.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/goat-cyber-week/",
+   "lang": "en",
+   "relatedBrands": []
+  },
+  {
+   "id": 19,
+   "title": "This ASICS Collab Turns a Technical Shoe Beautiful (Exclusive)",
+   "source": "Highsnobiety",
+   "date": "2026-11-30",
+   "content": "Highsnobiety can exclusively reveal the Studio Nicholson x ASICS HYPERSYNC, a new collaborative shoe that trades wrestling inspiration for leathery luxury.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/studio-nicholson-asics-hypersync/",
+   "lang": "en",
+   "relatedBrands": [
+    "ASICS"
+   ]
+  },
+  {
+   "id": 20,
+   "title": "All's Fair in the Cyber Monday Race for NikeSKIMS",
+   "source": "Highsnobiety",
+   "date": "2026-11-30",
+   "content": "NikeSKIMS' Cyber Monday sale is here. Shop the standout activewear and score your favorite leggings, sports bras, and essentials for less while the deals last.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/nikeskims-cyber-monday-sale-best-picks/",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 21,
+   "title": "Good Leather Is Always Worth Giving",
+   "source": "Highsnobiety",
+   "date": "2026-11-30",
+   "content": "Discover the best Dr. Martens gifts, from iconic boots and everyday shoes to leather bags and accessories worth wrapping this season.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/dr-martens-gift-guide/",
+   "lang": "en",
+   "relatedBrands": []
+  },
+  {
+   "id": 22,
+   "title": "Nike's Tasty “7-Eleven” Air Maxes Are Back in Business",
+   "source": "Highsnobiety",
+   "date": "2026-11-30",
+   "content": "Nike's Air Max 95 Big Bubble \"7-Eleven\" sneakers are back on the menu following the dismissal of the viral trademark lawsuit.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/nike-air-max-95-7-eleven-sneakers/",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 23,
    "title": "Timberland x Aimé Leon Dore 推出以 C.F. Stead 斜紋壓花皮革重新演繹的 6-Inch Boot",
    "source": "Hypebeast 中文",
    "date": "2026-11-29",
@@ -54,7 +321,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 3,
+   "id": 24,
    "title": "Nike Dunk Low「Christmas」最新配色採用亮面松綠漆皮包覆",
    "source": "Hypebeast 中文",
    "date": "2026-11-29",
@@ -67,7 +334,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 4,
+   "id": 25,
    "title": "Nike Mind 001 最新「Electric Green」配色將搶眼色彩藏於鞋底",
    "source": "Hypebeast 中文",
    "date": "2026-11-29",
@@ -80,7 +347,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 5,
+   "id": 26,
    "title": "The Nike Dunk Low \"Christmas\" Wraps Up in Glossy Pine Green Patent",
    "source": "Hypebeast",
    "date": "2026-11-29",
@@ -93,7 +360,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 6,
+   "id": 27,
    "title": "The Nike Mind 001 \"Electric Green\" Hides Its Loudest Color Underfoot",
    "source": "Hypebeast",
    "date": "2026-11-29",
@@ -106,72 +373,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 7,
-   "title": "Nike's Tasty “7-Eleven” Air Maxes Are Back in Business",
-   "source": "Highsnobiety",
-   "date": "2026-11-29",
-   "content": "Nike's Air Max 95 Big Bubble \"7-Eleven\" sneakers are back on the menu following the dismissal of the viral trademark lawsuit.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/nike-air-max-95-7-eleven-sneakers/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 8,
-   "title": "Thanks to Y-3, the Sleekest Stan Smith Dress Shoes Exist",
-   "source": "Highsnobiety",
-   "date": "2026-11-29",
-   "content": "Y-3's adidas Stan Smith SQ is basically a full-on dress sneaker complete with a heel, sleek leather uppers, & square-toes.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/adidas-y-3-stan-smith-sq/",
-   "lang": "en",
-   "relatedBrands": [
-    "ADIDAS"
-   ]
-  },
-  {
-   "id": 9,
-   "title": "adidas’ Military Sneaker Was Already Good. Now, It’s Flat-out Perfect",
-   "source": "Highsnobiety",
-   "date": "2026-11-29",
-   "content": "adidas releases a BW Army Lo Pro sneaker, an extra-luxe, thin-soled version of the stylish military trainer.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/adidas-bw-army-lo-pro/",
-   "lang": "en",
-   "relatedBrands": [
-    "ADIDAS"
-   ]
-  },
-  {
-   "id": 10,
-   "title": "Solefly’s Air Jordan \"Boxing\" Shoes Are Total Knockouts",
-   "source": "Highsnobiety",
-   "date": "2026-11-29",
-   "content": "SoleFly returns with an Air Jordan 5 sneaker collaboration featuring boxing-style details & vintage-style finishes.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/solefly-jordan-5/",
-   "lang": "en",
-   "relatedBrands": [
-    "JORDAN"
-   ]
-  },
-  {
-   "id": 11,
-   "title": "The Grinch Isn't Ready for These Nike Dunks",
-   "source": "Highsnobiety",
-   "date": "2026-11-29",
-   "content": "Keep the holiday spirit loud and unapologetic with the Nike Dunk Low Christmas.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/nike-dunk-low-christmas/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 12,
+   "id": 28,
    "title": "Denim Tears 攜手 Timberland 推出聯乘 6-Inch Boot 及 Field Boot 鞋款",
    "source": "Hypebeast 中文",
    "date": "2026-11-28",
@@ -184,20 +386,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 13,
-   "title": "adidas Made a Beautiful Intrecciato Slip-on on Its Own",
-   "source": "Highsnobiety",
-   "date": "2026-11-28",
-   "content": "adidas drops a Bottega-style Handball Slip-on Freizeit sneaker dressed in luxe woven leather.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/adidas-handball-slip-on-freizeit/",
-   "lang": "en",
-   "relatedBrands": [
-    "ADIDAS"
-   ]
-  },
-  {
-   "id": 14,
+   "id": 29,
    "title": "Martine Rose 攜手 Nike 推出融合正裝與田徑元素全新聯乘鞋款",
    "source": "Hypebeast 中文",
    "date": "2026-11-27",
@@ -210,129 +399,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 15,
-   "title": "Cactus Plant Flea Market x Nike Flea 1「Barley」官方照片釋出",
-   "source": "Hypebeast 中文",
-   "date": "2026-11-27",
-   "content": "名稱：Cactus Plant Flea Market x Nike Flea 1「Barley」配色：Barley/Desert Moss-Brown Basalt-SailSKU：IU5238-700建議售價：$180 美元發售日期：2026 年 12 月Cactus Plant Flea Market x Nike Flea 1「Barley」重回發售日程，讓這款在 2022 年未能上架的配色獲得再次發佈的機會。全新照片展現了這雙刻意採用超大廓形的 Flea 1，其 Barley/Desert Moss-Brown Basalt-Sail 配色的絎縫鞋面，進一步凸顯了該鞋款非主流的比例設計。鞋面承載了這雙鞋大部分的個性。Barley 色的絎縫裁片內填滿了厚實的襯墊，令鞋身呈現出如睡袋般臃腫柔軟的形狀，而非傳統波鞋。這種臃腫感加上超大的剪裁，解釋了為何 Flea 1 會成為 CPFM 與 Nike 合作系列中最奇特的型號之一。鞋底同樣別樹一幟。厚實不平整的鞋底並非安分地處於腳下，而是向上延伸包裹鞋面，模糊了中底與鞋身的界線。Desert Moss 與 Brown Basalt 貫穿鞋底及周圍飾邊，為溫暖的 Barley 底色增添了大地色調的對比。品牌標誌的設計也充滿不規則感。延續初代設計的超大 Sail 色 Swoosh 標誌成為鞋款的主要圖案，外側則飾有被裁切的 Swoosh。鞋領附近還有第三個較小的反向 Swoosh，進一步增添了整雙鞋的破格感。這些照片之所以重要，與這款配色的歷史有關。「Barley」版本原本因尺寸問題於 2022 年被取消發售，而同一合作系列的「Overgrown」版本則順利推出。由於照片來源並非 Nike 官方，因此在正式發佈前，最終細節仍有可能變動。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F11%2Fcactus-plant-flea-market-cpfm-nike-flea-1-barley-iu5238-700-official-images-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/11/cactus-plant-flea-market-cpfm-nike-flea-1-barley-iu5238-700-official-images",
-   "lang": "zh",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 16,
-   "title": "JW Anderson 推出首款運動鞋 復古設計靈感注入 Anchor",
-   "source": "Hypebeast 中文",
-   "date": "2026-11-27",
-   "content": "摘要 JW Anderson 首款波鞋 Anchor 吸取復古跑步鞋的比例靈感。鞋款於 Italy 製造，尼龍與麂皮鞋面注入船錨及 Run Rabbit 圖案。四款配色現已登陸 JW Anderson，售價為 $595 美元。 名稱： JW Anderson The Anchor 運動鞋配色： Blue、Tan、Off White、BrownSKU： SE0036LA0431600建議零售價： $595 美元發售日期： 11 月 26 日購買點： JW AndersonJW Anderson 推出品牌首款運動鞋 Anchor，為其服飾系列注入運動元素。Jonathan Anderson 從復古跑鞋的比例中汲取靈感，以人體工學的不對稱設計、舒適度、個性與細節為這款全新鞋履定調。鞋面設計結合了意大利製鞋工藝與經典運動風格。鞋款於意大利以尼龍及意大利小牛皮麂皮製成，顯眼處飾有品牌標誌性的船錨圖案（源自 Anderson 祖父的紋章），而 JW Anderson 壓花標誌則為鞋款增添低調細節。鞋底採用緩震結構及輕量 EVA 橡膠大底，帶來舒適體驗與靈活度。鞋帶上更加入玩味十足的 Run Rabbit 吊飾，這個圖案在品牌的成衣系列中亦時常出現。鞋款備有 Blue、Tan、Off White 及 Brown 四種配色，為平凡的跑鞋注入 JW Anderson 破格的視覺語言。Anchor 運動鞋現已於 JW Anderson 官方網站及實體門市發售，定價為 $595 美元。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F11%2Fjw-anderson-the-anchor-sneaker-se0036la0431600-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/11/jw-anderson-the-anchor-sneaker-se0036la0431600-release-info",
-   "lang": "zh",
-   "relatedBrands": []
-  },
-  {
-   "id": 17,
-   "title": "BAPE STA 25 週年中國限定版採用黑色及裂紋銀細節",
-   "source": "Hypebeast 中文",
-   "date": "2026-11-27",
-   "content": "名稱： A Bathing Ape BAPE STA 中國限定版配色： 黑、白SKU： 待定建議零售價： 待定發售日期： 11 月 28 日、12 月 5 日、12 月 18 日發售地點： BAPE GALLERY Shanghai、BAPE STORE 三里屯太古里、BAPE STORE 太古滙、BAPE STORE 太古里BAPE 慶祝其標誌性運動鞋誕生 25 週年，特別推出 BAPE STA 25 週年中國限定版，提供兩款單色選擇，各限量 250 對。兩者均以頂級小牛皮打造，分別為全黑及全白設計，讓週年紀念細節在簡潔的鞋面上更顯突出。最大的亮點在於 STA 圖案本身，採用了液態銀色澤並加上裂紋效果，打破了兩款配色原有的光潔皮革感。硬件亦有所升級：金屬鞋帶扣飾有「25」週年標誌，每對鞋舌背面更印有獨立編號，標示其在 250 對中的限量位置。資深擁躉或許會率先留意到外側的中底。BAPE 標誌中的「APE」字樣採用對比色調，直接致敬原版 BAPE STA 的經典設計。配搭裂紋銀細節，這項復古元素讓此限定版在致敬歷史檔案之餘，依然流露現代感。這款新舊交融的設計，非常適合一雙其故事多由聯乘企劃編織而成的經典鞋款。過去 25 年間，BAPE STA 成為了連繫音樂、藝術與運動的橋樑。它曾由 Daft Punk 及 Kanye West，以至 KAWS、KidSuper 和 Virgil Abloh 等設計師及藝術家重新演繹，更與 DC Comics 及 Marvel 等娛樂巨頭合作，每次合作都將這款鞋推向街頭文化的更深處。希望親身見證這段歷史的擁躉，可參觀於 2026 年 11 月 28 日至 12 月 31 日在 BAPE GALLERY Shanghai 舉行的 BAPE STA 25 週年展覽。該展覽將匯集超過 30 款從未在中國展出的珍藏 BAPE STA 鞋款，涵蓋了奠定其街頭文化經典地位的代表作。BAPE STA 25 週年中國限定版將於 2026 年 11 月 28 日在 BAPE GALLERY Shanghai 率先發售，隨後於 12 月 5 日登陸北京三里",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F11%2Fa-bathing-ape-bape-sta-25th-anniversary-china-exclusives-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/11/a-bathing-ape-bape-sta-25th-anniversary-china-exclusives-release-info",
-   "lang": "zh",
-   "relatedBrands": []
-  },
-  {
-   "id": 18,
-   "title": "Martine Rose’s Latest Nike Is All Business, With a Little Track and Field",
-   "source": "Hypebeast",
-   "date": "2026-11-27",
-   "content": "Summary Martine Rose’s latest Nike collaboration, the MR Trax SP, reimagines competitive track footwear as a low-profile women’s lifestyle sneaker.Reminiscent of Nike’s Skylon franchise, the silhouette features a pointed toe, intricately layered upper, and molded spike detailing underfoot.Previewed in two colorways, the Martine Rose x Nike MR Trax SP is expected to release in December 2026 for $200 USD. Martine Rose has made a habit of finding fashion potential in some of Nike’s less obvious performance silhouettes. She turned a Shox into something resembling a dress shoe, distorted the proportions of the Air Monarch, and now, with the forthcoming Nike MR Trax SP, the British designer is taking us to the track. Well, sort of.In a campaign shot by Roxy Lee, Rose’s latest Nike is worn by a cast of suited individuals sprinting through an office lobby. It’s a fitting introduction to a shoe t",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F27%2Fmartine-rose-nike-mr-trax-sp-release-date-00.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/11/martine-rose-nike-mr-trax-sp-release-date",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 19,
-   "title": "FREE THE YOUTH Unveils Friends & Family Exclusive Air Jordan 16 Evoking the EVA Unit-01",
-   "source": "Hypebeast",
-   "date": "2026-11-27",
-   "content": "Ghana-based creative collective FREE THE YOUTH has unveiled a Friends & Family exclusive model of the Air Jordan 16.The group drew attention earlier this year with the release of a metallic silver Air Jordan 16. The newly revealed model features a purple and green color scheme that brings to mind Evangelion Unit-01 from \"Neon Genesis Evangelion.\"The upper combines glossy purple patent leather with pebbled leather, accented by neon green mesh panels. The laces are adorned with orange dubraes. Additionally, the removable black pony hair shroud is set with three silver studs. A playful detail lies beneath the shroud: flipping it back reveals a blue and orange feather wing graphic.Currently, this model has been revealed strictly as a Friends & Family exclusive, and no information regarding a general release has been announced. Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2Ffree-the-youth-air-jordan-16-friesnds-family-model-release-info-ft.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/11/free-the-youth-air-jordan-16-friesnds-family-model-release-info",
-   "lang": "en",
-   "relatedBrands": [
-    "JORDAN"
-   ]
-  },
-  {
-   "id": 20,
-   "title": "Official Images of the Cactus Plant Flea Market x Nike Flea 1 \"Barley\"",
-   "source": "Hypebeast",
-   "date": "2026-11-27",
-   "content": "Name: Cactus Plant Flea Market x Nike Flea 1 “Barley”Colorway: Barley/Desert Moss-Brown Basalt-SailSKU: IU5238-700MSRP: $180 USDRelease Date: December 2026The Cactus Plant Flea Market x Nike Flea 1 \"Barley\" is back on the calendar, giving a colorway that never made it to shelves in 2022 a second shot at release. New photos show a deliberately oversized take on the Flea 1, with a quilted upper in Barley/Desert Moss-Brown Basalt-Sail that leans into the model's offbeat proportions.The upper carries most of the shoe's personality. Quilted panels in Barley are stuffed with enough padding to give the silhouette a swollen, cushy shape that's closer to a sleeping bag than a sneaker. That puffiness, together with the oversized cut, explains why the Flea 1 stands out as one of the stranger models in the CPFM and Nike catalog.The sole is just as unconventional. Instead of sitting neatly under the ",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F27%2Fcactus-plant-flea-market-cpfm-nike-flea-1-barley-iu5238-700-official-images-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/11/cactus-plant-flea-market-cpfm-nike-flea-1-barley-iu5238-700-official-images",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 21,
-   "title": "JW Anderson Debuts Its First-Ever Sneaker With the Vintage-Inspired Anchor",
-   "source": "Hypebeast",
-   "date": "2026-11-27",
-   "content": "Summary JW Anderson’s first sneaker, the Anchor, draws from vintage running proportions.Made in Italy, its nylon and suede upper pairs anchor and Run Rabbit motifs.Four colorways are available now via JW Anderson for $595 USD. Name: JW Anderson The Anchor SneakerColorway: Blue, Tan, Off White, BrownSKU: SE0036LA0431600MSRP: $595 USDRelease Date: November 26Where to Buy: JW AndersonJW Anderson introduces an athletic dimension to its wardrobe with the Anchor Sneaker, the label’s first-ever sneaker. Inspired by vintage running shoe proportions, Jonathan Anderson frames the new shoe around ergonomic asymmetry, comfort, character, and detail.Across the upper, Italian shoemaking meets classic sportswear. Made in Italy from nylon and Italian calf suede, the shoe prominently features the house’s signature anchor motif, taken from Anderson’s grandfather’s coat of arms, while a blind-embossed JW A",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F26%2Fjw-anderson-the-anchor-sneaker-se0036la0431600-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/11/jw-anderson-the-anchor-sneaker-se0036la0431600-release-info",
-   "lang": "en",
-   "relatedBrands": []
-  },
-  {
-   "id": 22,
-   "title": "Salomon Launches Fall/Winter 2026 Holiday Capsule Featuring All-Weather Models",
-   "source": "Hypebeast",
-   "date": "2026-11-27",
-   "content": "French outdoor brand Salomon has unveiled its all-weather holiday capsule, ALL-WEATHER HOLIDAY SEASON ESSENTIALS.The collection updates the brand's signature trail running shoes—the XT-6, XT-4 OG, and XT-WHISPER—by outfitting each model with GORE-TEX. Blending functionality cultivated in the great outdoors with urban design, the lineup is built to handle winter travel, city walks, and sudden weather changes.The XT-4 OG GTX resurrects an archival trail running shoe, remaining faithful to its original design. In addition to GORE-TEX waterproofing, a full-length Agile Chassis™ Skeleton provides stability, while a dual-density EVA midsole supports long walks. It comes in \"Spellbound / Maritime Blue / Maroon Banner\" and is priced at 34,100 yen (tax included).The XT-WHISPER GTX maintains a lightweight and agile feel while offering GORE-TEX waterproofing and breathability. Featuring enhanced du",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2Fsalomon-2026-autumn-winter-holiday-xt-6-relese-info-ft.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/11/salomon-2026-autumn-winter-holiday-xt-6-relese-info",
-   "lang": "en",
-   "relatedBrands": [
-    "SALOMON"
-   ]
-  },
-  {
-   "id": 23,
-   "title": "Kith x UNITED ARROWS & SONS x New Balance Unveil the 990v3 Made in USA",
-   "source": "Hypebeast",
-   "date": "2026-11-27",
-   "content": "Kith, UNITED ARROWS & SONS, and New Balance have announced a triple-collaboration 990v3 Made in USA. Celebrating Kith's 15th anniversary, this collection features two models: a reinterpretation of the iconic colorway introduced by UNITED ARROWS & SONS in 2008, and a new black-based version.This marks the third collaboration between Kith and UNITED ARROWS & SONS. Its origins trace back to the 997.5 Made in USA, released in 2008 by UNITED ARROWS & SONS' Beauty & Youth label. Featuring a gray suede base with purple and pink accents, this colorway is cited by Kith founder Ronnie Fieg as his \"favorite New Balance colorway ever.\" In 2018, a reimagined 997.5 Made in USA with this color scheme debuted, followed by a three-way 990v4 Made in USA in men's and kids' sizes in 2022. Now, coinciding with Kith's 15th anniversary, it is reborn as the 990v3 Made in USA.The first pair is \"Oyster Mushroom/L",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2Fkith-united-arrows-sons-new-balance-990v3-made-in-usa-release-info-ft.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/11/kith-united-arrows-sons-new-balance-990v3-made-in-usa-release-info",
-   "lang": "en",
-   "relatedBrands": [
-    "NEW BALANCE"
-   ]
-  },
-  {
-   "id": 24,
-   "title": "BAPE STA's 25th Anniversary China Exclusive Goes Black With Crackled Silver",
-   "source": "Hypebeast",
-   "date": "2026-11-27",
-   "content": "Name: A Bathing Ape BAPE STA China ExclusivesColorway: Black, WhiteSKU: TBCMSRP: TBCRelease Date: November 28, December 5, December 18Where to Buy: BAPE GALLERY Shanghai, BAPE STORE Sanlitun Taikoo Li, BAPE STORE Taikoo Hui, BAPE STORE Taikoo LiBAPE is celebrating 25 years of its signature sneaker with the BAPE STA 25th Anniversary China-Exclusive Edition, a pair of monochrome colorways limited to 250 pairs each. Both are cut from premium calf leather in either all-black or all-white, so the anniversary details stand out against the plain uppers.The biggest change is on the STA motif itself, which comes in liquid silver with a crackle effect that breaks up the clean leather on both colorways. The hardware is updated too: a metal lace lock carries a \"25\" anniversary logo, and a serial number printed on the back of each tongue shows where the pair sits in its 250-pair run.Longtime fans wil",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F26%2Fa-bathing-ape-bape-sta-25th-anniversary-china-exclusives-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/11/a-bathing-ape-bape-sta-25th-anniversary-china-exclusives-release-info",
-   "lang": "en",
-   "relatedBrands": []
-  },
-  {
-   "id": 25,
+   "id": 30,
    "title": "Ducks of a Feather and Nike SB Celebrate Oregon’s Legendary Traditions",
    "source": "Nice Kicks",
    "date": "2026-11-27",
@@ -345,57 +412,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 26,
-   "title": "Nike Mind 001 推出朱古力啡色獨立節點鞋底「Palomino」配色",
-   "source": "Hypebeast 中文",
-   "date": "2026-11-26",
-   "content": "名稱： Nike Mind 001「Palomino」配色： Palomino/Tar-Metallic PlatinumSKU： HQ4307-201建議零售價： $95 美元發售日期： 2027 年春季Nike Mind 001 最新配色「Palomino」即將為這款 Nike 旗下具備實驗性質的鞋型注入大地色調，以橄欖綠、啡色及金屬白金色點綴打造。根據初步消息，鞋款的設計焦點在於如何讓你與地面連繫，Nike 將設計理念建基於感受每個表面及意識到每一步。從側面看，橄欖綠佔據了大部分面積。它覆蓋了大部分的輪廓，並一直延伸到波浪形的鞋底邊緣，而鞋面上半部則以啡色調為主。淺啡色的打孔裁片從鞋領一直延伸至接近鞋頭位置，中央飾有一個細小的金屬銀色 Swoosh 標誌。另一個 Swoosh 標誌則直立於模製外殼外側，以更搶眼的姿態展現品牌特色。外底正是 Mind 001 獨特之處。22 個朱古力啡色的節點分佈於底部，每個節點都會隨著你的步伐獨立移動，因此鞋底會因應腳下的地形進行調整，而非像一塊僵硬的底板。這個設定正是 Nike 推廣此鞋款的核心，強調貼地感及更從容的步伐。Nike 亦在鞋內加入了充滿玩味的細節。左右腳的鞋墊設計並不對稱：一邊以白色字體印上「Nike Mind」，另一邊則印有「Mind Science Department」，呼應了這個系列背後的實驗室研究主題。設定提醒，緊貼 Hypebeast Drops 的最新發售資訊。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F11%2FNike-Mind-001-Palomino-HQ4307-201-Official-Images-0.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/11/nike-mind-001-palomino-hq4307-201-official-images",
-   "lang": "zh",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 27,
-   "title": "Lil Uzi Vert 以幻彩紗線重塑 Vans Authentic 44 最新「Pink Cosmos」鞋款",
-   "source": "Hypebeast 中文",
-   "date": "2026-11-26",
-   "content": "名稱：Lil Uzi Vert x Vans Authentic 44「Pink Cosmos」配色：Pink/Multi-ColorSKU：VN0010WY3TD建議售價：待定發售日期：2026 年假日季據悉 Lil Uzi Vert 聯乘 Vans 打造的 Authentic 44「Pink Cosmos」將於今年底壓軸登場，為這款極簡鞋型注入豐富的紋理質感。隨著這位饒舌歌手帶著全新音樂作品強勢回歸，是次推出的鞋款正好為他的全新企劃作完美點綴。鞋面採用多色紗線緊密編織而成，色彩層次豐富，視覺上呈現立體的觸感而非平面印花，近看細節更具變化。粉紅色無疑是當中最搶眼的色調，它不僅穿梭於編織紋理中，更延伸至鞋眼及包覆鞋領，令整雙鞋由鞋頭到鞋踭的色彩設計一氣呵成。品牌標誌刻意保持低調，讓編織鞋面成為焦點。鞋墊內印有 Vans 標誌，下方附上「By Lil Uzi Vert」字樣；鞋踭標籤上的另一個 Vans 標誌則為後跟設計完美作結。這種克制的設計恰好呼應這款向來以簡約見稱的鞋型。Authentic 的前身為 Style 44，是 Van Doren Rubber Company 於 1966 年在加州 Anaheim 創立時推出的帆布休閒鞋。後來因其抓地力強的窩夫大底而深受滑板愛好者追捧，至 2026 年便踏入誕生 60 週年。是次以編織及粉色主導的演繹，無疑大膽顛覆了該鞋款標誌性的素面帆布傳統。選用粉紅色絕非偶然。這顏色早已成為 Uzi 的個人標誌，最為人熟知的莫過於其 2023 年發行的專輯《Pink Tape》，而他的穿搭風格亦向來打破男女裝的界線。他與 Vans 的淵源可追溯至 2025 年 5 月，當時他為品牌 Premium Old Skool 企劃擔任代言人。今年較早時候，他更在網上預告更多聯乘設計，包括粉黑棋盤格 Slip-On 以及多款重新演繹的厚底 Lynzie 滑板鞋。相比那些奪目的設計，這次的 Authentic 絕對是最容易配搭的一款。設定提醒，緊貼 Hypebeast Drops 的最新發售消息。 Click here to view full ",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F11%2FLil-Uzi-Vert-Vans-Authentic-44-Pink-Cosmos-VN0010WY3TD-Official-Images-0.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/11/lil-uzi-vert-vans-authentic-44-pink-cosmos-vn0010wy3td-official-images",
-   "lang": "zh",
-   "relatedBrands": [
-    "VANS"
-   ]
-  },
-  {
-   "id": 28,
-   "title": "Maison Kitsuné 攜手 Paraboot 推出 2026 秋冬聯乘 Chambord 經典鞋款",
-   "source": "Hypebeast 中文",
-   "date": "2026-11-26",
-   "content": "摘要 Maison Kitsuné 與 Paraboot 再度合作，重新演繹經典的 Chambord 德比鞋。亮面啡色皮革搭配白色對比縫線以及不對稱標誌標籤。售價約為 $670 美元，將於 11 月 28 日限量發售。 名稱： Maison Kitsuné x Paraboot「Chambord」配色： 啡色SKU： 待定建議零售價： ¥106,700 日圓（約 $670 美元）發售日期： 11 月 28 日發售點： Maison KitsunéMaison Kitsuné 與 Paraboot 再度攜手，推出雙方第二次的鞋履聯乘企劃。此鞋款率先於 Maison Kitsuné 2026 秋冬系列中亮相，雙方聯手重塑 Paraboot 標誌性的 Chambord 德比鞋，將這個法國品牌的經典輪廓以休閒學院風格重新演繹。鞋款以 Chambord 圓潤的 U 型縫線鞋面為基礎，選用帶有深淺色調變化的光澤啡色皮革製成。鮮明的白色縫線勾勒出輪廓，並以 45 度角橫跨鞋面，在深色皮革的襯托下令鞋款的立體感更加鮮明。鞋款的亮點在於側面的細節：Paraboot 標誌性的綠色標籤以不對稱形式分佈於左右腳，右腳飾有製鞋商的標誌，而左腳則飾有 Maison Kitsuné 的狐狸圖案。這兩個品牌並未選擇顛覆傳統，而是著重於彰顯傳統工藝，讓鞋款能夠自然融入日常穿搭之中。此鞋款將限量發售，並於 11 月 28 日登陸 Maison Kitsuné 官方網店及日本指定門店。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F11%2Fmaison-kitsun-x-paraboot-collab-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/11/maison-kitsune-paraboot-collab-release-info",
-   "lang": "zh",
-   "relatedBrands": []
-  },
-  {
-   "id": 29,
-   "title": "LISA 於 F1 Las Vegas Grand Prix 率先著用 Nike Zoom Streak 3 全新「Black/Red」配色",
-   "source": "Hypebeast 中文",
-   "date": "2026-11-25",
-   "content": "摘要 LISA 現身 Formula 1 Las Vegas Grand Prix 車手巡遊活動，穿上未發售的 Nike Zoom Streak 3「Black/Red」黑紅配色球鞋這款於 2009 年首度面世的平底競速跑鞋，採用單片式網眼鞋面，配搭 Cushlon 中底與後跟 Zoom Air 緩震技術自 Nike 與 Formula 1 宣布達成長期全球合作夥伴關係以來，此亮相為首批公開場合之一 全球知名音樂人兼 Nike 品牌大使 LISA 近日現身 Formula 1 Las Vegas Grand Prix 車手巡遊時，穿上一雙尚未發布的 Nike Zoom Streak 3 全新「Black/Red」配色，讓這雙鞋款提早曝光。她與車手 Lewis Hamilton 和 Charles Leclerc 共同亮相，向大眾首次展示了這款預計於 2027 年春季推出的 Zoom Streak 3 系列新配色。Zoom Streak 3 專為競速而生，其結構也反映了這一點。一體成型的網眼鞋面將重量降至最低並減少了覆蓋層，而 Cushlon 中底則提供靈敏且低調的緩震效果。後跟的 Zoom Air 氣墊在不增加鞋款重量的情況下增加了衝擊保護，這種輕量與性能的平衡使該型號在 2009 年首次亮相後成為 Nike 運動員的最愛。這雙鞋的競賽紀錄也印證了其聲譽。在 2009 年至 2013 年間，Zoom Streak 3 是陪伴最多跑者衝過終點線的 Nike 競速跑鞋，使其成為品牌最成功的競速鞋款之一。現在，Nike 將它從檔案庫中重新帶回，並將這款低筒輪廓重新定位為日常運動鞋，而「Black/Red」配色則賦予其銳利、高對比度的外觀。這次曝光的場合是經過精心安排的。LISA 的亮相緊隨 Nike 與 Formula 1 宣布建立全球長期合作夥伴關係之後。在這項運動最高矚目的週末首度展示復刻競速鞋款，將 Nike 的跑步傳統與其新的賽車合作夥伴關係直接聯繫起來。Nike Zoom Streak 3 最新配色「Black/Red」預計於 2027 年春季發售，具體發售詳情有待",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F11%2FLISA-Wears-Unreleased-Nike-Zoom-Streak-3-f1-Vegas-0.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/11/lisa-wears-unreleased-nike-zoom-streak-3-f1-vegas",
-   "lang": "zh",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 30,
+   "id": 31,
    "title": "Nice Kicks Presents the Fourth Annual Sneaker of the Year (SOTY) Awards",
    "source": "Nice Kicks",
    "date": "2026-11-24",
@@ -406,7 +423,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 31,
+   "id": 32,
    "title": "Michael Jordan’s 4 Best Moments in the Air Jordan 4",
    "source": "Nice Kicks",
    "date": "2026-11-24",
@@ -419,7 +436,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 32,
+   "id": 33,
    "title": "No Marathon DNA: PUMA Unveils a Race Shoe Built Only for HYROX",
    "source": "Nice Kicks",
    "date": "2026-11-23",
@@ -432,7 +449,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 33,
+   "id": 34,
    "title": "Anthony Edwards and adidas Continue Their Signature Legacy With the AE 3",
    "source": "Nice Kicks",
    "date": "2026-11-16",
@@ -445,7 +462,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 34,
+   "id": 35,
    "title": "Devin Booker and Nike Turn the Page With the New Book 3",
    "source": "Nice Kicks",
    "date": "2026-11-16",
@@ -458,7 +475,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 35,
+   "id": 36,
    "title": "Fall Style Starts With adidas and the Essentials for Cooler Days",
    "source": "Nice Kicks",
    "date": "2026-11-10",
@@ -471,7 +488,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 36,
+   "id": 37,
    "title": "Michael Jordan’ 6 Best Moments in the Air Jordan 6",
    "source": "Nice Kicks",
    "date": "2026-11-06",
@@ -484,26 +501,13 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 37,
+   "id": 38,
    "title": "Tremaine Emory Brings a Piece of Canal Street to adidas Originals",
    "source": "Nice Kicks",
    "date": "2026-11-05",
    "content": "Denim Tears and adidas Originals kick off their multi-year partnership with fresh takes on the iconic Superstar 82 and Stan Smith 80. Led by… The post Tremaine Emory Brings a Piece of Canal Street to adidas Originals appeared first on Nice Kicks .",
    "image": "https://www.nicekicks.com/files/2026/11/unnamed-e1794408848594.png",
    "link": "https://www.nicekicks.com/tremaine-emory-brings-a-piece-of-canal-street-to-adidas-originals/",
-   "lang": "en",
-   "relatedBrands": [
-    "ADIDAS"
-   ]
-  },
-  {
-   "id": 38,
-   "title": "Eric “Shake” James and adidas Bring the Animal Kingdom to Life With the SNEEX “Wild Rivals” Pack",
-   "source": "Nice Kicks",
-   "date": "2026-11-04",
-   "content": "Milwaukee’s own Eric “Shake” James is once again teaming up with adidas for another collaboration that brings together storytelling, creativity, and community. Continuing their… The post Eric “Shake” James and adidas Bring the Animal Kingdom to Life With the SNEEX “Wild Rivals” Pack appeared first on Nice Kicks .",
-   "image": "https://www.nicekicks.com/files/2026/11/DSC08494-1-scaled-e1794351315291.jpg",
-   "link": "https://www.nicekicks.com/adidas-animal-kingdom-sneex-wild-rivals-pack/",
    "lang": "en",
    "relatedBrands": [
     "ADIDAS"
