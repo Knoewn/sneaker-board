@@ -1,5 +1,5 @@
 window.SNEAKER_DATA = {
- "updatedAt": "2026-12-01 21:24",
+ "updatedAt": "2026-12-03 03:28",
  "sources": {
   "releases": "Sole Retriever (JSON-LD)",
   "news": [
@@ -17,18 +17,175 @@ window.SNEAKER_DATA = {
  "brands": [
   "ADIDAS",
   "ASICS",
+  "CONVERSE",
   "JORDAN",
   "LOUIS VUITTON",
-  "NEW BALANCE",
   "NIKE",
   "PUMA",
-  "TIMBERLAND",
   "UGG"
  ],
  "releases": [],
  "news": [
   {
    "id": 1,
+   "title": "Dr. Martens 與 NEIGHBORHOOD 攜手重塑經典 Lowell Moc Toe 莫卡辛鞋",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-02",
+   "content": "摘要 Dr. Martens 與 NEIGHBORHOOD 再次攜手，以靈感源自檔案庫的 Lowell Moc Toe 鞋款為核心，展開全新聯乘篇章這款四孔鞋型採用優質麂皮鞋面、編織效果鞋頭、拉絲銀色最上層鞋孔，以及粗獷的煙燻色 BEN 大底，提升整體質感系列提供黑色與「Savannah Tan」沙色兩種配色，並配有雙品牌鞋墊，將透過 Dr. Martens 與 NEIGHBORHOOD 官方渠道於全球發售 Dr. Martens 與 NEIGHBORHOOD 再次攜手合作，帶來以 Lowell Moc Toe 鞋款為核心的全新聯乘篇章。是次合作立足於工藝、次文化真實性與講究細節的設計，由瀧澤伸介（Shinsuke Takizawa）主理的東京品牌重塑 Dr. Martens 典藏庫中的經典四孔鞋款。NEIGHBORHOOD 於 1994 年在裏原宿街頭創立，透過獨特的日系視角融合美國電單車文化、倫敦次文化與戶外機能元素。在最新發布的作品中，Lowell 採用優質麂皮製作，成為易於配搭的畫布。NEIGHBORHOOD 在鞋款上留下鮮明印記，引入編織效果的鞋面，彰顯品牌對材質與結構的熱忱。其他結構上的升級包括同色系鞋面縫線、加厚鞋領和拉絲銀色頂部鞋帶孔，並搭載堅固的煙燻色 BEN 外底。黑色麂皮配色延續 Dr. Martens 的標誌性沿條結構，並飾有相配的黑色沿條縫線；而 savannah 駝色麂皮版本則配搭該鞋履品牌經典的黃色沿條縫線。兩款設計均配備編織鞋帶及雙品牌標誌鞋墊。Dr. Martens x NEIGHBORHOOD Lowell Moc Toe 聯乘鞋款將於官方網站、指定 Dr. Martens 門店、指定 NEIGHBORHOOD 門店及全球指定 NEIGHBORHOOD 零售商發售。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fdr-martens-neighborhood-lowell-moc-toe-shoe-collaboration-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/dr-martens-neighborhood-lowell-moc-toe-shoe-collaboration-release-info",
+   "lang": "zh",
+   "relatedBrands": []
+  },
+  {
+   "id": 2,
+   "title": "Studio Nicholson 與 ASICS 再次攜手打造極簡風格 HYPERSYNC 運動鞋",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-02",
+   "content": "名稱： Studio Nicholson x ASICS HYPERSYNC配色： Black/Brown、Cream/Cream型號： 有待確定建議零售價： £195 英鎊（約 $254 美元）發售日期： 12 月 4 日購買點： Studio NicholsonStudio Nicholson 與 ASICS 第三度合作，帶來極簡且充滿工藝氣息的重新演繹版低調 HYPERSYNC 運動鞋。以 Studio Nicholson 堅持的布料為本理念及雙方對簡約美學的共同追求為基礎，此鞋款推出兩款低調同色系配色：「Black/Brown」與「Cream/Cream」。這款流線型鞋面的設計靈感源自 ASICS 復古田徑釘鞋，結合柔軟真皮、簡潔皮革鞋舌、俐落同色系覆面、實用縫線以及透氣的 Closed Russell 網眼底層。最引人注目的細節在於鞋側的皮革貼花，交織成精緻的網格圖案，勾勒出 ASICS 標誌性線條，並以傳統箱形縫線縫製，呈現同色系層次感。這種網格設計也呼應了雙方首次合作的特色。鞋底方面，改良版鞋墊與 ORTHOLITE 緩震技術帶來日常舒適感，AHARPLUS 外底則提升了耐用性；鞋跟更加入了脊狀後跟穩定片與同心圓紋路。Studio Nicholson x ASICS HYPERSYNC 聯乘運動鞋將於 2026 年 12 月 4 日透過 Studio Nicholson 專門店、官方網站及指定 Dover Street Market 門市全球發售，隨後於 12 月中旬在亞太地區廣泛上架。敬請設定提醒，並密切留意 Hypebeast Drops 掌握最新發售情報。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fstudio-nicholson-asics-hypersync-collaboration-black-brown-cream-cream-release-info-0.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/studio-nicholson-asics-hypersync-collaboration-black-brown-cream-cream-release-info",
+   "lang": "zh",
+   "relatedBrands": [
+    "ASICS"
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Slam Jam 與 Dr. Martens 重新演繹 OUTLIER 1490 及 1461 鞋款酒紅配色",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-02",
+   "content": "摘要 Slam Jam 與 Dr. Martens 正拓展雙方的 OUTLIER 合作企劃，推出酒紅色的 1490 Steel Toe 靴款及 1461 Steel Toe 鞋款靈感源自 Luca Benini 個人收藏的復古 Highlander Steel Toe 靴款，鞋款亮點包括側邊銀色字樣，以及隨着磨損顯現的隱藏「HI MOM」訊息形象照攜手 Mechatok 及 Armature Globale 於 Venice 的 Biennale Musica 拍攝，該系列將於 12 月 4 日透過 Slam Jam 和指定全球零售商發售 Slam Jam 與 Dr. Martens 為 OUTLIER 1490 鋼頭靴與 1461 鋼頭鞋帶來全新酒紅配色。繼去年首度推出純黑版本後，雙方透過 Slam Jam 的獨特視角，重新演繹這款深深紮根於 Dr. Martens 工人階級與次文化歷史的經典色調。OUTLIER 企劃的靈感最初源自 Luca Benini 個人珍藏中一款早已停產的復古 Highlander 鋼頭靴，將其標誌性的鋼頭設計與經典的 1490 及 1461 鞋型相互融合。這兩雙鞋款均保留了首次發佈時的標誌性細節，包括隨著日常穿著而逐漸顯露的玩味隱藏「HI MOM」字句、鞋舌上帶有傳統外框設計的 Slam Jam 標誌，以及鞋側的銀色「OUTLIER」字樣。這次的酒紅飾面與 1960 年原版 1460 靴款的櫻桃紅皮革一脈相承——該款靴子最初由英國工廠工人、郵政人員和警察著用，其後更成為光頭黨與龐克族的叛逆象徵，將這股地下文化血脈延續至今。為了展現全新版本，Slam Jam 於 Venice 的 Biennale Musica 拍攝宣傳企劃，邀請電子音樂人 Mechatok 參與演出，幕後則由跨領域工作室 Armature Globale 負責掌鏡。Slam Jam x Dr. Martens 聯乘 OUTLIER 1490 鋼頭靴與 1461 鋼頭鞋酒紅配色將於 12 月 4 日在所有 Slam Jam 專門店及全球指定零售商發售。 Click here ",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fslam-jam-dr-martens-outlier-1490-1461-silhouettes-burgundy-collaboration-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/slam-jam-dr-martens-outlier-1490-1461-silhouettes-burgundy-collaboration-release-info",
+   "lang": "zh",
+   "relatedBrands": []
+  },
+  {
+   "id": 4,
+   "title": "Vivobarefoot 推出全新《Dune: Part Three》聯乘鞋款 專為 Arrakis 沙漠而設",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-02",
+   "content": "名稱： Vivobarefoot x 《Dune: Part Three》 系列建議零售價： 160 美元至 280 美元發售日期： 12 月 1 日發售點： VivobarefootVivobarefoot 攜手 Warner Bros. Pictures 及 Legendary Entertainment 踏足 Arrakis 沙漠，推出全新合作企劃，以慶祝 Denis Villeneuve 執導的《Dune: Part Three》 上映。聯乘系列以「The Future is Always in Movement」企劃為主導，從 Fremen 族人與沙漠之間與生俱來的連結汲取靈感，為將於 12 月 18 日在北美洲上映的三部曲最終章預熱。系列主打作是帶有《Dune》品牌標誌的 Hero Desert Boot ESC，為一款極度限量的非賣品鞋款。該靴款匯聚了品牌在納米比亞與 Kalahari 沙漠的 San 族人超過十年的共同研究成果，將卓越的沙漠防護效能與自然的靈敏度結合。規格包括透氣排汗鞋面、6 毫米防刺穿皮革鞋墊、配備防沙彈性風箱式設計的超高鞋領，以及具備抓地力的 Michelin ESC 外底。此鞋款僅獨家贈予指定創作者、探險家及抽獎幸運兒，絕對是終極收藏之選。至於其他鞋迷，Vivobarefoot 公開發售的《Dune》靈感系列以 Arrakis 為視角重新演繹多款經典輪廓：包括 Tracker Forest ESC、Magna ESC、Gobi Boot II、Gobi II Sneaker Leather、Sensus Moc、Primus Lite Knit 以及 Primus trail obsidian。Vivobarefoot x 《Dune: Part Three》 聯乘系列現已於 Vivobarefoot 官方網站及全球指定門市接受預訂，售價由 160 美元至 280 美元不等。 View this post on InstagramA post shared by VIVOBAREFOOT (@vivobarefoot) Click ",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fvivobarefoot-x-dune-part-three-edit-collab-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/vivobarefoot-dune-part-three-edit-collab-release-info",
+   "lang": "zh",
+   "relatedBrands": []
+  },
+  {
+   "id": 5,
+   "title": "Nike .SWOOSH x《Tekken》以 King 為靈感打造全新 Air Max 1 Low Poly「Combo」聯乘鞋款",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-02",
+   "content": "摘要 Nike 旗下 .SWOOSH 部門正與《Tekken》合作推出兩款 Air Max 1 系列鞋款，並由面具摔跤手 King 主打Air Max 1 Low Poly「Combo」靈感汲取自 King 在 1997 年《Tekken 3》中的造型，融入像素化豹紋馬毛、藍色磨砂革以及具稜角線條的紅色 Swoosh該鞋款將連同配套服飾以男女通用的尺寸發售，預計於 2026 年 12 月 18 日經由 SNKRS 及指定零售商登場，售價為 $160 美元 鞋款名稱： Tekken x Nike Air Max 1 Low Poly「Combo」配色： Neutral Grey/French Blue-Chile Red款式編號： JA4289-300建議售價： $160 美元發售日期： 2026 年 12 月 18 日購買點： NikeNike 與 《Tekken》 將時光倒流至 1997 年，官方正式發表 Tekken x Nike Air Max 1 Low Poly「Combo」。此系列透過 Nike .SWOOSH 平台製作，以蒙面摔角手 King 作為這次兩款 Air Max 1 聯乘鞋款的設計焦點，藉此紀念他在這款經典格鬥遊戲不同時期的造型。鞋款設計呼應 King 在 《Tekken 3》 中的標誌性擂台戰衣，以米白色網眼材質作為基底，搭配深藍色磨砂皮覆蓋層，以及為配合 Low Poly（低像素）美學而設計的起角紅色 Swoosh。為直接向原版遊戲的低解像度畫面致敬，鞋身擋泥板與鞋領位置均採用像素化豹紋馬毛製成，鞋舌上的 Nike Air Max 字樣亦同樣換上像素化設計。鞋身各處同樣佈滿充滿懷舊色彩的彩蛋。Nike 將鞋跟處的標準標誌替換為紅色日文字體，並繡在黑色「AIR」字樣上方。在內部，鞋墊印有 King 及 Armor King 的圖案以及 《Tekken 3》 標誌，黑色橡膠外底則印有巨大的白色腳印圖案。每對波鞋均配備藍紅配色的聯乘鞋盒、定製包裝紙及具收藏價值的 King 卡片。除了鞋款之外，Nike 同步推出配套的 Nike Tech 外套與長褲",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Ftekken-nike-air-max-1-low-poly-combo-IW1290-001-official-look-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/tekken-nike-air-max-1-low-poly-combo-iw1290-001-official-look-release-info",
+   "lang": "zh",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 6,
+   "title": "Dr. Martens and NEIGHBORHOOD Rework the Archive-Inspired Lowell Moc Toe Shoe",
+   "source": "Hypebeast",
+   "date": "2026-12-02",
+   "content": "Summary Dr. Martens and NEIGHBORHOOD have reunited to present a new collaborative chapter centered on the archive-inspired Lowell Moc Toe shoeThe four-eye silhouette is elevated with premium suede uppers, weave-effect vamps, brushed silver top eyelets, and rugged smoke BEN outsolesOffered in black and savannah tan colorways with dual-branded sock liners, the collection launches globally via Dr. Martens and NEIGHBORHOOD channels Dr. Martens and NEIGHBORHOOD have joined forces once again to introduce a new collaborative chapter centered on the Lowell Moc Toe shoe. Rooted in craftsmanship, subcultural authenticity, and detail-obsessed design, the partnership brings Shinsuke Takizawa’s Tokyo-based label back to Dr. Martens' archives to elevate the classic four-eye silhouette.ounded in 1994 on the streets of Ura-Harajuku, NEIGHBORHOOD blends American motorcycle culture, London subcultures, an",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F01%2Fdr-martens-neighborhood-lowell-moc-toe-shoe-collaboration-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/dr-martens-neighborhood-lowell-moc-toe-shoe-collaboration-release-info",
+   "lang": "en",
+   "relatedBrands": [
+    "UGG"
+   ]
+  },
+  {
+   "id": 7,
+   "title": "Studio Nicholson and ASICS Reunite for a Pared-Back Take on the HYPERSYNC Sneaker",
+   "source": "Hypebeast",
+   "date": "2026-12-02",
+   "content": "Name: Studio Nicholson x ASICS HYPERSYNCColorway: Black/Brown, Cream/CreamSKU: TBCMSRP: £195 GBP (approx. $254 USD)Release Date: December 4Where to Buy: Studio NicholsonStudio Nicholson reunites with ASICS for their third collaborative effort, unveiling a pared-back, artisan-driven reinterpretation of the low-profile HYPERSYNC silhouette. Grounded in Studio Nicholson’s fabric-first philosophy and a shared appreciation for restraint, the sneaker arrives in two understated, tonal colorways: “Black/Brown” and “Cream/Cream”.Drawing visual cues from archival ASICS athletics spikes, the streamlined upper pairs supple genuine leather, a clean leather tongue and sleek tonal overlays with functional stitching and breathable Closed Russell mesh underlays. The standout detail is the leather appliqué on each side, built as an intricate lattice that traces the ASICS Stripes and is sewn on with a trad",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F02%2Fstudio-nicholson-asics-hypersync-collaboration-black-brown-cream-cream-release-info-0.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/studio-nicholson-asics-hypersync-collaboration-black-brown-cream-cream-release-info",
+   "lang": "en",
+   "relatedBrands": [
+    "ASICS"
+   ]
+  },
+  {
+   "id": 8,
+   "title": "Slam Jam and Dr. Martens Revisit the OUTLIER 1490 and 1461 Silhouettes in Burgundy",
+   "source": "Hypebeast",
+   "date": "2026-12-02",
+   "content": "Summary Slam Jam and Dr. Martens are expanding their OUTLIER partnership with Burgundy editions of the 1490 Steel Toe boot and 1461 Steel Toe shoeInspired by a vintage Highlander Steel Toe boot from Luca Benini's personal archive, the models feature silver side lettering and a hidden \"HI MOM\" message revealed through wearShot at the Biennale Musica in Venice with Mechatok and Armature Globale, the collection launches on December 4 via Slam Jam and select global retailers Slam Jam and Dr. Martens are bringing back their OUTLIER 1490 Steel Toe boots and 1461 Steel Toe shoes in a new Burgundy colorway. Following their initial black-only release last year, the duo revisits a hue deeply rooted in Dr. Martens’ working-class and subcultural heritage through Slam Jam’s distinct lens.Originally sparked by a long-out-of-production vintage Highlander Steel Toe boot from Luca Benini’s personal archi",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F01%2Fslam-jam-dr-martens-outlier-1490-1461-silhouettes-burgundy-collaboration-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/slam-jam-dr-martens-outlier-1490-1461-silhouettes-burgundy-collaboration-release-info",
+   "lang": "en",
+   "relatedBrands": []
+  },
+  {
+   "id": 9,
+   "title": "Vivobarefoot Unveils Its New ‘Dune: Part Three’ Footwear Edit Built for the Sands of Arrakis",
+   "source": "Hypebeast",
+   "date": "2026-12-02",
+   "content": "Name: Vivobarefoot x Dune: Part Three EditMSRP: $160 USD to $280 USDRelease Date: December 1Where to Buy: VivobarefootVivobarefoot is stepping into the sands of Arrakis with a new Warner Bros. Pictures and Legendary Entertainment partnership celebrating Denis Villeneuve’s Dune: Part Three. Anchored by the campaign “The Future is Always in Movement,” the collaboration draws inspiration from the Fremen’s instinctive connection with the desert ahead of the trilogy finale’s December 18 North American theatrical debut.Leading the collection is the Dune-branded Hero Desert Boot ESC, an ultra-limited silhouette that won’t be available for purchase. Shaped by over a decade of research in Namibia alongside the San people of the Kalahari, the boot pairs serious desert protection with natural agility. Specs include a breathable moisture-wicking upper, a 6 mm thorn-resistant leather insole, an extra",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F02%2Fvivobarefoot-x-dune-part-three-edit-collab-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/vivobarefoot-dune-part-three-edit-collab-release-info",
+   "lang": "en",
+   "relatedBrands": []
+  },
+  {
+   "id": 10,
+   "title": "Nike's .SWOOSH and Tekken Unveil the Air Max 1 Low Poly \"Combo\" Inspired by King",
+   "source": "Hypebeast",
+   "date": "2026-12-02",
+   "content": "Summary Nike's .SWOOSH division is teaming up with Tekken for a two-pair Air Max 1 collection headlined by the masked wrestler KingDrawing from King's 1997 'Tekken 3' outfit, the Air Max 1 Low Poly \"Combo\" features pixelated leopard print pony hair, blue nubuck, and angular red SwooshesReleasing in unisex sizing alongside matching apparel, the sneaker drops on December 18, 2026, via SNKRS and select retailers for $160 USD Name: Tekken x Nike Air Max 1 Low Poly “Combo”Colorway: Neutral Grey/French Blue-Chile RedSKU: JA4289-300MSRP: $160 USDRelease Date: December 18, 2026Where to Buy: NikeNike and Tekken are heading back to 1997 with the official unveiling of the Tekken x Nike Air Max 1 Low Poly \"Combo.\" Produced through Nike’s .SWOOSH platform, the release stars masked wrestler King as the focal point of a two-pair Air Max 1 collection celebrating different eras of his fighting game appea",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F01%2Ftekken-nike-air-max-1-low-poly-combo-IW1290-001-official-look-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/tekken-nike-air-max-1-low-poly-combo-iw1290-001-official-look-release-info",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 11,
+   "title": "Only Yohji Yamamoto Could Make a Stan Smith This Un-Sneaker-Like",
+   "source": "Highsnobiety",
+   "date": "2026-12-02",
+   "content": "Meet the Y-3 Stan Smith SQ, Yohji Yamamoto's dressed-up take on the adidas classic, complete with a fancy squared-off toe and glossy brown patent leather.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/adidas-y-3-stan-smith-sq-brown/",
+   "lang": "en",
+   "relatedBrands": [
+    "ADIDAS"
+   ]
+  },
+  {
+   "id": 12,
+   "title": "2026 Was Gabriel Moses’ Biggest Year Ever. It’s Not Over Yet",
+   "source": "Highsnobiety",
+   "date": "2026-12-02",
+   "content": "After collaborations with Moncler, Mowalola, and JAY-Z, the youngest-ever Fashion Awards “Trailblazer” winner is taking a victory lap.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/gabriel-moses-trailblazer-2026-award-apple-music-replay/",
+   "lang": "en",
+   "relatedBrands": []
+  },
+  {
+   "id": 13,
+   "title": "This Is Not Your Average Pair of Suede Chucks",
+   "source": "Highsnobiety",
+   "date": "2026-12-02",
+   "content": "Meet the HAVEN x Converse Chuck 70 Suede Bungee, a fresh take on the classic Chuck featuring mixed suede, bungee lacing, and a rugged new look.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/haven-x-converse-chuck-70-suede-bungee/",
+   "lang": "en",
+   "relatedBrands": [
+    "CONVERSE",
+    "UGG"
+   ]
+  },
+  {
+   "id": 14,
    "title": "BAPE STA 25 週年紀念展覽登陸上海",
    "source": "Hypebeast 中文",
    "date": "2026-12-01",
@@ -41,7 +198,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 2,
+   "id": 15,
    "title": "A Ma Maniére 推出六款高飽和度 Nike Air Force 1 Low 聯乘系列",
    "source": "Hypebeast 中文",
    "date": "2026-12-01",
@@ -54,7 +211,18 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 3,
+   "id": 16,
+   "title": "Christian Louboutin’s Holiday Gift Guide: Luxury Essentials & Standout Statements",
+   "source": "Hypebeast",
+   "date": "2026-12-01",
+   "content": "Holiday gift shopping is an annual dilemma for many, especially when shopping for people of different walks of life, styles, and generations. Under Men's Creative Director Jaden Smith, Christian Louboutin’s recently refreshed collection offers a versatile range of shoes, leather goods, and accessories for everyone on your list — from the creative types to those committed to classics.Since joining the brand in 2025, Smith’s collections have taken a multi-generational approach, developing a versatile visual language, ranging from modern minimalist staples like the Jaden One Sunglasses to standout statements like the Patent Dégradé Corteo shoe. Whether you’re gift shopping for family or friends, what this curation offers is universal: trusted craftsmanship and timeless style.Knock out your Holiday 2026 shopping list with Hypebeast’s Christian Louboutin Gift Guide below.The Plato Loafer Meta",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F25%2Fchristian-louboutin-gift-guide-holiday-2.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/christian-louboutins-holiday-gift-guide-2026-luxury-essentials",
+   "lang": "en",
+   "relatedBrands": []
+  },
+  {
+   "id": 17,
    "title": "The BAPE STA 25th Anniversary Exhibition Arrives in Shanghai",
    "source": "Hypebeast",
    "date": "2026-12-01",
@@ -67,7 +235,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 4,
+   "id": 18,
    "title": "A Ma Maniére Turns Up the Saturation on a Six-Pair Nike Air Force 1 Low Pack",
    "source": "Hypebeast",
    "date": "2026-12-01",
@@ -80,7 +248,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 5,
+   "id": 19,
    "title": "Jacquemus Teams Up With Moon Boot to Reimagine the Iconic Snow Boot in Soft Felt",
    "source": "Hypebeast",
    "date": "2026-12-01",
@@ -91,85 +259,20 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 6,
-   "title": "A Techy Striped Nike Air Max Gone Lemony Fresh",
+   "id": 20,
+   "title": "adidas Is Keeping the Cyber Week Party Going",
    "source": "Highsnobiety",
    "date": "2026-12-01",
-   "content": "Nike's Air Max Ecstasy Plus, a.k.a the Air Max 2000, continues its revival with a \"Citron\" drop. Here's everything on the lemony release.",
+   "content": "Shop the adidas Cyber Week sale, featuring sneakers, clothing, and everyday essentials with an extra 40% off selected styles.",
    "image": "",
-   "link": "https://www.highsnobiety.com/p/nike-air-max-ecstasy-plus-citron/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 7,
-   "title": "New Balance’s Slimmest Sneaker Wears a Chic Houndstooth Suit Now",
-   "source": "Highsnobiety",
-   "date": "2026-12-01",
-   "content": "CNCPTS serves up a \"Pied\" New Balance 204L sneaker dressed in houndstooth prints. Here's everything on the well-tailored collab.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/cncpts-new-balance-204l-pied/",
-   "lang": "en",
-   "relatedBrands": [
-    "NEW BALANCE"
-   ]
-  },
-  {
-   "id": 8,
-   "title": "adidas’ Little Grey Sneaker Is Mighty Beautiful",
-   "source": "Highsnobiety",
-   "date": "2026-12-01",
-   "content": "adidas' Urban Reverie 2.0 sneaker gets a cool grey gradient design for its latest release. It's easily one of the best-looking versions thus far.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/adidas-urban-reverie-2-0-grey-three/",
+   "link": "https://www.highsnobiety.com/p/adidas-cyber-monday-tk/",
    "lang": "en",
    "relatedBrands": [
     "ADIDAS"
    ]
   },
   {
-   "id": 9,
-   "title": "Sci-Fi Fantasy's New Balance Skate Shoe Is Fresh Out of the Garage",
-   "source": "Highsnobiety",
-   "date": "2026-12-01",
-   "content": "Sci-Fi Fantasy debuts its New Balance Numeric collaboration, including a kei truck-inspired 480 skate shoe with a key attached.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/sci-fi-fantasy-new-balance-numeric-480/",
-   "lang": "en",
-   "relatedBrands": [
-    "NEW BALANCE"
-   ]
-  },
-  {
-   "id": 10,
-   "title": "adidas’ Military-Skate Shoe Crossover Is Crispy-Clean",
-   "source": "Highsnobiety",
-   "date": "2026-12-01",
-   "content": "adidas releases a BW Army ADV skate shoe in \"Cloud White,\" & it's almost too crisp for the skate park.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/adidas-bw-army-adv-cloud-white/",
-   "lang": "en",
-   "relatedBrands": [
-    "ADIDAS"
-   ]
-  },
-  {
-   "id": 11,
-   "title": "This ASICS Collab Turns a Technical Shoe Beautiful (Exclusive)",
-   "source": "Highsnobiety",
-   "date": "2026-12-01",
-   "content": "Highsnobiety can exclusively reveal the Studio Nicholson x ASICS HYPERSYNC, a new collaborative shoe that trades wrestling inspiration for leathery luxury.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/studio-nicholson-asics-hypersync/",
-   "lang": "en",
-   "relatedBrands": [
-    "ASICS"
-   ]
-  },
-  {
-   "id": 12,
+   "id": 21,
    "title": "Devin Booker 進入「壞孩子」名單，Nike Book 2「Christmas」官方照片釋出",
    "source": "Hypebeast 中文",
    "date": "2026-11-30",
@@ -182,7 +285,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 13,
+   "id": 22,
    "title": "Caitlin Clark 首款聖誕球鞋：Nike Caitlin 1「Christmas」正式曝光",
    "source": "Hypebeast 中文",
    "date": "2026-11-30",
@@ -195,7 +298,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 14,
+   "id": 23,
    "title": "Nike 為 Kevin Durant 打造 KD 19 全新深色「Lightning Bolt」配色",
    "source": "Hypebeast 中文",
    "date": "2026-11-30",
@@ -208,7 +311,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 15,
+   "id": 24,
    "title": "東京為題：atmos x ASICS 全新聯乘鞋款 GEL-TOKYO",
    "source": "Hypebeast 中文",
    "date": "2026-11-30",
@@ -221,7 +324,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 16,
+   "id": 25,
    "title": "Nike Air Force 1 Low 最新配色「Cream Hairy Suede」從鞋頭至中底換上毛絨質感",
    "source": "Hypebeast 中文",
    "date": "2026-11-30",
@@ -235,31 +338,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 17,
-   "title": "atmos x Merrell Moab 3 Synthetic GTX 最新「Foxtail Camo」聯乘鞋款正式登場",
-   "source": "Hypebeast 中文",
-   "date": "2026-11-30",
-   "content": "鞋款名稱： atmos x Merrell Moab 3 SYNTHETIC GTX®「Foxtail Camo」配色： 待定商品編號： 待定定價： ¥26,400 日圓（約 $165 美元）發售日期： 12 月 12 日發售地點： atmos Tokyoatmos 與 Merrell 迎來首度合作，以限量「Foxtail Camo」版本重新演繹經典登山鞋 Moab 3 Synthetic GTX。設計以融入自然同時在街頭脫穎而出為主題，將鞋款的合成鞋面披上柔和的大地色調，並覆蓋 Merrell 原創的植物圖案「Foxtail Camo」。這種極具臨場感的森林風印花為鞋面營造出豐富的質感效果，在崎嶇山徑與城市環境之間無縫過渡。在低調的大地色系之上，鞋底加入了引人注目的高能見度橙色點綴，為實用輪廓注入充滿活力的街頭氣息。這款聯乘鞋款配備防水透氣的 GORE-TEX® 薄膜，以及專為全地形提供可靠抓地力而設計的堅固 Vibram® 外底。為提升功能性，鞋款在鞋舌處巧妙地加入了隱藏式口袋，方便存放小型裝備或配件，展現出富有趣味的聯乘心思。atmos x Merrell Moab 3 Synthetic GTX®「Foxtail Camo」在日本獨家限量 500 雙，將於 2026 年 12 月 12 日透過指定 atmos 門市及 atmos 官方網站發售，並會率先進行網上抽籤。敬請設定提醒，並密切留意 Hypebeast Drops 的最新發售消息。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F11%2Fatmos-merrell-moab-3-synthetic-gore-tex-foxtail-camo-collaboration-release-info-0.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/11/atmos-merrell-moab-3-synthetic-gore-tex-foxtail-camo-collaboration-release-info",
-   "lang": "zh",
-   "relatedBrands": []
-  },
-  {
-   "id": 18,
-   "title": "Nike Air Rift 最新「Camo」配色正式登場",
-   "source": "Hypebeast 中文",
-   "date": "2026-11-30",
-   "content": "名稱： Nike Air Rift「Camo」配色： Hemp/Black/Olive Flak/Vivid OrangeSKU： IX5723-200建議售價： ¥12,100 JPY（約 $75 USD），待定（美國）發售日期： 現已發售（日本），待定（美國）購買連結： Nike Japan，NikeNike Air Rift「Camo」將分趾輪廓換上林地迷彩圖案，將軍事風格與鮮明的橙色點綴完美結合。這雙女裝款式官方命名為 Hemp/Black-Olive Flak-Vivid Orange，結合迷彩鞋面與大地色系，並加入了搶眼的細節。鞋面採用棕褐色梭織布料製成，印有橄欖綠、啡色及黑色的林地迷彩圖案。一塊純素色布料巧妙地中斷了圖案的延續，令迷彩不至於覆蓋全鞋，為繁複的表面增添對比層次。開口處的黑色飾邊則保持邊緣俐落乾淨。Air Rift 經典的綁帶系統以黑色呈現。織帶橫跨腳背並包覆後跟，賦予這雙低筒鞋如涼鞋般穩固的穿著體驗。靠近分趾處飾有 Vivid Orange 橙色 Swoosh 標誌，這也是鞋面上最為亮眼的部分，讓你輕鬆從一般迷彩鞋款中脫穎而出。內部同樣延續橙色主題。兩隻鞋墊皆以 Vivid Orange 點綴，但設計卻不對稱。一隻鞋墊印有黑色 Swoosh 標誌，另一隻則帶有「nikesport」字樣，只有在脫下鞋子時才能欣賞到這個隱藏細節。鞋底搭載雕塑感十足的奶油色中底，側邊帶有「AIR」字樣。下方搭配橡膠外底包覆至鞋頭，前腳掌底部加入小型圓滑凸紋，為這款平底設計提供額外抓地力。立即設定提醒，搶先掌握 Hypebeast Drops 的最新發售消息。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F11%2FNike-Air-Rift-Camo-IX5723-200-Official-Images-japan-release-info-0.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/11/nike-air-rift-camo-ix5723-200-official-images-japan-release-info",
-   "lang": "zh",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 19,
+   "id": 26,
    "title": "Official Images of the Nike Book 2 \"Christmas\" Place Devin Booker on the Naughty List",
    "source": "Hypebeast",
    "date": "2026-11-30",
@@ -272,7 +351,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 20,
+   "id": 27,
    "title": "Caitlin Clark Joins Nike Basketball's \"Nice\" List With the Nike Caitlin 1 \"Christmas\"",
    "source": "Hypebeast",
    "date": "2026-11-30",
@@ -285,7 +364,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 21,
+   "id": 28,
    "title": "Nike Dresses Kevin Durant's KD 19 in a Dark \"Lightning Bolt\" Colorway",
    "source": "Hypebeast",
    "date": "2026-11-30",
@@ -298,73 +377,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 22,
-   "title": "Tokyo Takes Center Stage on the New atmos and ASICS GEL-TOKYO",
-   "source": "Hypebeast",
-   "date": "2026-11-30",
-   "content": "Name: atmos x ASICS GEL-TOKYO “From Harajuku to the World”Colorway: Black, Brown, Beige, Grey, BlueSKU: TBCMSRP: TBCRelease Date: December 2026atmos and ASICS are joining forces once again, this time to debut an all-new footwear silhouette. Dubbed the GEL-TOKYO in tribute to Tokyo, the model launches under the banner “From Harajuku to the World,” honoring the boutique’s Harajuku roots and its ongoing influence across global street culture.Built with suede uppers, the debut lineup spans five colorways: Black, Brown, Beige, Grey, and Blue. Inside, the footbeds are stamped with “From Harajuku to the World” text, nodding directly to atmos’s origins, while full visuals of the shoe remain under wraps ahead of an official unveiling.The atmos x ASICS GEL-TOKYO “From Harajuku to the World” collection is slated to launch in Japan this December via the official ASICS online store, atmos brick-and-m",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F30%2Fatmos-x-asics-gel-tokyo-from-harajuku-to-the-world-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/11/atmos-asics-gel-tokyo-from-harajuku-to-the-world-release-info",
-   "lang": "en",
-   "relatedBrands": [
-    "ASICS"
-   ]
-  },
-  {
-   "id": 23,
-   "title": "Nike Air Force 1 Low \"Cream Hairy Suede\" Goes Fuzzy From Toe to Midsole",
-   "source": "Hypebeast",
-   "date": "2026-11-30",
-   "content": "Name: Nike Air Force 1 Low “Cream Hairy Suede”Colorway: Cream II/Dark Smoke Grey-TawnySKU: JF0682-200MSRP: TBCRelease Date: Holiday 2026The Nike Air Force 1 Low \"Cream Hairy Suede\" gives the classic court silhouette a fuzzy winter coat. The upcoming pair uses one shaggy material across almost the whole shoe, so the AF1's familiar leather layout becomes a soft, tonal study in texture.Most AF1 makeovers stop at the upper, but this one doesn't. The hairy suede extends past the paneling and wraps the midsole too, so the shoe reads as a single plush piece from the collar down. The dark rubber outsole is the only part with a different surface, and it gives the soft build a solid base.The colorway uses that one material to divide up the shoe. Dark Smoke Grey frames the cream toe box, runs along the lace holes and wraps the heel, outlining the silhouette's best-known lines. Cream suede fills the",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F30%2FNike-Air-Force-1-Low-Cream-Hairy-Suede-JF0682-200-Official-Images-1.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/11/nike-air-force-1-low-cream-hairy-suede-jf0682-200-official-images",
-   "lang": "en",
-   "relatedBrands": [
-    "JORDAN",
-    "NIKE"
-   ]
-  },
-  {
-   "id": 24,
-   "title": "atmos x Merrell Camouflage the Moab 3 Synthetic GTX in \"Foxtail Camo\"",
-   "source": "Hypebeast",
-   "date": "2026-11-30",
-   "content": "Name: atmos x Merrell Moab 3 SYNTHETIC GTX® “Foxtail Camo”Colorway: TBCSKU: TBCMSRP: ¥26,400 JPY (approx. $165 USD)Release Date: December 12Where to Buy: atmos Tokyoatmos and Merrell have teamed up for the first time, reworking the hiking staple Moab 3 Synthetic GTX in a limited \"Foxtail Camo\" edition.Guided by the theme of blending into nature while standing out on the streets, the design wraps the sneaker’s synthetic upper in an earthy, muted palette overlaid with Merrell’s original botanical “Foxtail Camo” pattern. This immersive, woodland-inspired print creates a rich textural effect across the upper, seamlessly transitioning from rugged trail environments to urban settings.Grounding the subdued earth tones, the sole unit introduces striking, high-visibility orange accents that inject a vibrant streetwear edge into the utilitarian profile. The collaborative silhouette comes fully equ",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F30%2Fatmos-merrell-moab-3-synthetic-gore-tex-foxtail-camo-collaboration-release-info-0.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/11/atmos-merrell-moab-3-synthetic-gore-tex-foxtail-camo-collaboration-release-info",
-   "lang": "en",
-   "relatedBrands": [
-    "UGG"
-   ]
-  },
-  {
-   "id": 25,
-   "title": "The Nike Air Rift \"Camo\" Splits Woodland Print With a Hit of Vivid Orange",
-   "source": "Hypebeast",
-   "date": "2026-11-30",
-   "content": "Name: Nike Air Rift “Camo”Colorway: Hemp/Black/Olive Flak/Vivid OrangeSKU: IX5723-200MSRP: ¥12,100 JPY (approx. $75 USD), TBC (US)Release Date: Available now (Japan), TBC (US)Where to Buy: Nike Japan, NikeThe Nike Air Rift \"Camo\" dresses the split-toe silhouette in woodland print, setting the military pattern against sharp orange accents. Officially named Hemp/Black-Olive Flak-Vivid Orange, the women’s pair combines a camo upper with earthy neutrals and a few high-visibility details.The upper is built on a tan woven textile printed with woodland camo in olive, brown and black. A plain tan fabric panel interrupts the pattern so the print doesn't cover the whole shoe, adding contrast to the busy surface. Black trim around the openings keeps the edges clean.The Air Rift's familiar strap system is rendered in black. Webbing straps cross the instep and wrap the heel, giving the low-profile sh",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F30%2FNike-Air-Rift-Camo-IX5723-200-Official-Images-japan-release-info-0.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/11/nike-air-rift-camo-ix5723-200-official-images-japan-release-info",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 26,
-   "title": "JICHOI Reinterprets ASICS SportStyle's HYPERSYNC — Introducing a New Laceless Closure System",
-   "source": "Hypebeast",
-   "date": "2026-11-30",
-   "content": "Seoul-based unisex brand JICHOI has unveiled a new collaboration with ASICS SportStyle: the JICHOI x ASICS HYPERSYNC. Built on the HYPERSYNC silhouette, which draws inspiration from wrestling details and track-and-field archives, this new iteration incorporates the utilitarian functionality of nursing shoes.The standout feature is an elastic strap and hook-and-loop closure system that replaces traditional shoelaces. Wearers can easily adjust the fit simply by pulling and securing the strap, eliminating the hassle of tying and untying knots. It is a detail that perfectly reflects JICHOI's design philosophy of prioritizing both practicality and comfort.Additionally, while maintaining the HYPERSYNC's signature rear-side perforations, the design incorporates three different textured mesh materials across the shoe. The insole is thin and flat, and despite lacking GEL cushioning, the structure",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2Fjichoi-asics-sportstyle-hypersync00.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/11/jichoi-asics-sportstyle-hypersync",
-   "lang": "en",
-   "relatedBrands": [
-    "ASICS"
-   ]
-  },
-  {
-   "id": 27,
+   "id": 29,
    "title": "Inside the adidas EVO SL 2: What Changed, What Didn’t and Why",
    "source": "Nice Kicks",
    "date": "2026-11-30",
@@ -377,68 +390,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 28,
-   "title": "Japanese Streetwear Is Forever Obsessed With Crust Punk",
-   "source": "Highsnobiety",
-   "date": "2026-11-30",
-   "content": "...and now it has the shoes to prove it. Beams comes together with Blackmeans and Northwave with its own boro interpretation.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/beams-crust-punk-new/",
-   "lang": "en",
-   "relatedBrands": []
-  },
-  {
-   "id": 29,
-   "title": "Your Next Holy Grail Might Be Hiding in Plain Sight",
-   "source": "Highsnobiety",
-   "date": "2026-11-30",
-   "content": "From rare sneaker collaborations to collectible streetwear and unexpected finds, take a look at some of the most interesting pieces available and coming soon.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/goat-cyber-week/",
-   "lang": "en",
-   "relatedBrands": []
-  },
-  {
    "id": 30,
-   "title": "Timberland x Aimé Leon Dore 推出以 C.F. Stead 斜紋壓花皮革重新演繹的 6-Inch Boot",
-   "source": "Hypebeast 中文",
-   "date": "2026-11-29",
-   "content": "摘要 Timberland 與 Aimé Leon Dore 迎來第 5 度合作，重塑經典的 6-Inch Waterproof Boot鞋面採用頂級防水 C.F. Stead 皮革，印有斜紋織物質感的壓紋與 Aimé Leon Dore 的專屬標誌 FW26 系列亦包含一款牛皮麂皮配合撞色皮革衣領的 Canvas Leather Barn Jacket 名稱： Aimé Leon Dore x Timberland 6-Inch Waterproof Boot配色： Black、WheatSKU： 待定建議售價： $260 美元發售日期： 現已發售購買連結： ALD、TimberlandTimberland 與 Aimé Leon Dore 在雙方第 5 度合作中，重新演繹了 Timberland 6-Inch Waterproof Boot。這是該紐約品牌首次為這款於 1973 年面世的經典工作靴進行重新設計。這款秋冬系列靴款提供「Wheat」和「Black」兩種配色，並同步推出一件聯乘麂皮工裝外套。Aimé Leon Dore 的設計改動主要集中在鞋面，採用源自 C.F. Stead 的高級防水皮革製成。皮革上壓印了模仿斜紋布料對角紋理的圖案，為這款熟悉的靴子增添了質感表面，同時不損其防風雨性能。鞋身上飾有定制壓花 Aimé Leon Dore 標誌，彰顯聯乘身份。在全新皮革之下，這款靴子保留了 6-Inch 鞋款數十年來所依賴的性能特點。TimberDry 防水薄膜可阻擋水分，400 克輕量保暖物料則能鎖住熱能。抗疲勞 EVA 緩震鞋墊為長時間行走在混凝土路面上提供舒適感。耐用的橡膠外底保留了 Timberland 標誌性的凸耳圖案，確保在潮濕的冬季街道上擁有良好抓地力。The Canvas Leather Barn Jacket 則令整個膠囊系列更為完整。這款外套由柔軟的牛皮麂皮製成，並配以對比色皮革衣領。前袋上壓印有聯乘皮革貼片，其他較小的品牌細節則貫穿整件衣物。Timberland x Aimé Leon Dore 系列現已於 ALD 及 Timberla",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F11%2Ftimberland-aime-leon-dore-fall-winter-fw-2026-collaboration-collection-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/11/timberland-aime-leon-dore-fall-winter-fw-2026-collaboration-collection-release-info",
-   "lang": "zh",
-   "relatedBrands": [
-    "TIMBERLAND"
-   ]
-  },
-  {
-   "id": 31,
-   "title": "Nike Dunk Low「Christmas」最新配色採用亮面松綠漆皮包覆",
-   "source": "Hypebeast 中文",
-   "date": "2026-11-29",
-   "content": "名稱：Nike Dunk Low「Christmas」配色：Pine Green/White-Varsity Red型號：JF8010-302建議售價：$115 美元發售日期：2026 年 12 月 4 日發售點：NikeNike Dunk Low「Christmas」以松綠、白與學院紅為經典輪廓注入節慶氣息，並透過漆皮材質突顯其與一般雙色鞋款的不同之處。這對女裝專屬鞋款保留了 Peter Moore 於 1985 年的原版設計，但在材質上作出改變，將搶眼的亮面細節置於最顯眼的位置。漆皮無疑是此鞋款的最大亮點。每個覆面均以亮面的松綠色漆皮裁製而成，在光線下折射出 Dunk 常見的平滑或荔枝紋皮革所欠缺的光澤。將漆皮僅應用於覆面部分，能把反光效果保留在勾勒 Dunk 鞋身輪廓的裁片上，令這經典外型看起來比平常更加俐落。學院紅色則負責點綴細節。該色調覆蓋了 Swoosh 標誌、鞋帶與鞋跟拉環，並延伸至連接鞋身與底部的橡膠外底。紅色與綠色覆面互相映襯，卻不會爭奪視覺焦點，讓聖誕主題鮮明而不顯浮誇。餘下部分則由白色包辦。它填補了整個鞋面的底層，並向下延伸至中底，為綠色與紅色提供了一個中性的基調。這三種顏色分佈得相當均勻，讓鞋款既散發節日氣氛，又能維持 Dunk 一貫的純粹風格。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F11%2Fnike-dunk-low-christmas-2026-jf8010-302-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/11/nike-dunk-low-christmas-2026-jf8010-302-release-info",
-   "lang": "zh",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 32,
-   "title": "Nike Mind 001 最新「Electric Green」配色將搶眼色彩藏於鞋底",
-   "source": "Hypebeast 中文",
-   "date": "2026-11-29",
-   "content": "名稱： Nike Mind 001「Electric Green」配色： Lemon Twist/Electric Green-Metallic Platinum貨號： HQ4307-702建議零售價： $90 美元發售日期： 2026 年年末假期根據近日釋出的官方照片，Nike 正準備推出 Nike Mind 001 全新「Electric Green」配色。此鞋款採用 Lemon Twist、Electric Green 與 Metallic Platinum 三種色調，而當中最亮眼的色彩，則藏於多數人只能在走動時才能瞥見的位置。從外觀來看，Mind 001 以柔和的 Lemon Twist 作為鞋面基礎，保持著相當低調的視覺效果。真正的亮點來自點綴內裡並貫穿外底的 Electric Green。同樣的綠色也應用於底部的每一個緩震節點上，這讓整雙鞋最鮮豔的部分通常只在鞋底閃現時才會顯露。Metallic Platinum Swoosh 標誌則為黃色鞋面增添了冷冽且具反光效果的對比。在兩種主色交匯處，Nike 運用鞋側下方的凹槽細節，讓色彩呈現漸變過渡，而非以生硬的線條直接劃分。這些紋理為側邊賦予質感，並將視線從柔和的上半部引導至鮮豔的底部。最終呈現出一雙側面看來低調，但從底部看卻極具張力的鞋款。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F11%2Fnike-mind-001-electric-green-hq4307-702-official-images-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/11/nike-mind-001-electric-green-hq4307-702-official-images",
-   "lang": "zh",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 33,
    "title": "Ducks of a Feather and Nike SB Celebrate Oregon’s Legendary Traditions",
    "source": "Nice Kicks",
    "date": "2026-11-27",
@@ -451,7 +403,20 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 34,
+   "id": 31,
+   "title": "From Ye to MJ to DA: Three Untold Air Jordan 4 Stories",
+   "source": "Nice Kicks",
+   "date": "2026-11-25",
+   "content": "Who seeded Ye before his first album, the brand before Jordan Brand, and how DA got Jordan to go low. The post From Ye to MJ to DA: Three Untold Air Jordan 4 Stories appeared first on Nice Kicks .",
+   "image": "https://www.nicekicks.com/files/2026/12/air-jordan-4-bred-untold-stories.png",
+   "link": "https://www.nicekicks.com/from-ye-to-mj-to-da-three-untold-air-jordan-4-stories/",
+   "lang": "en",
+   "relatedBrands": [
+    "JORDAN"
+   ]
+  },
+  {
+   "id": 32,
    "title": "Nice Kicks Presents the Fourth Annual Sneaker of the Year (SOTY) Awards",
    "source": "Nice Kicks",
    "date": "2026-11-24",
@@ -462,7 +427,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 35,
+   "id": 33,
    "title": "Michael Jordan’s 4 Best Moments in the Air Jordan 4",
    "source": "Nice Kicks",
    "date": "2026-11-24",
@@ -475,7 +440,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 36,
+   "id": 34,
    "title": "No Marathon DNA: PUMA Unveils a Race Shoe Built Only for HYROX",
    "source": "Nice Kicks",
    "date": "2026-11-23",
@@ -488,7 +453,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 37,
+   "id": 35,
    "title": "Anthony Edwards and adidas Continue Their Signature Legacy With the AE 3",
    "source": "Nice Kicks",
    "date": "2026-11-16",
@@ -501,7 +466,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 38,
+   "id": 36,
    "title": "Devin Booker and Nike Turn the Page With the New Book 3",
    "source": "Nice Kicks",
    "date": "2026-11-16",
@@ -514,7 +479,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 39,
+   "id": 37,
    "title": "Fall Style Starts With adidas and the Essentials for Cooler Days",
    "source": "Nice Kicks",
    "date": "2026-11-10",
@@ -527,7 +492,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 40,
+   "id": 38,
    "title": "Michael Jordan’ 6 Best Moments in the Air Jordan 6",
    "source": "Nice Kicks",
    "date": "2026-11-06",
@@ -537,19 +502,6 @@ window.SNEAKER_DATA = {
    "lang": "en",
    "relatedBrands": [
     "JORDAN"
-   ]
-  },
-  {
-   "id": 41,
-   "title": "Tremaine Emory Brings a Piece of Canal Street to adidas Originals",
-   "source": "Nice Kicks",
-   "date": "2026-11-05",
-   "content": "Denim Tears and adidas Originals kick off their multi-year partnership with fresh takes on the iconic Superstar 82 and Stan Smith 80. Led by… The post Tremaine Emory Brings a Piece of Canal Street to adidas Originals appeared first on Nice Kicks .",
-   "image": "https://www.nicekicks.com/files/2026/11/unnamed-e1794408848594.png",
-   "link": "https://www.nicekicks.com/tremaine-emory-brings-a-piece-of-canal-street-to-adidas-originals/",
-   "lang": "en",
-   "relatedBrands": [
-    "ADIDAS"
    ]
   }
  ]
