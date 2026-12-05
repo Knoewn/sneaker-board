@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04 20:18",
+ "updatedAt": "2026-12-05 13:28",
  "sources": {
   "releases": "Sole Retriever (JSON-LD)",
   "news": [
@@ -22,6 +22,7 @@
   "NEW BALANCE",
   "NIKE",
   "PUMA",
+  "REEBOK",
   "SAUCONY",
   "UGG",
   "VANS"
@@ -80,6 +81,19 @@
   },
   {
    "id": 5,
+   "title": "Reebok and Pierre Gasly Explored All Things Sport at Dubai Event",
+   "source": "Hypebeast",
+   "date": "2026-12-04",
+   "content": "With the Formula 1 season drawing to a close, Reebok invited Pierre Gasly to its Dubai Hills Mall store for an exclusive community event that celebrated far more than just his achievements on the track.As a global Reebok ambassador, Gasly has been a champion of the brand’s “Sport Is Everything” philosophy. Since kickstarting his career at the GP2 Championship, he’s joined several global racing teams, most recently competing with Alpine Formula 1. But it's Gasly’s ongoing dedication to playing sport in his free time that has made him a world-class athlete.“I grew up playing football for six years, but these days I love playing golf because it's all about yourself and it teaches you that self-control,” he shared with Hypebeast. “Life could have taken me in any direction; I always want to win and have that competitive spirit, but I'm happy with the career path I’ve chosen.”At the event, hos",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F03%2Freebok-pierre-gasly-dubai-event-recap-0.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/reebok-pierre-gasly-dubai-event-recap",
+   "lang": "en",
+   "relatedBrands": [
+    "REEBOK"
+   ]
+  },
+  {
+   "id": 6,
    "title": "Nike Channels Holiday Coal Traditions on the Kobe 6 Protro \"Coals\"",
    "source": "Hypebeast",
    "date": "2026-12-04",
@@ -92,7 +106,7 @@
    ]
   },
   {
-   "id": 6,
+   "id": 7,
    "title": "Aimé Leon Dore and New Balance Dress the 993 in Full Horween Leather",
    "source": "Hypebeast",
    "date": "2026-12-04",
@@ -105,7 +119,7 @@
    ]
   },
   {
-   "id": 7,
+   "id": 8,
    "title": "ERL Expands Its Footwear Lineup With \"Sand\" and \"Oreo\" Canvas Vamps",
    "source": "Hypebeast",
    "date": "2026-12-04",
@@ -116,7 +130,7 @@
    "relatedBrands": []
   },
   {
-   "id": 8,
+   "id": 9,
    "title": "Nike Crafts Exclusive Caitlin 1 \"Arizona Wildcats\" PE for the University Program",
    "source": "Hypebeast",
    "date": "2026-12-04",
@@ -129,7 +143,46 @@
    ]
   },
   {
-   "id": 9,
+   "id": 10,
+   "title": "Why PUMA Stopped Adapting Marathon Shoes for HYROX",
+   "source": "Nice Kicks",
+   "date": "2026-12-04",
+   "content": "PUMA's VP of Innovation explains why the brand started from scratch, which station exposes every weakness in a shoe, and why the launch moved up from 2027. The post Why PUMA Stopped Adapting Marathon Shoes for HYROX appeared first on Nice Kicks .",
+   "image": "https://www.nicekicks.com/files/2026/11/puma-hybrid-rcn-hyrox-nitro-elite-camo-on-foot-1-scaled.jpg",
+   "link": "https://www.nicekicks.com/puma-hybrid-rcn-hyrox-romain-girard-interview/",
+   "lang": "en",
+   "relatedBrands": [
+    "PUMA"
+   ]
+  },
+  {
+   "id": 11,
+   "title": "The Lore Behind ALD’s Surprisingly Sexy $400 Leather New Balances",
+   "source": "Highsnobiety",
+   "date": "2026-12-04",
+   "content": "Aimé Leon Dore just teamed up with an American heritage leather tannery for the very first all-leather New Balance 993. And the shoe is, like, really good.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/ald-new-balance/",
+   "lang": "en",
+   "relatedBrands": [
+    "NEW BALANCE"
+   ]
+  },
+  {
+   "id": 12,
+   "title": "The Best Nike Sneaker Releases This Week",
+   "source": "Highsnobiety",
+   "date": "2026-12-04",
+   "content": "This week of our Nike release round-up is all about performance tech that is also perfect for the streets.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/nike-sneaker-releases-december-week-1/",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 13,
    "title": "The 2010s' Quintessential Luxury Sneaker Returns With A Vengeance For 2027",
    "source": "Highsnobiety",
    "date": "2026-12-04",
@@ -142,7 +195,7 @@
    ]
   },
   {
-   "id": 10,
+   "id": 14,
    "title": "The Seven Best adidas Sneaker Releases This Week",
    "source": "Highsnobiety",
    "date": "2026-12-04",
@@ -155,33 +208,7 @@
    ]
   },
   {
-   "id": 11,
-   "title": "PUMA's Best Move This Season Has to Be Putting Haaland In C.P. Company",
-   "source": "Highsnobiety",
-   "date": "2026-12-04",
-   "content": "PUMA's new collection for Manchester City brought in C.P. Company, turning out a range of jerseys, jackets, and shorts fit for players and pub-watchers alike.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/puma-cp-company-manchester/",
-   "lang": "en",
-   "relatedBrands": [
-    "PUMA"
-   ]
-  },
-  {
-   "id": 12,
-   "title": "Nike's Tekken Homage Is Fit for a King",
-   "source": "Highsnobiety",
-   "date": "2026-12-04",
-   "content": "The Tekken x Nike Air Max 1 King drops alongside a companion Combo pair and, best of all, is wearable in-game inside Tekken 8.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/tekken-nike-air-max-1-king/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 13,
+   "id": 15,
    "title": "Nike 為 Devin Booker 最新 Book 3「WNBA ASW」剔除鞋側 Swoosh 標誌",
    "source": "Hypebeast 中文",
    "date": "2026-12-03",
@@ -194,7 +221,7 @@
    ]
   },
   {
-   "id": 14,
+   "id": 16,
    "title": "Westside Gunn 曝光聯乘 Saucony Grid Jazz 9 以珍稀皮革與 Griselda 細節點綴",
    "source": "Hypebeast 中文",
    "date": "2026-12-03",
@@ -207,7 +234,7 @@
    ]
   },
   {
-   "id": 15,
+   "id": 17,
    "title": "OTW by Vans x Nettspend 聯手解構拼貼 Half Cab 33 Decon",
    "source": "Hypebeast 中文",
    "date": "2026-12-03",
@@ -220,7 +247,7 @@
    ]
   },
   {
-   "id": 16,
+   "id": 18,
    "title": "IShowSpeed 推出獨立鞋履品牌 Balun 並發佈首款鞋型 Speedy 01",
    "source": "Hypebeast 中文",
    "date": "2026-12-03",
@@ -234,7 +261,7 @@
    ]
   },
   {
-   "id": 17,
+   "id": 19,
    "title": "Nike Strips the Side-Panel Swoosh From Devin Booker's Book 3 for \"WNBA ASW\"",
    "source": "Hypebeast",
    "date": "2026-12-03",
@@ -247,7 +274,7 @@
    ]
   },
   {
-   "id": 18,
+   "id": 20,
    "title": "Westside Gunn Unveils Collaborative Saucony Grid Jazz 9 With Exotic Leathers and Griselda Details",
    "source": "Hypebeast",
    "date": "2026-12-03",
@@ -260,7 +287,7 @@
    ]
   },
   {
-   "id": 19,
+   "id": 21,
    "title": "Joe Freshgoods Draws From Chicago Public School Uniforms for New Balance 990v3 \"Uniform Clothes\" Pack",
    "source": "Hypebeast",
    "date": "2026-12-03",
@@ -273,7 +300,7 @@
    ]
   },
   {
-   "id": 20,
+   "id": 22,
    "title": "OTW by Vans x Nettspend Patch Together the Half Cab 33 Decon",
    "source": "Hypebeast",
    "date": "2026-12-03",
@@ -286,7 +313,7 @@
    ]
   },
   {
-   "id": 21,
+   "id": 23,
    "title": "IShowSpeed Launches Independent Footwear Brand Balun With the Speedy 01",
    "source": "Hypebeast",
    "date": "2026-12-03",
@@ -301,20 +328,7 @@
    ]
   },
   {
-   "id": 22,
-   "title": "Did Nike’s Gyakusou Play Already Run Out of Steam?",
-   "source": "Highsnobiety",
-   "date": "2026-12-03",
-   "content": "Gyakusou, Nike, the industry of nostalgia and the bankruptcy of imagination.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/gyakusou-relaunch/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 23,
+   "id": 24,
    "title": "Dr. Martens 與 NEIGHBORHOOD 攜手重塑經典 Lowell Moc Toe 莫卡辛鞋",
    "source": "Hypebeast 中文",
    "date": "2026-12-02",
@@ -325,7 +339,7 @@
    "relatedBrands": []
   },
   {
-   "id": 24,
+   "id": 25,
    "title": "Studio Nicholson 與 ASICS 再次攜手打造極簡風格 HYPERSYNC 運動鞋",
    "source": "Hypebeast 中文",
    "date": "2026-12-02",
@@ -338,7 +352,7 @@
    ]
   },
   {
-   "id": 25,
+   "id": 26,
    "title": "Slam Jam 與 Dr. Martens 重新演繹 OUTLIER 1490 及 1461 鞋款酒紅配色",
    "source": "Hypebeast 中文",
    "date": "2026-12-02",
@@ -349,7 +363,7 @@
    "relatedBrands": []
   },
   {
-   "id": 26,
+   "id": 27,
    "title": "Vivobarefoot 推出全新《Dune: Part Three》聯乘鞋款 專為 Arrakis 沙漠而設",
    "source": "Hypebeast 中文",
    "date": "2026-12-02",
@@ -360,7 +374,7 @@
    "relatedBrands": []
   },
   {
-   "id": 27,
+   "id": 28,
    "title": "Dr. Martens and NEIGHBORHOOD Rework the Archive-Inspired Lowell Moc Toe Shoe",
    "source": "Hypebeast",
    "date": "2026-12-02",
@@ -373,7 +387,7 @@
    ]
   },
   {
-   "id": 28,
+   "id": 29,
    "title": "Studio Nicholson and ASICS Reunite for a Pared-Back Take on the HYPERSYNC Sneaker",
    "source": "Hypebeast",
    "date": "2026-12-02",
@@ -384,17 +398,6 @@
    "relatedBrands": [
     "ASICS"
    ]
-  },
-  {
-   "id": 29,
-   "title": "Slam Jam and Dr. Martens Revisit the OUTLIER 1490 and 1461 Silhouettes in Burgundy",
-   "source": "Hypebeast",
-   "date": "2026-12-02",
-   "content": "Summary Slam Jam and Dr. Martens are expanding their OUTLIER partnership with Burgundy editions of the 1490 Steel Toe boot and 1461 Steel Toe shoeInspired by a vintage Highlander Steel Toe boot from Luca Benini's personal archive, the models feature silver side lettering and a hidden \"HI MOM\" message revealed through wearShot at the Biennale Musica in Venice with Mechatok and Armature Globale, the collection launches on December 4 via Slam Jam and select global retailers Slam Jam and Dr. Martens are bringing back their OUTLIER 1490 Steel Toe boots and 1461 Steel Toe shoes in a new Burgundy colorway. Following their initial black-only release last year, the duo revisits a hue deeply rooted in Dr. Martens’ working-class and subcultural heritage through Slam Jam’s distinct lens.Originally sparked by a long-out-of-production vintage Highlander Steel Toe boot from Luca Benini’s personal archi",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F01%2Fslam-jam-dr-martens-outlier-1490-1461-silhouettes-burgundy-collaboration-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/slam-jam-dr-martens-outlier-1490-1461-silhouettes-burgundy-collaboration-release-info",
-   "lang": "en",
-   "relatedBrands": []
   },
   {
    "id": 30,
@@ -509,19 +512,6 @@
    "lang": "en",
    "relatedBrands": [
     "ADIDAS"
-   ]
-  },
-  {
-   "id": 39,
-   "title": "Michael Jordan’ 6 Best Moments in the Air Jordan 6",
-   "source": "Nice Kicks",
-   "date": "2026-11-06",
-   "content": "Every Air Jordan has its moments. The Air Jordan 6 has the moment: the shoe on Michael Jordan’s feet when he finally won it… The post Michael Jordan’ 6 Best Moments in the Air Jordan 6 appeared first on Nice Kicks .",
-   "image": "https://www.nicekicks.com/files/2026/11/air-jordan-6-lead-infrared.jpg",
-   "link": "https://www.nicekicks.com/michael-jordan-6-best-moments-in-the-air-jordan-6/",
-   "lang": "en",
-   "relatedBrands": [
-    "JORDAN"
    ]
   }
  ]
