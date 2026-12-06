@@ -1,5 +1,5 @@
 window.SNEAKER_DATA = {
- "updatedAt": "2026-12-06 13:05",
+ "updatedAt": "2026-12-07 00:43",
  "sources": {
   "releases": "Sole Retriever (JSON-LD)",
   "news": [
@@ -22,35 +22,103 @@ window.SNEAKER_DATA = {
   "NIKE",
   "PUMA",
   "REEBOK",
+  "SALOMON",
   "SAUCONY",
+  "UGG",
   "VANS"
  ],
  "releases": [],
  "news": [
   {
    "id": 1,
+   "title": "SOULGOODS 以長絨麂皮重新演繹 Salomon 經典 XA Pro 3D",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-06",
+   "content": "名稱： Salomon x SOULGOODS XA Pro 3D配色： 胡桃木色／深大地色／地衣綠SKU： L45471300建議零售價： $160 美元發售日期： 12 月 11 日發售點： SalomonSalomon 與北京街頭服飾品牌 SOULGOODS 攜手合作，以 XA Pro 3D 為藍本，將兩個深受不同環境影響的品牌結合在一起。SOULGOODS 源自一座擁有數百年歷史與文化傳統的城市，而 Salomon 則紮根於法國阿爾卑斯山腳下的 Annecy，當地的日常生活與自然及戶外環境息息相關。這次聯乘建基於雙方對世界的共同好奇心，並圍繞一個名為「Naturescape」的理念展開：這是一種設計與自然共存的願景，讓城市與戶外之間的界線逐漸模糊。這種理念也體現在材質上。XA Pro 熟悉的 Z 字型覆面改以猶如青苔或樹皮般的胡桃木啡色長絨麂皮重新打造，並搭配灰褐色網眼底層。擋泥板與鞋跟包裹著光滑的深啡色皮革，而鞋頭處印有 Salomon「S」標誌的淺地衣綠色橡膠鞋頭，則在前方增添了清新的礦物色調對比。Salomon 的機能結構在底層保持完好：保護性鞋頭、黑色 Quicklace 快拆鞋帶與鞋帶收納設計，以及提供穩定與支撐的 3D Advanced Chassis 底盤技術，啡色中底上也印有「3D Chassis」字樣。為應付從石屎街道到崎嶇山徑的無縫轉換，這款聯乘 XA Pro 3D 保留了 Salomon 的核心機能架構。加固的橡膠保護鞋頭能防止前腳掌磨損，並配備品牌標誌性的快速綁帶系統以確保穩固貼合。鞋底方面，立體中底融入了 Salomon 招牌的 3D Advanced Chassis 底盤技術，在不平坦的地形上提供抗扭穩定性、動作控制以及衝擊防護，並搭載耐磨且抓地力強的坑紋大底。記下時間，並密切留意 Hypebeast Drops 掌握最新發售情報。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fsoulgoods-salomon-xa-pro-3d-l45471300-walnut-dark-earth-lichen-collaboration-release-info-0.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/soulgoods-salomon-xa-pro-3d-l45471300-walnut-dark-earth-lichen-collaboration-release-info",
+   "lang": "zh",
+   "relatedBrands": [
+    "SALOMON"
+   ]
+  },
+  {
+   "id": 2,
    "title": "norda 推出沙漠色調 055 限量版越野跑鞋 藉此向超馬跑手 Rachel Entrekin 致敬",
    "source": "Hypebeast 中文",
    "date": "2026-12-06",
    "content": "鞋款名稱：norda 055 Rachel Entrekin Edition配色：待定貨號：待定建議零售價：$325 美元發售日期：12 月 10 日發售點：nordanorda 正式推出 055 Rachel Entrekin Edition，這款限量版厚底越野跑鞋由該名超馬跑手參與設計，並伴隨她度過了成績突飛猛進的 2026 年賽季。Entrekin 穿著 055 在 Cocodona 250 贏得總冠軍，並在 UTMB 中獲得女子組亞軍，此前她更在 Chianti 獲得季軍並取得參賽資格。她的專屬配色靈感來自 Sedona 的紅岩地貌，以及她奔跑過數百英里的沙漠景觀。Sienna 赭紅色作為底色定調，深紅色、灰米色與一抹鮮亮橙色從大底一路延伸至相配的鞋袋上。Entrekin 在聲明中表示：「這雙鞋體現了貫穿整個 Arizona 的溫暖紅色調，從 Flagstaff 的日落到大峽谷的岩層，在那裡我經歷了作為跑手最喜歡的一些時刻。」鞋內，度身訂製的鞋墊圖案印有「Why not you?」字句，這正是指引她在 Cocodona 走向勝利的信念。在沙漠靈感色調之下，這款極致緩震的 055 結構維持不變，專為在混合地形上快速、穩定地奔跑而打造。無縫開放式網眼 Dyneema 鞋面令鞋身極其堅固卻又非常輕巧，其編織結構可在炎熱的高強度運動中散熱。一體式襪套鞋領可阻擋泥土與碎石進入，並能穩定鎖定雙足，無論鞋帶綁得多緊都不受影響。腳下配備輕量的 Arnitel 中底，長距離奔跑依然能保持回彈力，全掌 Vibram Megagrip Elite 外底加上 5 毫米凸耳，能在多變路況中提供出色抓地力。norda 亦會將首週售出的每雙鞋的部分收益，捐贈予支援北美原住民女性參與跑步的非牟利組織 Native Women Run。此舉旨在向一位 Hopi 族女性致敬，她在 Entrekin 攀登 Elden、完成 Cocodona 最後 22 英里的過程中給予了她莫大的鼓勵。敬請設定提醒，搶先了解 Hypebeast Drops 接下來的最新發售情報。 View this post on ",
-   "image": "",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fnorda-055-rachel-entrekin-limited-edition-release-info-0.jpg?w=800&cbr=1&q=90&fit=max",
    "link": "https://hypebeast.com/zh/2026/12/norda-055-rachel-entrekin-limited-edition-release-info",
    "lang": "zh",
    "relatedBrands": []
   },
   {
-   "id": 2,
+   "id": 3,
+   "title": "SOULGOODS Reimagines Salomon’s Archival XA Pro 3D in Shaggy Suede",
+   "source": "Hypebeast",
+   "date": "2026-12-06",
+   "content": "Name: Salomon x SOULGOODS XA Pro 3DColorway: Walnut/Dark Earth/LichenSKU: L45471300MSRP: $160 USDRelease Date: December 11Where to Buy: SalomonSalomon and Beijing streetwear label SOULGOODS have joined forces on the XA Pro 3D, bringing together two brands shaped by very different surroundings. SOULGOODS comes from a city layered with centuries of history and cultural tradition, while Salomon is based in Annecy, at the foot of the French Alps, where daily life is tied closely to nature and the outdoors.The collaboration finds common ground in a shared curiosity about the world, built around a concept the brands call \"Naturescape\": a vision where design and nature coexist and the line between city and outdoors starts to blur. That idea shows up in the materials. The XA Pro's familiar zigzag overlays are rebuilt in shaggy, hairy suede in a walnut brown that looks almost like moss or bark, s",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F04%2Fsoulgoods-salomon-xa-pro-3d-l45471300-walnut-dark-earth-lichen-collaboration-release-info-0.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/soulgoods-salomon-xa-pro-3d-l45471300-walnut-dark-earth-lichen-collaboration-release-info",
+   "lang": "en",
+   "relatedBrands": [
+    "SALOMON",
+    "UGG"
+   ]
+  },
+  {
+   "id": 4,
    "title": "norda Honors Ultrarunner Rachel Entrekin With Limited-Edition Desert-Hued 055",
    "source": "Hypebeast",
    "date": "2026-12-06",
    "content": "Name: norda 055 Rachel Entrekin EditionColorway: TBCSKU: TBCMSRP: $325 USDRelease Date: December 10Where to Buy: nordanorda has introduced the 055 Rachel Entrekin Edition, a limited version of its high-stack trail shoe shaped by the ultrarunner who wore it through a breakout 2026 season.Entrekin raced the 055 to an outright win at the Cocodona 250 and second place among women at UTMB, after qualifying with a third-place finish at Chianti. Her custom colorway takes its cue from the red rock formations of Sedona and the desert landscape where she's logged hundreds of miles. A Sienna base sets the tone, with deep reds, dusty beige and flashes of bright orange running from the outsole all the way to the matching shoe bag.\"The shoe embodies the warm shades of red woven throughout Arizona, from the sunsets in Flagstaff to the rock layers of the Grand Canyon, where I've experienced some of my f",
-   "image": "",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F04%2Fnorda-055-rachel-entrekin-limited-edition-release-info-0.jpg?w=800&cbr=1&q=90&fit=max",
    "link": "https://hypebeast.com/2026/12/norda-055-rachel-entrekin-limited-edition-release-info",
    "lang": "en",
    "relatedBrands": []
   },
   {
-   "id": 3,
+   "id": 5,
+   "title": "Free The Youth Lands the Boldest Air Jordan Shoe of the Year",
+   "source": "Highsnobiety",
+   "date": "2026-12-06",
+   "content": "Accra-founded collective Free The Youth delivers the Free The Youth x Air Jordan 3 Desert Pink.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/free-the-youth-nike-air-jordan-3-desert-pink/",
+   "lang": "en",
+   "relatedBrands": [
+    "JORDAN"
+   ]
+  },
+  {
+   "id": 6,
+   "title": "adidas' Marvel Play Is Set to Be a Collector's Dream",
+   "source": "Highsnobiety",
+   "date": "2026-12-06",
+   "content": "Leading into Marvel's blockbuster Avengers: Doomsday, the Three Stripes drops the ultra-scarce Marvel x adidas Intimidation Low Dr. Doom.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/marvel-adidas-intimidation-dr-doom/",
+   "lang": "en",
+   "relatedBrands": [
+    "ADIDAS"
+   ]
+  },
+  {
+   "id": 7,
+   "title": "UNHEARDOF Adds to the Three Stripes Dog Pack",
+   "source": "Highsnobiety",
+   "date": "2026-12-06",
+   "content": "Founder Philip Lipschutz presents the UNHEARDOF x adidas Adistar Control 5 Doggy Runner in Glow Blue.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/unheardof-adidas-control-5-glow-blue/",
+   "lang": "en",
+   "relatedBrands": [
+    "ADIDAS"
+   ]
+  },
+  {
+   "id": 8,
    "title": "Free the Youth 重塑 Air Jordan 3 Retro 亮面漆皮及幻彩拼貼細節",
    "source": "Hypebeast 中文",
    "date": "2026-12-05",
@@ -64,12 +132,12 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 4,
+   "id": 9,
    "title": "Nike Hypervenom Phantom RGN 全新「Volt Glow」配色登場",
    "source": "Hypebeast 中文",
    "date": "2026-12-05",
    "content": "鞋款名稱：Nike Hypervenom Phantom RGN「Volt Glow」配色：Volt Glow/Black款式代碼：IX0123-700建議售價：$300 美元發售日期：2026 年 12 月據報 Nike 即將推出 Hypervenom Phantom RGN 的「Volt Glow」版本。這款足球鞋採用搶眼的綠色鞋面搭配黑色細節，以 Volt Glow/Black 配色呈現，延續了 Hypervenom 系列自首次亮相球場以來為人熟知的高辨識度外觀。鞋面是連結此鞋款傳統的主要元素。據悉，Nike 保留了初代 Hypervenom Phantom 的凹凸 NikeSkin 結構，正是 Neymar Jr. 在 2013 年穿著「Black/Citrus」首發配色時所用的材質。同一配色於 2025 年為 Hypervenom 的回歸揭開序幕，而這次的「Volt Glow」版本則將相同的紋理物料應用於更為鮮明的底色之上。在鞋底方面，其結構則推進了一個世代。據稱此版本捨棄了原版的底板，改為採用 Phantom III 的 FG（Firm Ground）硬地球場鞋底，將較近期的抓地配置置於復古鞋面之下。品牌標誌在鞋款上佔據了極大比例。兩個巨型的 Swoosh 標誌為設計焦點：一個環繞鞋頭，另一個則傾斜橫跨外側鞋跟。兩者均帶有類似蛇皮的光澤，在螢光綠色鞋面的映襯下折射出光芒，而黑色細節則為鮮綠色提供對比，令整體造型更顯俐落。設定提醒，緊貼 Hypebeast Drops 掌握最新發售情報。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2FtwNike-Hypervenom-Phantom-RGN-Volt-Glow-IX0123-700-Official-Images.jpg?w=800&cbr=1&q=90&fit=max",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2FNike-Hypervenom-Phantom-RGN-Volt-Glow-IX0123-700-Official-Images.jpg?w=800&cbr=1&q=90&fit=max",
    "link": "https://hypebeast.com/zh/2026/12/nike-hypervenom-phantom-rgn-volt-glow-ix0123-700-official-images",
    "lang": "zh",
    "relatedBrands": [
@@ -77,7 +145,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 5,
+   "id": 10,
    "title": "Free the Youth Reimagines the Air Jordan 3 Retro in Glossy Patent Leather and Iridescent Panels",
    "source": "Hypebeast",
    "date": "2026-12-05",
@@ -91,12 +159,12 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 6,
+   "id": 11,
    "title": "Nike Lights Up the Hypervenom Phantom RGN in \"Volt Glow\"",
    "source": "Hypebeast",
    "date": "2026-12-05",
    "content": "Name: Nike Hypervenom Phantom RGN “Volt Glow”Colorway: Volt Glow/BlackSKU: IX0123-700MSRP: $300 USDRelease Date: December 2026Nike is reportedly lining up a \"Volt Glow\" edition of the Hypervenom Phantom RGN. The boot pairs a loud green upper with black accents in a Volt Glow/Black colorway, keeping the high-visibility look the Hypervenom line has been known for since it first hit the pitch.The upper is the main link to the boot's roots. Nike reportedly kept the dimpled NikeSkin construction from the original Hypervenom Phantom, the boot Neymar Jr. wore in its \"Black/Citrus\" debut colorway in 2013. That same colorway kicked off the Hypervenom's comeback in 2025, and the \"Volt Glow\" pair applies the same textured skin to a much brighter base.Underfoot, the build moves forward a generation. Instead of the original's plate, this version reportedly uses the firm-ground soleplate from the Phan",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F04%2FtwNike-Hypervenom-Phantom-RGN-Volt-Glow-IX0123-700-Official-Images.jpg?w=800&cbr=1&q=90&fit=max",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F04%2FNike-Hypervenom-Phantom-RGN-Volt-Glow-IX0123-700-Official-Images.jpg?w=800&cbr=1&q=90&fit=max",
    "link": "https://hypebeast.com/2026/12/nike-hypervenom-phantom-rgn-volt-glow-ix0123-700-official-images",
    "lang": "en",
    "relatedBrands": [
@@ -104,7 +172,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 7,
+   "id": 12,
    "title": "An adidas Army Battle: The OG Military Sneaker Versus the Skate Spin-off",
    "source": "Highsnobiety",
    "date": "2026-12-05",
@@ -117,7 +185,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 8,
+   "id": 13,
    "title": "adidas’ Leading Loafer Means \"Big\" Business Now",
    "source": "Highsnobiety",
    "date": "2026-12-05",
@@ -130,7 +198,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 9,
+   "id": 14,
    "title": "Kyle Wilson's Getting His Own Swaggy Skate-Engineered Air Maxes",
    "source": "Highsnobiety",
    "date": "2026-12-05",
@@ -143,7 +211,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 10,
+   "id": 15,
    "title": "Nike’s Chanel-Coded Air Jordans Are Absurdly Chic",
    "source": "Highsnobiety",
    "date": "2026-12-05",
@@ -157,7 +225,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 11,
+   "id": 16,
    "title": "APB Just Stitched Together the Most Gorgeous Nike Dunks of the Year",
    "source": "Highsnobiety",
    "date": "2026-12-05",
@@ -170,20 +238,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 12,
-   "title": "This 'Reverse' Nike Classic Looks Good Either Way Around",
-   "source": "Highsnobiety",
-   "date": "2026-12-05",
-   "content": "Ahead of an expected Spring 2027 arrival, Nike reworks the familiar layout for the Nike Air Max 90 Reverse Infrared.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/nike-air-max-90-reverse-infrared/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 13,
+   "id": 17,
    "title": "Nike Kobe 6 Protro「Coals」聖誕節限定鞋款官方照片釋出",
    "source": "Hypebeast 中文",
    "date": "2026-12-04",
@@ -196,7 +251,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 14,
+   "id": 18,
    "title": "Aimé Leon Dore x New Balance 993 全新「Horween Leather」聯乘系列發布",
    "source": "Hypebeast 中文",
    "date": "2026-12-04",
@@ -209,7 +264,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 15,
+   "id": 19,
    "title": "ERL 推出「Sand」與「Oreo」兩款 Canvas Vamps 帆布鞋新色",
    "source": "Hypebeast 中文",
    "date": "2026-12-04",
@@ -220,7 +275,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 16,
+   "id": 20,
    "title": "Nike 為大學球隊專屬打造 Caitlin 1 最新「Arizona Wildcats」PE 配色",
    "source": "Hypebeast 中文",
    "date": "2026-12-04",
@@ -233,7 +288,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 17,
+   "id": 21,
    "title": "Reebok and Pierre Gasly Explored All Things Sport at Dubai Event",
    "source": "Hypebeast",
    "date": "2026-12-04",
@@ -246,7 +301,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 18,
+   "id": 22,
    "title": "Nike Channels Holiday Coal Traditions on the Kobe 6 Protro \"Coals\"",
    "source": "Hypebeast",
    "date": "2026-12-04",
@@ -259,7 +314,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 19,
+   "id": 23,
    "title": "Aimé Leon Dore and New Balance Dress the 993 in Full Horween Leather",
    "source": "Hypebeast",
    "date": "2026-12-04",
@@ -272,7 +327,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 20,
+   "id": 24,
    "title": "ERL Expands Its Footwear Lineup With \"Sand\" and \"Oreo\" Canvas Vamps",
    "source": "Hypebeast",
    "date": "2026-12-04",
@@ -283,7 +338,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 21,
+   "id": 25,
    "title": "Nike Crafts Exclusive Caitlin 1 \"Arizona Wildcats\" PE for the University Program",
    "source": "Hypebeast",
    "date": "2026-12-04",
@@ -296,7 +351,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 22,
+   "id": 26,
    "title": "Why PUMA Stopped Adapting Marathon Shoes for HYROX",
    "source": "Nice Kicks",
    "date": "2026-12-04",
@@ -309,7 +364,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 23,
+   "id": 27,
    "title": "Nike 為 Devin Booker 最新 Book 3「WNBA ASW」剔除鞋側 Swoosh 標誌",
    "source": "Hypebeast 中文",
    "date": "2026-12-03",
@@ -322,7 +377,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 24,
+   "id": 28,
    "title": "Westside Gunn 曝光聯乘 Saucony Grid Jazz 9 以珍稀皮革與 Griselda 細節點綴",
    "source": "Hypebeast 中文",
    "date": "2026-12-03",
@@ -335,7 +390,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 25,
+   "id": 29,
    "title": "OTW by Vans x Nettspend 聯手解構拼貼 Half Cab 33 Decon",
    "source": "Hypebeast 中文",
    "date": "2026-12-03",
@@ -348,7 +403,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 26,
+   "id": 30,
    "title": "IShowSpeed 推出獨立鞋履品牌 Balun 並發佈首款鞋型 Speedy 01",
    "source": "Hypebeast 中文",
    "date": "2026-12-03",
@@ -362,7 +417,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 27,
+   "id": 31,
    "title": "Nike Strips the Side-Panel Swoosh From Devin Booker's Book 3 for \"WNBA ASW\"",
    "source": "Hypebeast",
    "date": "2026-12-03",
@@ -375,7 +430,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 28,
+   "id": 32,
    "title": "Westside Gunn Unveils Collaborative Saucony Grid Jazz 9 With Exotic Leathers and Griselda Details",
    "source": "Hypebeast",
    "date": "2026-12-03",
@@ -388,7 +443,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 29,
+   "id": 33,
    "title": "Joe Freshgoods Draws From Chicago Public School Uniforms for New Balance 990v3 \"Uniform Clothes\" Pack",
    "source": "Hypebeast",
    "date": "2026-12-03",
@@ -401,31 +456,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 30,
-   "title": "OTW by Vans x Nettspend Patch Together the Half Cab 33 Decon",
-   "source": "Hypebeast",
-   "date": "2026-12-03",
-   "content": "Name: OTW by Vans x Nettspend Half Cab 33 DeconColorway: VN00114CBLKSKU: TBCMSRP: $160 USDRelease Date: December 3Where to Buy: VansOTW by Vans has teamed up with Virginia-born artist Nettspend on his own version of the Half Cab 33 Decon, turning the deconstructed skate mid-top into a patched-together piece that reflects the textures and attitude of his creative world.The collaborative shoe uses a mix of materials, layering a canvas toe cap with distressed embroidery, a pebble-grain leather overlay at the toe, ballistic nylon quarter panels and a grey camo ripstop that shows through on the sides. Black suede frames the build, while a faded, olive-toned camo canvas wraps the eyestay and collar, giving the upper a worn, sun-bleached contrast.Branding is layered across the shoe. A frayed, embroidered \"HALF CAB\" patch is stitched onto the lateral collar, a \"HALF CAB\" label sits on the tongue",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F02%2Fftotw-by-vans-nettspend-half-cab-33-decon-vn00114cblk-collaboration-release-info.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/otw-by-vans-nettspend-half-cab-33-decon-vn00114cblk-collaboration-release-info",
-   "lang": "en",
-   "relatedBrands": [
-    "VANS"
-   ]
-  },
-  {
-   "id": 31,
-   "title": "Dr. Martens 與 NEIGHBORHOOD 攜手重塑經典 Lowell Moc Toe 莫卡辛鞋",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-02",
-   "content": "摘要 Dr. Martens 與 NEIGHBORHOOD 再次攜手，以靈感源自檔案庫的 Lowell Moc Toe 鞋款為核心，展開全新聯乘篇章這款四孔鞋型採用優質麂皮鞋面、編織效果鞋頭、拉絲銀色最上層鞋孔，以及粗獷的煙燻色 BEN 大底，提升整體質感系列提供黑色與「Savannah Tan」沙色兩種配色，並配有雙品牌鞋墊，將透過 Dr. Martens 與 NEIGHBORHOOD 官方渠道於全球發售 Dr. Martens 與 NEIGHBORHOOD 再次攜手合作，帶來以 Lowell Moc Toe 鞋款為核心的全新聯乘篇章。是次合作立足於工藝、次文化真實性與講究細節的設計，由瀧澤伸介（Shinsuke Takizawa）主理的東京品牌重塑 Dr. Martens 典藏庫中的經典四孔鞋款。NEIGHBORHOOD 於 1994 年在裏原宿街頭創立，透過獨特的日系視角融合美國電單車文化、倫敦次文化與戶外機能元素。在最新發布的作品中，Lowell 採用優質麂皮製作，成為易於配搭的畫布。NEIGHBORHOOD 在鞋款上留下鮮明印記，引入編織效果的鞋面，彰顯品牌對材質與結構的熱忱。其他結構上的升級包括同色系鞋面縫線、加厚鞋領和拉絲銀色頂部鞋帶孔，並搭載堅固的煙燻色 BEN 外底。黑色麂皮配色延續 Dr. Martens 的標誌性沿條結構，並飾有相配的黑色沿條縫線；而 savannah 駝色麂皮版本則配搭該鞋履品牌經典的黃色沿條縫線。兩款設計均配備編織鞋帶及雙品牌標誌鞋墊。Dr. Martens x NEIGHBORHOOD Lowell Moc Toe 聯乘鞋款將於官方網站、指定 Dr. Martens 門店、指定 NEIGHBORHOOD 門店及全球指定 NEIGHBORHOOD 零售商發售。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fdr-martens-neighborhood-lowell-moc-toe-shoe-collaboration-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/dr-martens-neighborhood-lowell-moc-toe-shoe-collaboration-release-info",
-   "lang": "zh",
-   "relatedBrands": []
-  },
-  {
-   "id": 32,
+   "id": 34,
    "title": "Inside the adidas EVO SL 2: What Changed, What Didn’t and Why",
    "source": "Nice Kicks",
    "date": "2026-11-30",
@@ -438,7 +469,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 33,
+   "id": 35,
    "title": "Ducks of a Feather and Nike SB Celebrate Oregon’s Legendary Traditions",
    "source": "Nice Kicks",
    "date": "2026-11-27",
@@ -451,7 +482,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 34,
+   "id": 36,
    "title": "From Ye to MJ to DA: Three Untold Air Jordan 4 Stories",
    "source": "Nice Kicks",
    "date": "2026-11-25",
@@ -464,7 +495,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 35,
+   "id": 37,
    "title": "Nice Kicks Presents the Fourth Annual Sneaker of the Year (SOTY) Awards",
    "source": "Nice Kicks",
    "date": "2026-11-24",
@@ -475,7 +506,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 36,
+   "id": 38,
    "title": "Michael Jordan’s 4 Best Moments in the Air Jordan 4",
    "source": "Nice Kicks",
    "date": "2026-11-24",
@@ -488,7 +519,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 37,
+   "id": 39,
    "title": "No Marathon DNA: PUMA Unveils a Race Shoe Built Only for HYROX",
    "source": "Nice Kicks",
    "date": "2026-11-23",
@@ -501,7 +532,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 38,
+   "id": 40,
    "title": "Anthony Edwards and adidas Continue Their Signature Legacy With the AE 3",
    "source": "Nice Kicks",
    "date": "2026-11-16",
@@ -514,7 +545,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 39,
+   "id": 41,
    "title": "Devin Booker and Nike Turn the Page With the New Book 3",
    "source": "Nice Kicks",
    "date": "2026-11-16",
@@ -527,7 +558,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 40,
+   "id": 42,
    "title": "Fall Style Starts With adidas and the Essentials for Cooler Days",
    "source": "Nice Kicks",
    "date": "2026-11-10",
