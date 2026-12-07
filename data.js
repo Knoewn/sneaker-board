@@ -1,5 +1,5 @@
 window.SNEAKER_DATA = {
- "updatedAt": "2026-12-07 00:43",
+ "updatedAt": "2026-12-07 13:30",
  "sources": {
   "releases": "Sole Retriever (JSON-LD)",
   "news": [
@@ -16,7 +16,6 @@ window.SNEAKER_DATA = {
  ],
  "brands": [
   "ADIDAS",
-  "CROCS",
   "JORDAN",
   "NEW BALANCE",
   "NIKE",
@@ -24,13 +23,60 @@ window.SNEAKER_DATA = {
   "REEBOK",
   "SALOMON",
   "SAUCONY",
-  "UGG",
-  "VANS"
+  "UGG"
  ],
  "releases": [],
  "news": [
   {
    "id": 1,
+   "title": "Starcow 推出全新 adidas ZX 聯乘系列慶祝紮根巴黎 30 週年",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-07",
+   "content": "名稱： STARCOW x adidas ZX 8000 / ZX 600配色： Multi-colorSKU： LA5294, LA3461建議零售價： €160 - €170 歐元（約 $173 至 $184 美元）發售日期： 現已發售發售點： StarcowStarcow 與 adidas Consortium 攜手合作，推出兩雙 ZX 系列鞋款，以慶祝這間巴黎選物店成立 30 週年。回顧店舖的發展歷程，從 1996 年以 Just Cow 之名於巴黎市郊初登場，到後來以 Starcow 旗號遷至 Les Halles，這次的 ZX 8000 和 ZX 600 鞋舌標籤上均印有雙方名字及紀念年份。ZX 8000 由長毛麂皮、網眼布及 CORDURA 混合製成，將冷杉綠與綠松石色結合，並點綴紫色和橙色，這兩種顏色更延伸至迷彩內襯。以灰色為主的 ZX 600 帶來更強烈的對比，鞋面飾有鮮明的黃色鱷魚紋壓花皮革三間標誌。鞋墊內部印有「STARCOW, la marque aux 3 bandes」字樣，並覆蓋在虎紋迷彩之上。adidas Consortium x Starcow ZX 8000 及 ZX 600 每款全球限量 500 對，現已於 Starcow 官方網站及其巴黎旗艦店發售。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fstarcow-x-adidas-consortium-zx-8000-zx-600-la5294-la3461-collab-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/starcow-adidas-consortium-zx-8000-zx-600-la5294-la3461-collaboration-release-info",
+   "lang": "zh",
+   "relatedBrands": [
+    "ADIDAS"
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Justin Bieber 預告全新 SKYLRK Slo Pro 舒適懶人鞋",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-07",
+   "content": "摘要 Justin Bieber 在 Instagram 上率先預告即將推出的 SKYLRK Slo Pro 便鞋式運動鞋，展現沙色、紅色及綠色等配色這款無鞋帶鞋型搭載運動鞋底，選用麂皮包邊的帆布鞋面，搭配軟身針織假鞋舌與極厚實的鞋領墊邊SKYLRK Slo Pro 的官方發售日期及零售價格目前尚未公布 Justin Bieber 率先展示了其個人時尚品牌旗下的全新無鞋帶鞋款 SKYLRK Slo Pro。這位加拿大歌手在個人 Instagram 上發布了新鞋照片，並配上「new @skylrk loading……」的圖說。這款設計標誌著品牌回歸 SKYLRK 早期作品所奠定的輕鬆舒適美學。是次曝光的無鞋帶波鞋共有啡色、紅色和綠色三種配色，將休閒舒適與具結構感的鞋履設計融為一體。鞋身結構方面，鞋頭及下半部飾有一圈絨面革，而鞋面大部分範圍則以帆布覆蓋。內部及鞋口處採用柔軟布料作內襯，假鞋舌上亦鋪有柔軟的平紋針織布料，並配備極具厚實襯墊的腳踝鞋領與鞋頂，最後搭載波鞋鞋底。有別於早前推出的 SKYLRK 模製洗澡拖鞋及綁帶波鞋等鞋款，Slo Pro 重新連結了品牌以寬鬆、講求舒適度為本的設計初衷。 View this post on InstagramA post shared by Justin Bieber (@lilbieber) View this post on InstagramA post shared by Justin Bieber (@lilbieber) View this post on InstagramA post shared by Justin Bieber (@lilbieber) View this post on InstagramA post shared by Justin Bieber (@lilbieber) Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fjustin-bieber-teases-cozy-skylrk-slo-pro-slip-on-sneaker-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/justin-bieber-teases-cozy-skylrk-slo-pro-slip-on-sneaker",
+   "lang": "zh",
+   "relatedBrands": []
+  },
+  {
+   "id": 3,
+   "title": "Starcow Honors 30 Years of Paris Roots With New adidas ZX Collaboration",
+   "source": "Hypebeast",
+   "date": "2026-12-07",
+   "content": "Name: STARCOW x adidas ZX 8000 / ZX 600Colorway: Multi-colorSKU: LA5294, LA3461MSRP: €160 - €170 EUR (approx. $173 USD to $184 USD)Release Date: Available NowWhere to Buy: StarcowStarcow and adidas Consortium are joining forces to celebrate the Parisian boutique’s 30th anniversary with a two-pair ZX pack. Tracing the store’s evolution from its 1996 debut as Just Cow in the Paris suburbs to its move to Les Halles under the Starcow banner, both the ZX 8000 and ZX 600 feature a shared tongue label pairing the two names alongside commemorative anniversary dates.Built from a mix of long-haired suede, mesh, and CORDURA, the ZX 8000 combines fir green and turquoise with hits of purple and orange, carrying the latter two hues onto its camo lining. Providing a sharper contrast, the predominantly gray ZX 600 highlights yellow croc-embossed leather Three Stripes across the upper. Inside, the insole",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F06%2Fstarcow-x-adidas-consortium-zx-8000-zx-600-la5294-la3461-collab-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/starcow-adidas-consortium-zx-8000-zx-600-la5294-la3461-collaboration-release-info",
+   "lang": "en",
+   "relatedBrands": [
+    "ADIDAS"
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Justin Bieber Teases Cozy SKYLRK Slo Pro Slip-On Sneaker",
+   "source": "Hypebeast",
+   "date": "2026-12-07",
+   "content": "Summary Justin Bieber has previewed the upcoming SKYLRK Slo Pro slip-on sneaker on Instagram in tan, red, and green colorwaysBuilt on a sneaker sole, the lace-free silhouette features a suede-trimmed canvas upper with a soft jersey faux tongue and ultra-padded ankle collarOfficial release dates and retail pricing for the SKYLRK Slo Pro have yet to be announced Justin Bieber has offered an early look at the SKYLRK Slo Pro, a new slip-on silhouette from his fashion label. Unveiled via the Canadian artist’s Instagram page alongside the caption \"new @skylrk loading……,\" the model marks a return to the relaxed, cozy aesthetic that defined SKYLRK’s earliest releases.Previewed in three colorways—Tan, Red, and Green—the lace-free sneaker blends casual comfort with structured footwear tooling. Its construction begins with a ring of suede wrapping the toe and lower upper panel, while canvas covers ",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F06%2Fjustin-bieber-teases-cozy-skylrk-slo-pro-slip-on-sneaker-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/justin-bieber-teases-cozy-skylrk-slo-pro-slip-on-sneaker",
+   "lang": "en",
+   "relatedBrands": []
+  },
+  {
+   "id": 5,
    "title": "SOULGOODS 以長絨麂皮重新演繹 Salomon 經典 XA Pro 3D",
    "source": "Hypebeast 中文",
    "date": "2026-12-06",
@@ -43,7 +89,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 2,
+   "id": 6,
    "title": "norda 推出沙漠色調 055 限量版越野跑鞋 藉此向超馬跑手 Rachel Entrekin 致敬",
    "source": "Hypebeast 中文",
    "date": "2026-12-06",
@@ -54,7 +100,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 3,
+   "id": 7,
    "title": "SOULGOODS Reimagines Salomon’s Archival XA Pro 3D in Shaggy Suede",
    "source": "Hypebeast",
    "date": "2026-12-06",
@@ -68,7 +114,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 4,
+   "id": 8,
    "title": "norda Honors Ultrarunner Rachel Entrekin With Limited-Edition Desert-Hued 055",
    "source": "Hypebeast",
    "date": "2026-12-06",
@@ -79,7 +125,73 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 5,
+   "id": 9,
+   "title": "SNS' Waterproof adidas Sneaker Puts on a New-Old Rain Coat After 10 Years",
+   "source": "Highsnobiety",
+   "date": "2026-12-06",
+   "content": "Sneakersnstuff cooks up a blue & yellow Stockholm GORE-TEX sneaker inspired by an OG colorway.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/sneakersnstuff-adidas-stockholm-gore-tex/",
+   "lang": "en",
+   "relatedBrands": [
+    "ADIDAS"
+   ]
+  },
+  {
+   "id": 10,
+   "title": "adidas’ Luxe Military Sneaker Even Looks Good as a \"Vintage\" Runner",
+   "source": "Highsnobiety",
+   "date": "2026-12-06",
+   "content": "adidas introduces the BW Army Trainer, a vintage-style, retro runner-coded remix of the military sneaker.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/adidas-bw-army-trainer/",
+   "lang": "en",
+   "relatedBrands": [
+    "ADIDAS"
+   ]
+  },
+  {
+   "id": 11,
+   "title": "Joe Freshgoods Turns a Denim Uniform Into Jean-ius New Balance Dad Shoes",
+   "source": "Highsnobiety",
+   "date": "2026-12-06",
+   "content": "Joe Freshgoods reveals his latest New Balance 990v3 sneaker \"Uniform Clothes\" collaboration, which includes a full-denim dad shoe.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/joe-freshgoods-new-balance-990v3-denim/",
+   "lang": "en",
+   "relatedBrands": [
+    "NEW BALANCE"
+   ]
+  },
+  {
+   "id": 12,
+   "title": "Nike Made a Brogue Banger Out of Its Comfiest Air Max",
+   "source": "Highsnobiety",
+   "date": "2026-12-06",
+   "content": "Nike puts a tux on the Air Max 90, resulting in this dressy take with brogue details & fringes. Here's everything on the new release.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/nike-air-max-90-fringe-black-white/",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 13,
+   "title": "Nike's Gorpy Winterized Air Jordans Thrive in Bad Weather",
+   "source": "Highsnobiety",
+   "date": "2026-12-06",
+   "content": "The winter-ready Air Jordan 1 Element Low GORE-TEX sneaker lands in a new \"Dark Obsidian\" colorway just in time for the cold weather.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/jordan-1-element-low-gore-tex-dark-obsidian/",
+   "lang": "en",
+   "relatedBrands": [
+    "JORDAN",
+    "NIKE"
+   ]
+  },
+  {
+   "id": 14,
    "title": "Free The Youth Lands the Boldest Air Jordan Shoe of the Year",
    "source": "Highsnobiety",
    "date": "2026-12-06",
@@ -92,7 +204,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 6,
+   "id": 15,
    "title": "adidas' Marvel Play Is Set to Be a Collector's Dream",
    "source": "Highsnobiety",
    "date": "2026-12-06",
@@ -105,7 +217,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 7,
+   "id": 16,
    "title": "UNHEARDOF Adds to the Three Stripes Dog Pack",
    "source": "Highsnobiety",
    "date": "2026-12-06",
@@ -118,7 +230,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 8,
+   "id": 17,
    "title": "Free the Youth 重塑 Air Jordan 3 Retro 亮面漆皮及幻彩拼貼細節",
    "source": "Hypebeast 中文",
    "date": "2026-12-05",
@@ -132,7 +244,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 9,
+   "id": 18,
    "title": "Nike Hypervenom Phantom RGN 全新「Volt Glow」配色登場",
    "source": "Hypebeast 中文",
    "date": "2026-12-05",
@@ -145,7 +257,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 10,
+   "id": 19,
    "title": "Free the Youth Reimagines the Air Jordan 3 Retro in Glossy Patent Leather and Iridescent Panels",
    "source": "Hypebeast",
    "date": "2026-12-05",
@@ -159,7 +271,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 11,
+   "id": 20,
    "title": "Nike Lights Up the Hypervenom Phantom RGN in \"Volt Glow\"",
    "source": "Hypebeast",
    "date": "2026-12-05",
@@ -172,7 +284,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 12,
+   "id": 21,
    "title": "An adidas Army Battle: The OG Military Sneaker Versus the Skate Spin-off",
    "source": "Highsnobiety",
    "date": "2026-12-05",
@@ -185,7 +297,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 13,
+   "id": 22,
    "title": "adidas’ Leading Loafer Means \"Big\" Business Now",
    "source": "Highsnobiety",
    "date": "2026-12-05",
@@ -198,47 +310,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 14,
-   "title": "Kyle Wilson's Getting His Own Swaggy Skate-Engineered Air Maxes",
-   "source": "Highsnobiety",
-   "date": "2026-12-05",
-   "content": "Kyle Wilson designs a cool Nike SB Air Max 95 sneaker featuring metallic streaks & pieces of home a.k.a London.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/kyle-wilson-nike-sb-air-max-95-sneakers/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 15,
-   "title": "Nike’s Chanel-Coded Air Jordans Are Absurdly Chic",
-   "source": "Highsnobiety",
-   "date": "2026-12-05",
-   "content": "The Air Jordan 1 Mid gets a Chanel-ish makeover with red quilted leather uppers. It's like the iconic Flap Bag in Jumpman shoe form.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/jordan-1-mid-quilted-red/",
-   "lang": "en",
-   "relatedBrands": [
-    "JORDAN",
-    "NIKE"
-   ]
-  },
-  {
-   "id": 16,
-   "title": "APB Just Stitched Together the Most Gorgeous Nike Dunks of the Year",
-   "source": "Highsnobiety",
-   "date": "2026-12-05",
-   "content": "APB ends 2026 on a good note with the release of its extra-textural Nike Dunk Low sneaker collaboration. Here's everything we know.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/apb-nike-dunk-low-2026/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 17,
+   "id": 23,
    "title": "Nike Kobe 6 Protro「Coals」聖誕節限定鞋款官方照片釋出",
    "source": "Hypebeast 中文",
    "date": "2026-12-04",
@@ -251,7 +323,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 18,
+   "id": 24,
    "title": "Aimé Leon Dore x New Balance 993 全新「Horween Leather」聯乘系列發布",
    "source": "Hypebeast 中文",
    "date": "2026-12-04",
@@ -264,7 +336,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 19,
+   "id": 25,
    "title": "ERL 推出「Sand」與「Oreo」兩款 Canvas Vamps 帆布鞋新色",
    "source": "Hypebeast 中文",
    "date": "2026-12-04",
@@ -275,7 +347,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 20,
+   "id": 26,
    "title": "Nike 為大學球隊專屬打造 Caitlin 1 最新「Arizona Wildcats」PE 配色",
    "source": "Hypebeast 中文",
    "date": "2026-12-04",
@@ -288,7 +360,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 21,
+   "id": 27,
    "title": "Reebok and Pierre Gasly Explored All Things Sport at Dubai Event",
    "source": "Hypebeast",
    "date": "2026-12-04",
@@ -301,7 +373,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 22,
+   "id": 28,
    "title": "Nike Channels Holiday Coal Traditions on the Kobe 6 Protro \"Coals\"",
    "source": "Hypebeast",
    "date": "2026-12-04",
@@ -314,7 +386,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 23,
+   "id": 29,
    "title": "Aimé Leon Dore and New Balance Dress the 993 in Full Horween Leather",
    "source": "Hypebeast",
    "date": "2026-12-04",
@@ -327,7 +399,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 24,
+   "id": 30,
    "title": "ERL Expands Its Footwear Lineup With \"Sand\" and \"Oreo\" Canvas Vamps",
    "source": "Hypebeast",
    "date": "2026-12-04",
@@ -338,7 +410,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 25,
+   "id": 31,
    "title": "Nike Crafts Exclusive Caitlin 1 \"Arizona Wildcats\" PE for the University Program",
    "source": "Hypebeast",
    "date": "2026-12-04",
@@ -351,7 +423,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 26,
+   "id": 32,
    "title": "Why PUMA Stopped Adapting Marathon Shoes for HYROX",
    "source": "Nice Kicks",
    "date": "2026-12-04",
@@ -364,7 +436,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 27,
+   "id": 33,
    "title": "Nike 為 Devin Booker 最新 Book 3「WNBA ASW」剔除鞋側 Swoosh 標誌",
    "source": "Hypebeast 中文",
    "date": "2026-12-03",
@@ -377,7 +449,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 28,
+   "id": 34,
    "title": "Westside Gunn 曝光聯乘 Saucony Grid Jazz 9 以珍稀皮革與 Griselda 細節點綴",
    "source": "Hypebeast 中文",
    "date": "2026-12-03",
@@ -390,34 +462,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 29,
-   "title": "OTW by Vans x Nettspend 聯手解構拼貼 Half Cab 33 Decon",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-03",
-   "content": "名稱： OTW by Vans x Nettspend Half Cab 33 Decon配色： VN00114CBLK型號： 待定建議售價： $160 美元發售日期： 12 月 3 日購買點： VansOTW by Vans 今番攜手來自 Virginia 的藝術家 Nettspend，以其獨特視角演繹 Half Cab 33 Decon，將這款解構風格的中筒滑板鞋化為充滿拼貼細節的單品，呼應他創作世界中的質感與態度。此聯乘鞋款運用多重材質，結合帶有仿舊刺繡的帆布鞋頭、卵石紋皮革覆面、彈道尼龍側板，以及從側面透出的灰色迷彩防撕裂布料。黑色麂皮勾勒整體輪廓，而褪色的橄欖綠迷彩帆布則包覆鞋眼和鞋領，為鞋面營造出猶如日曬般的磨損對比效果。品牌標誌在鞋款上層層交疊。鞋領外側縫有邊緣磨損的「HALF CAB」刺繡布章，鞋舌飾有「HALF CAB」標籤，鞋墊則印有 Early Life Crisis 圖案及「OTW by Vans」和「nettspend」標誌。最引人注目的配件是一條串聯於鞋帶上、以波子鏈連接的拋光銀色 Nettspend 狗牌，上面刻有其名字和迷你 Vans 標誌。鞋款預先穿上黑色上蠟棉質鞋帶，並附有白色上蠟棉質與粉紅色降落傘繩鞋帶可供替換，在宣傳照中亦展示了粉色與白色鞋帶混搭的效果。為這豐富鞋面作結的是俐落的黑色硫化中底，配搭 Vans 標誌性的深色生膠窩夫大底。鞋款將附有印上 Nettspend 名字的黑底黑格紋鞋盒。設定提醒，緊貼 Hypebeast Drops 掌握最新發售情報。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fftotw-by-vans-nettspend-half-cab-33-decon-vn00114cblk-collaboration-release-info.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/otw-by-vans-nettspend-half-cab-33-decon-vn00114cblk-collaboration-release-info",
-   "lang": "zh",
-   "relatedBrands": [
-    "VANS"
-   ]
-  },
-  {
-   "id": 30,
-   "title": "IShowSpeed 推出獨立鞋履品牌 Balun 並發佈首款鞋型 Speedy 01",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-03",
-   "content": "摘要 三度榮獲 Streamer of the Year 的 IShowSpeed 正式推出其獨立鞋履品牌 Balun，並同步發佈首發鞋款 Speedy 01。這款無鞋帶的套腳鞋款採用 EVA 泡棉打造，前掌配備多排透氣孔，並結合刻紋線條俐落、帶有粗獷抓地紋路的鞋底單元。該鞋款已在 Balun 官方網站列出數十款單色配色，定價為 $60 美元，官方發售日期尚待公佈。 由 IShowSpeed 創立的全新獨立鞋履品牌 Balun 正式發佈了首款鞋型 Speedy 01。繼品牌官方網站與社交平台亮相後，這位擁有超過 1.8 億名粉絲、並三度奪得年度最佳實況主殊榮的紅人，正式以一款充滿雕塑感的 EVA 泡綿 Slip-on 鞋款進軍鞋履界。Speedy 01 與 Yeezy Foam Runner 及 Crocs Classic Clog 屬於同一類別，採用無鞋帶結構設計，前掌部分設有多排透氣孔。鞋底方面，此鞋款搭載具備立體輪廓的鞋底模組，並配備粗獷的抓地紋路。目前 Balun 官方網站上已預告數十款簡約的單色配色「即將推出」。隨着今次發佈，Speed 與 Kai Cenat、Justin Bieber、J. Cole 及 Ye 等文化界代表人物一樣，正式建立了自己的獨立鞋履品牌。Balun 的品牌語言與視覺形象強烈主打運動性能，這與 Speed 為人熟知的運動天賦互相呼應，亦成為其與同期品牌的不同之處。雖然粉絲目前可透過 品牌官方網站 註冊以獲取最新資訊，但這款定價 $60 美元的鞋款，其確切發售日期仍有待確認。 View this post on InstagramA post shared by IShowSpeed (@ishowspeed) Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fishowspeed-launches-independent-footwear-brand-balun-speedy-01-launch-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/ishowspeed-launches-independent-footwear-brand-balun-speedy-01-launch-release-info",
-   "lang": "zh",
-   "relatedBrands": [
-    "ADIDAS",
-    "CROCS"
-   ]
-  },
-  {
-   "id": 31,
+   "id": 35,
    "title": "Nike Strips the Side-Panel Swoosh From Devin Booker's Book 3 for \"WNBA ASW\"",
    "source": "Hypebeast",
    "date": "2026-12-03",
@@ -430,33 +475,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 32,
-   "title": "Westside Gunn Unveils Collaborative Saucony Grid Jazz 9 With Exotic Leathers and Griselda Details",
-   "source": "Hypebeast",
-   "date": "2026-12-03",
-   "content": "Summary Westside Gunn has introduced a collaborative Grid Jazz 9 crafted from snakeskin-embossed leather, hair-on leather, and quilted nubuckFinished with satin lining, a red translucent outsole, and an embroidered scorpion, the shoe includes a US-exclusive scorpion tagThe pair launches first through an exclusive EQL raffle running from December 2 to December 3, with winners selected on December 4 Westside Gunn has officially introduced the collaborative Saucony Grid Jazz 9. Blending exotic textures with signature label motifs, the upcoming release outfits the silhouette in an array of contrasting materials and custom co-branded details.Constructed with a striking combination of snakeskin-embossed and hair-on leathers, the upper is further accented by quilted nubuck panels. Inside, a smooth satin lining elevates the build, while a red translucent outsole anchors the design underfoot.Sign",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F02%2Fwestside-gunn-collaborative-saucony-grid-jazz-9-exotic-leathers-griselda-details-raffle-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/westside-gunn-collaborative-saucony-grid-jazz-9-exotic-leathers-griselda-details-raffle-release-info",
-   "lang": "en",
-   "relatedBrands": [
-    "SAUCONY"
-   ]
-  },
-  {
-   "id": 33,
-   "title": "Joe Freshgoods Draws From Chicago Public School Uniforms for New Balance 990v3 \"Uniform Clothes\" Pack",
-   "source": "Hypebeast",
-   "date": "2026-12-03",
-   "content": "Summary Joe Freshgoods has officially unveiled his three-pair New Balance 990v3 \"Uniform Clothes\" pack inspired by Chicago public school uniformsThe lineup comprises the brown leather \"Chocolate Milk,\" tan suede \"Super Donut,\" and light wash blue denim \"Half a Day\" colorwaysOfficial pricing, retailers, and a release date have yet to be announced New Balance and Joe Freshgoods have officially unveiled the New Balance 990v3 \"Uniform Clothes\" pack. Drawing direct inspiration from Chicago public school uniforms, the collaborative capsule brings nostalgic storytelling to the classic runner across a trio of distinct colorways.Each of the three iterations in the \"Uniform Clothes\" pack highlights a distinct material execution and thematic nod. Leading the lineup is the \"Chocolate Milk\" colorway, which pairs a rich brown leather build with contrasting baby blue accents. Alongside it, the \"Super D",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F02%2Fjoe-freshgoods-new-balance-990v3-uniform-clothes-pack-first-look-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/joe-freshgoods-new-balance-990v3-uniform-clothes-pack-first-look",
-   "lang": "en",
-   "relatedBrands": [
-    "NEW BALANCE"
-   ]
-  },
-  {
-   "id": 34,
+   "id": 36,
    "title": "Inside the adidas EVO SL 2: What Changed, What Didn’t and Why",
    "source": "Nice Kicks",
    "date": "2026-11-30",
@@ -469,7 +488,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 35,
+   "id": 37,
    "title": "Ducks of a Feather and Nike SB Celebrate Oregon’s Legendary Traditions",
    "source": "Nice Kicks",
    "date": "2026-11-27",
@@ -482,7 +501,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 36,
+   "id": 38,
    "title": "From Ye to MJ to DA: Three Untold Air Jordan 4 Stories",
    "source": "Nice Kicks",
    "date": "2026-11-25",
@@ -495,7 +514,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 37,
+   "id": 39,
    "title": "Nice Kicks Presents the Fourth Annual Sneaker of the Year (SOTY) Awards",
    "source": "Nice Kicks",
    "date": "2026-11-24",
@@ -506,7 +525,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 38,
+   "id": 40,
    "title": "Michael Jordan’s 4 Best Moments in the Air Jordan 4",
    "source": "Nice Kicks",
    "date": "2026-11-24",
@@ -519,7 +538,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 39,
+   "id": 41,
    "title": "No Marathon DNA: PUMA Unveils a Race Shoe Built Only for HYROX",
    "source": "Nice Kicks",
    "date": "2026-11-23",
@@ -532,7 +551,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 40,
+   "id": 42,
    "title": "Anthony Edwards and adidas Continue Their Signature Legacy With the AE 3",
    "source": "Nice Kicks",
    "date": "2026-11-16",
@@ -545,7 +564,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 41,
+   "id": 43,
    "title": "Devin Booker and Nike Turn the Page With the New Book 3",
    "source": "Nice Kicks",
    "date": "2026-11-16",
@@ -558,7 +577,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 42,
+   "id": 44,
    "title": "Fall Style Starts With adidas and the Essentials for Cooler Days",
    "source": "Nice Kicks",
    "date": "2026-11-10",
