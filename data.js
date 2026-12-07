@@ -1,5 +1,5 @@
 window.SNEAKER_DATA = {
- "updatedAt": "2026-12-07 13:30",
+ "updatedAt": "2026-12-08 05:14",
  "sources": {
   "releases": "Sole Retriever (JSON-LD)",
   "news": [
@@ -16,19 +16,72 @@ window.SNEAKER_DATA = {
  ],
  "brands": [
   "ADIDAS",
+  "ASICS",
   "JORDAN",
+  "MIZUNO",
   "NEW BALANCE",
   "NIKE",
   "PUMA",
-  "REEBOK",
   "SALOMON",
-  "SAUCONY",
-  "UGG"
+  "UGG",
+  "VANS"
  ],
  "releases": [],
  "news": [
   {
    "id": 1,
+   "title": "Marvel 為 adidas Adizero Electric II 換上「Dr. Doom」裝甲",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-07",
+   "content": "名稱：Marvel x adidas Adizero Electric II「Dr. Doom」配色：Iron Metallic/Collegiate Green/Silver Metallic款式編號：KH5536建議零售價：$100 美元發售日期：現已發售購買連結：adidasMarvel x adidas Adizero Electric II 以主打速度與實戰性能的足球釘鞋為基礎，並塗上金屬飾面以致敬 Marvel 的悠久歷史。灰色配色靈感來自 Doctor Doom 的裝甲，並作為 adidas 《Avengers: Doomsday》陣容的一部分登場。鞋面混合了合成與紡織物料，保持輕巧之餘亦能承受整個賽季的考驗。金屬表面在視覺上成為焦點，以搶眼細節打破灰色的單調，而內部則採用柔軟的紡織內裡，確保在長時間訓練和比賽時保持舒適。貼合度與鎖定性能保持簡約。adidas 為此釘鞋配備標準剪裁與傳統綁帶設計，旨在讓雙腳在突然改變方向和急轉彎時保持穩定。在鞋底方面，多場地外底提供適應不同地面的抓地力，讓同一雙鞋能從天然草地過渡至人造草皮，無需更換裝備。與 Marvel 的連繫完全體現在外觀處理上。adidas 保留了 Electric II 的性能結構，讓金屬處理和對比細節來傳達角色故事。設計呼應了 Doctor Doom 的裝甲和綠色披風，將這款釘鞋與電影上映前推出的大量 Doom 主題系列聯繫起來。 View this post on Instagram A post shared by adidas Football (@adidasusfootball)設定提醒，隨時掌握 Hypebeast Drops 的最新發售資訊。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2FMarvel-adidas-Adizero-Electric-II-Dr-Doom-KH5536-Release-Info.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/marvel-adidas-adizero-electric-ii-dr-doom-kh5536-release-info",
+   "lang": "zh",
+   "relatedBrands": [
+    "ADIDAS"
+   ]
+  },
+  {
+   "id": 2,
+   "title": "P.A.M. 為 ASICS GEL-Stratus MC 換上抽鬚牛仔布裝束",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-07",
+   "content": "名稱： P.A.M. x ASICS SportStyle GEL-STRATUS MC配色： Black/Black型號： 1203B168-002建議零售價： 約 ¥19,800 JPY（約 $123 USD）發售日期： 12 月 10 日發售點： ASICSPerks and Mini（P.A.M.）與 ASICS SportStyle 再次攜手合作，呈現這家紮根 Melbourne 的工作室所稱的首個全球 ASICS 聯乘企劃。繼 2026 年 8 月推出印有星星圖案的「Crafts for Minds」系列後，雙方再次以 GEL-STRATUS MC 為藍本，將其重塑成低調的「Black/Black」配色。此鞋款從 GEL-STRATUS 4 跑鞋中汲取靈感，將透氣網眼底層與合成皮革覆面，疊加在以 2010 年代為靈感、配備內置鞋跟 GEL 緩震技術的 GEL-JOG MC 鞋底單元之上。而亮點則落在岡山編織的牛仔布飾面上，該地自江戶時代起便以棉花及靛藍染工藝聞名。抽鬚布料保留了原始的未收邊設計，帶來微妙的同色系紋理。網版印刷與反光細節在深色鞋身上閃爍，搭配銀色 ASICS 條紋，以及鞋跟處描繪 P.A.M. 標誌性海膽圖案的白色線條。聯乘鞋墊、訂製編織藝術標籤，以及隱藏在足弓下的奶油色點綴，令整體設計更臻完美。P.A.M. x ASICS SportStyle GEL-STRATUS MC 於 12 月 3 日在 P.A.M. 實體店率先發售後，預計將於 12 月 10 日透過 ASICS 官方網站及指定零售商迎來全球發售。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fpam-x-asics-gel-stratus-mc-collab-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/p-a-m-asics-gel-stratus-mc-collaboration-release-info",
+   "lang": "zh",
+   "relatedBrands": [
+    "ASICS"
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Nike 與 Zellerfeld 復刻 3D 打印鞋款 AIRMAX 1000.3「Oat」配色",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-07",
+   "content": "名稱： Nike x Zellerfeld AIRMAX 1000.3「Oat」配色： Oat/Arctic GreenSKU： JV2916-002建議零售價： $180 美元發售日期： 12 月 10 日（Zellerfeld）、12 月 16 日（SNKRS）發售點： Zellerfeld、Nike SNKRSNike 與 Zellerfeld 推出「Oat/Arctic Green」配色的 AIRMAX 1000.3，為 3D 打印 AIRMAX 1000 的演進帶來圓滿成果。新作復刻了 2025 年限量發售的單色「Oat」配色，並搭配 Arctic Green Air 氣墊。來到第三代，此鞋款將 1987 年原版 Air Max 1 擋泥板的流暢線條，轉化為富雕塑感的無鞋帶 Slip-on 設計。溫暖中性的「Oat」色調透過對比鮮明的 3D 打印紋理營造出視覺深度：光滑的啞面波浪形面板從鞋頭延伸至中足，再向上融入向外展開的鞋跟領口；而鞋面、打孔內裡及下半部擋泥板則採用了結構更開闊、仿如布料的 ZellerMESH™ 網眼材質製成。這種靈活的網眼物料經過精心設計，減少了用料以打造更輕巧耐用的結構，能自然貼合腳型；而柔軟的同色系中底配上坑紋深刻的外底，則讓腳底的緩震系統更全面發揮作用，提供靈敏的回彈腳感。品牌標誌與裝飾細節無縫融入 3D 打印結構中，省去了傳統的縫線或額外硬件。外側光滑的波浪面板上點綴了俐落的小型同色系凹陷 Swoosh 標誌；鞋跟則採用更大膽的設計，將凸起的垂直「AIR」字樣直接模塑於富紋理的鞋跟穩定器上。為了打破單一色調，嵌入鞋跟的可見式 Air 氣墊展現出亮澤半透明的 Arctic Green 點綴，氣墊視窗內更印有鮮明的白色「AIRMAX 1000」字樣。敬請設定提醒，並密切留意 Hypebeast Drops 掌握最新發售資訊。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fnike-zellerfeld-airmax-1000-3-oat-arctic-green-jv2916-002-collaboration-official-images-release-info-0.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/nike-zellerfeld-airmax-1000-3-oat-arctic-green-jv2916-002-collaboration-official-images-release-info",
+   "lang": "zh",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 4,
+   "title": "塗鴉遇上印花：全新 GALLERY DEPT. x OTW by Vans 聯乘鞋款發布",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-07",
+   "content": "名稱： GALLERY DEPT x OTW by VANS AUTHENTIC 44「Checkerboard」配色： Black/White CheckerboardSKU： 待定建議售價： 待定發售日期： 12 月 10 日購買地點： ABC-MARTGALLERY DEPT. 與 OTW by Vans 再次攜手合作，為 Authentic 44 帶來全新設計。在 Josué Thomas 的帶領下，這款即將推出的鞋作將其 Los Angeles 品牌的標誌性潑墨美學，注入 Vans 經典的黑白 Checkerboard 棋盤格紋圖案之中。鞋身採用 Checkerboard 帆布鞋面與簡潔的白色鞋帶，鞋頭滿佈黑、白、水綠、黃、橙及珊瑚紅色的潑墨細節，並一直延伸至前掌中底。此鞋款的側面帶有輕微的做舊效果，並採用不對稱設計：左腳飾有紫色哥德式字體「A True Hollywood Story」，呼應 GALLERY DEPT. 2026 年巴黎陳列室及展覽；右腳的中底與鞋跟則環繞著紅色的「ART THAT KILLS」重複圖案。最後，鞋側縫有黃橙色的 GALLERY DEPT. 梭織標籤，配上聯乘奶油色鞋墊、紅白色的 OTW 鞋跟標誌、仿舊黑色護條，以及經典的橡膠窩夫大底。GALLERY DEPT. x OTW by Vans Authentic 44「Checkerboard」的官方定價與全球發售點仍有待確認，目前預計於 12 月 10 日在日本透過 ABC-MART Japan 及指定零售商發售。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fgallery-dept-x-otw-by-vans-authentic-44-collab-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/gallery-dept-otw-by-vans-authentic-44-checkerboard-collaboration-release-info",
+   "lang": "zh",
+   "relatedBrands": [
+    "VANS"
+   ]
+  },
+  {
+   "id": 5,
    "title": "Starcow 推出全新 adidas ZX 聯乘系列慶祝紮根巴黎 30 週年",
    "source": "Hypebeast 中文",
    "date": "2026-12-07",
@@ -41,7 +94,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 2,
+   "id": 6,
    "title": "Justin Bieber 預告全新 SKYLRK Slo Pro 舒適懶人鞋",
    "source": "Hypebeast 中文",
    "date": "2026-12-07",
@@ -52,7 +105,85 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 3,
+   "id": 7,
+   "title": "Give Your Footwear Game the Dr. Martens Treatment This Holiday Season",
+   "source": "Hypebeast",
+   "date": "2026-12-07",
+   "content": "It goes without saying that dressing up during the holiday season requires an elevated approach. Whether you’re swapping sneakers for tassel loafers or furry boots for leather lace-ups, your footwear choice plays an important role as everyday kicks give way to something more put-together. To make the process easier, Dr. Martens presents a selection of essential silhouettes in the latest installment of Hypebeast’s 2026 Gift Guide. Drawn from its current collections, featured models span iconic heritage designs to durable, winter-ready builds, each perfectly adaptable for day-to-night wear. Empowering wearers to champion creativity, individuality, and self-expression this holiday season, the edit comes together to capture the brand’s tagline for 2026: With Bouncing Soles.Explore the full round-up of our favorite styles from the Dr. Martens collection below.1461 Bex Smooth Leather Oxford Sh",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F04%2Fdr-martens-hypebeast-gift-guide-2026-11.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/dr-martens-hypebeast-gift-guide-2026",
+   "lang": "en",
+   "relatedBrands": [
+    "UGG"
+   ]
+  },
+  {
+   "id": 8,
+   "title": "Marvel Armors Up the adidas Adizero Electric II \"Dr. Doom\"",
+   "source": "Hypebeast",
+   "date": "2026-12-07",
+   "content": "Name: Marvel x adidas Adizero Electric II “Dr. Doom”Colorway: Iron Metallic/Collegiate Green/Silver MetallicSKU: KH5536MSRP: $100 USDRelease Date: Available nowWhere to Buy: adidasThe Marvel x adidas Adizero Electric II takes a fast, field-ready football cleat and coats it in a metallic finish honoring Marvel's long legacy. The gray colorway draws on Doctor Doom's armor and arrives as part of adidas' Avengers: Doomsday lineup.The upper mixes synthetic and textile materials to stay light while holding up through a full season of play. A metallic surface does the heavy lifting visually, with bold accents breaking up the gray, while a soft textile lining sits inside for comfort during long practices and game days.Fit and lockdown stay simple. adidas gives the cleat a regular fit and a traditional lace closure, built to keep the foot planted through sudden direction changes and sharp cuts. U",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2FMarvel-adidas-Adizero-Electric-II-Dr-Doom-KH5536-Release-Info.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/marvel-adidas-adizero-electric-ii-dr-doom-kh5536-release-info",
+   "lang": "en",
+   "relatedBrands": [
+    "ADIDAS"
+   ]
+  },
+  {
+   "id": 9,
+   "title": "P.A.M. Dresses the ASICS GEL-Stratus MC in Frayed Denim",
+   "source": "Hypebeast",
+   "date": "2026-12-07",
+   "content": "Name: P.A.M. x ASICS SportStyle GEL-STRATUS MCColorway: Black/BlackSKU: 1203B168-002MSRP: approx. ¥19,800 JPY (approx. $123 USD)Release Date: December 10Where to Buy: ASICSPerks and Mini (P.A.M.) and ASICS SportStyle are joining forces once again, this time presenting what the Melbourne-based studio calls its first global ASICS collaboration. Following their star-printed “Crafts for Minds” drop in August 2026, they returned to the GEL-STRATUS MC, reworking it into a stealthy “Black/Black” colorway.Drawing cues from the GEL-STRATUS 4 runner, the pair layers air mesh underlays and synthetic leather overlays atop a 2010s-inspired GEL-JOG MC sole unit equipped with internal heel GEL cushioning. Taking the spotlight are panels of denim woven in Okayama, renowned since the Edo period for its cotton and indigo craft. Left with raw, unfinished edges, the frayed fabric introduces subtle tonal tex",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2Fpam-x-asics-gel-stratus-mc-collab-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/p-a-m-asics-gel-stratus-mc-collaboration-release-info",
+   "lang": "en",
+   "relatedBrands": [
+    "ASICS"
+   ]
+  },
+  {
+   "id": 10,
+   "title": "MIZUNO x VRUNK Return for Drop 2: WAVE PROPHECY 13.2 Reimagined in a Dark Colorway",
+   "source": "Hypebeast",
+   "date": "2026-12-07",
+   "content": "MIZUNO is releasing the WAVE PROPHECY 13.2 VRUNK, a collaboration model with VRUNK, a streetwear brand from Marseille, France. Following their Spring/Summer 2026 drop, this second release builds on the same model but reflects the street culture of Marseille that forms VRUNK's background. In a shift from the light mood of the previous release, it has been updated with a dark color scheme suited for the Fall/Winter season.The colorway is based on charcoal and black, combined with deep bordeaux. Blue accents are also added, resulting in a finish that evokes Marseille's nightscapes and underground culture. The upper incorporates graphic expressions and fine details, infusing the model—which is rooted in a technical running shoe—with a street perspective unique to VRUNK.The base WAVE PROPHECY 13.2 features an original sole structure and a voluminous silhouette. By combining the technology cul",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2Fmizuno-vrunk-wave-vol2-wave-prophecy-13-2-info00.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/mizuno-vrunk-wave-vol2-wave-prophecy-13-2-info",
+   "lang": "en",
+   "relatedBrands": [
+    "MIZUNO"
+   ]
+  },
+  {
+   "id": 11,
+   "title": "Nike and Zellerfeld Revive the 3D-Printed AIRMAX 1000.3 in “Oat”",
+   "source": "Hypebeast",
+   "date": "2026-12-07",
+   "content": "Name: Nike x Zellerfeld AIRMAX 1000.3 \"OatColorway: Oat/Arctic GreenSKU: JV2916-002MSRP: $180 USDRelease Date: December 10 (Zellerfeld), December 16 (SNKRS)Where to Buy: Zellerfeld, Nike SNKRSNike and Zellerfeld bring the evolution of the 3D-printed AIRMAX 1000 full circle with the AIRMAX 1000.3 in \"Oat/Arctic Green,\" reviving the monochromatic \"Oat\" colorway from a limited 2025 release and pairing it with an Arctic Green Air unit. Now in its third iteration, the silhouette translates the sweeping lines of the original 1987 Air Max 1 mudguard into a sculpted, laceless slip-on.The warm, neutral \"Oat\" palette creates visual depth through contrasting 3D-printed textures: a smooth, matte-finished wavy panel flows from the toe box across the midfoot and up into a flared heel collar, while a more open, textile-like ZellerMESH™ weave forms the vamp, perforated inner lining, and lower mudguard.E",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2Fnike-zellerfeld-airmax-1000-3-oat-arctic-green-jv2916-002-collaboration-official-images-release-info-0.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/nike-zellerfeld-airmax-1000-3-oat-arctic-green-jv2916-002-collaboration-official-images-release-info",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 12,
+   "title": "Paint Meets Print on the New GALLERY DEPT. x OTW by Vans Collaboration",
+   "source": "Hypebeast",
+   "date": "2026-12-07",
+   "content": "Name: GALLERY DEPT x OTW by VANS AUTHENTIC 44 “Checkerboard”Colorway: Black/White CheckerboardSKU: TBCMSRP: TBCRelease Date: December 10Where to Buy: ABC-MARTGALLERY DEPT. and OTW by Vans are joining forces once again with a fresh take on the Authentic 44. Led by Josué Thomas, the upcoming pair brings his Los Angeles label’s signature paint-splattered aesthetic to Vans’ classic black-and-white Checkerboard pattern.Built with Checkerboard canvas uppers and clean white laces, the silhouette is coated in black, white, teal, yellow, orange, and coral-red paint splatters concentrated across the toe box and spilling onto the front midsole. The pair features mismatched, lightly distressed sidewalls: purple gothic lettering spells out “A True Hollywood Story” across the left shoe, nodding to GALLERY DEPT.’s 2026 Paris showroom and exhibition, while repeating red “ART THAT KILLS” graphics wrap ar",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2Fgallery-dept-x-otw-by-vans-authentic-44-collab-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/gallery-dept-otw-by-vans-authentic-44-checkerboard-collaboration-release-info",
+   "lang": "en",
+   "relatedBrands": [
+    "VANS"
+   ]
+  },
+  {
+   "id": 13,
    "title": "Starcow Honors 30 Years of Paris Roots With New adidas ZX Collaboration",
    "source": "Hypebeast",
    "date": "2026-12-07",
@@ -65,7 +196,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 4,
+   "id": 14,
    "title": "Justin Bieber Teases Cozy SKYLRK Slo Pro Slip-On Sneaker",
    "source": "Hypebeast",
    "date": "2026-12-07",
@@ -76,7 +207,46 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 5,
+   "id": 15,
+   "title": "This Grey GORE-TEX Air Jordan Sneaker Matches Winter’s Energy",
+   "source": "Highsnobiety",
+   "date": "2026-12-07",
+   "content": "The Air Jordan 1 Element Low A/T GORE-TEX sneaker lands in a new \"Iron Grey\" colorway ahead of the winter season.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/jordan-1-element-low-iron-grey/",
+   "lang": "en",
+   "relatedBrands": [
+    "JORDAN"
+   ]
+  },
+  {
+   "id": 16,
+   "title": "Free the Youth’s Next Air Jordan Collab Is Glossed-Up Gift",
+   "source": "Highsnobiety",
+   "date": "2026-12-07",
+   "content": "Free the Youth reveals a second patent leather Air Jordan 3 sneaker in \"Black.\" Here's everything on the first fully patent leather AJ3 ever.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/free-the-youth-jordan-3-black/",
+   "lang": "en",
+   "relatedBrands": [
+    "JORDAN"
+   ]
+  },
+  {
+   "id": 17,
+   "title": "Nettspend Deconstructs a Deconstructed Vans Icon",
+   "source": "Highsnobiety",
+   "date": "2026-12-07",
+   "content": "The Half Cab remains one of the most popular skate shoes in existence. Shop the OTW by Vans x Nettspend Half Cab 33 Decon.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/otw-vans-nettspend-half-cab-33-decon/",
+   "lang": "en",
+   "relatedBrands": [
+    "VANS"
+   ]
+  },
+  {
+   "id": 18,
    "title": "SOULGOODS 以長絨麂皮重新演繹 Salomon 經典 XA Pro 3D",
    "source": "Hypebeast 中文",
    "date": "2026-12-06",
@@ -89,7 +259,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 6,
+   "id": 19,
    "title": "norda 推出沙漠色調 055 限量版越野跑鞋 藉此向超馬跑手 Rachel Entrekin 致敬",
    "source": "Hypebeast 中文",
    "date": "2026-12-06",
@@ -100,7 +270,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 7,
+   "id": 20,
    "title": "SOULGOODS Reimagines Salomon’s Archival XA Pro 3D in Shaggy Suede",
    "source": "Hypebeast",
    "date": "2026-12-06",
@@ -114,7 +284,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 8,
+   "id": 21,
    "title": "norda Honors Ultrarunner Rachel Entrekin With Limited-Edition Desert-Hued 055",
    "source": "Hypebeast",
    "date": "2026-12-06",
@@ -125,7 +295,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 9,
+   "id": 22,
    "title": "SNS' Waterproof adidas Sneaker Puts on a New-Old Rain Coat After 10 Years",
    "source": "Highsnobiety",
    "date": "2026-12-06",
@@ -138,99 +308,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 10,
-   "title": "adidas’ Luxe Military Sneaker Even Looks Good as a \"Vintage\" Runner",
-   "source": "Highsnobiety",
-   "date": "2026-12-06",
-   "content": "adidas introduces the BW Army Trainer, a vintage-style, retro runner-coded remix of the military sneaker.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/adidas-bw-army-trainer/",
-   "lang": "en",
-   "relatedBrands": [
-    "ADIDAS"
-   ]
-  },
-  {
-   "id": 11,
-   "title": "Joe Freshgoods Turns a Denim Uniform Into Jean-ius New Balance Dad Shoes",
-   "source": "Highsnobiety",
-   "date": "2026-12-06",
-   "content": "Joe Freshgoods reveals his latest New Balance 990v3 sneaker \"Uniform Clothes\" collaboration, which includes a full-denim dad shoe.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/joe-freshgoods-new-balance-990v3-denim/",
-   "lang": "en",
-   "relatedBrands": [
-    "NEW BALANCE"
-   ]
-  },
-  {
-   "id": 12,
-   "title": "Nike Made a Brogue Banger Out of Its Comfiest Air Max",
-   "source": "Highsnobiety",
-   "date": "2026-12-06",
-   "content": "Nike puts a tux on the Air Max 90, resulting in this dressy take with brogue details & fringes. Here's everything on the new release.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/nike-air-max-90-fringe-black-white/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 13,
-   "title": "Nike's Gorpy Winterized Air Jordans Thrive in Bad Weather",
-   "source": "Highsnobiety",
-   "date": "2026-12-06",
-   "content": "The winter-ready Air Jordan 1 Element Low GORE-TEX sneaker lands in a new \"Dark Obsidian\" colorway just in time for the cold weather.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/jordan-1-element-low-gore-tex-dark-obsidian/",
-   "lang": "en",
-   "relatedBrands": [
-    "JORDAN",
-    "NIKE"
-   ]
-  },
-  {
-   "id": 14,
-   "title": "Free The Youth Lands the Boldest Air Jordan Shoe of the Year",
-   "source": "Highsnobiety",
-   "date": "2026-12-06",
-   "content": "Accra-founded collective Free The Youth delivers the Free The Youth x Air Jordan 3 Desert Pink.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/free-the-youth-nike-air-jordan-3-desert-pink/",
-   "lang": "en",
-   "relatedBrands": [
-    "JORDAN"
-   ]
-  },
-  {
-   "id": 15,
-   "title": "adidas' Marvel Play Is Set to Be a Collector's Dream",
-   "source": "Highsnobiety",
-   "date": "2026-12-06",
-   "content": "Leading into Marvel's blockbuster Avengers: Doomsday, the Three Stripes drops the ultra-scarce Marvel x adidas Intimidation Low Dr. Doom.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/marvel-adidas-intimidation-dr-doom/",
-   "lang": "en",
-   "relatedBrands": [
-    "ADIDAS"
-   ]
-  },
-  {
-   "id": 16,
-   "title": "UNHEARDOF Adds to the Three Stripes Dog Pack",
-   "source": "Highsnobiety",
-   "date": "2026-12-06",
-   "content": "Founder Philip Lipschutz presents the UNHEARDOF x adidas Adistar Control 5 Doggy Runner in Glow Blue.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/unheardof-adidas-control-5-glow-blue/",
-   "lang": "en",
-   "relatedBrands": [
-    "ADIDAS"
-   ]
-  },
-  {
-   "id": 17,
+   "id": 23,
    "title": "Free the Youth 重塑 Air Jordan 3 Retro 亮面漆皮及幻彩拼貼細節",
    "source": "Hypebeast 中文",
    "date": "2026-12-05",
@@ -244,7 +322,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 18,
+   "id": 24,
    "title": "Nike Hypervenom Phantom RGN 全新「Volt Glow」配色登場",
    "source": "Hypebeast 中文",
    "date": "2026-12-05",
@@ -257,7 +335,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 19,
+   "id": 25,
    "title": "Free the Youth Reimagines the Air Jordan 3 Retro in Glossy Patent Leather and Iridescent Panels",
    "source": "Hypebeast",
    "date": "2026-12-05",
@@ -271,7 +349,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 20,
+   "id": 26,
    "title": "Nike Lights Up the Hypervenom Phantom RGN in \"Volt Glow\"",
    "source": "Hypebeast",
    "date": "2026-12-05",
@@ -284,33 +362,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 21,
-   "title": "An adidas Army Battle: The OG Military Sneaker Versus the Skate Spin-off",
-   "source": "Highsnobiety",
-   "date": "2026-12-05",
-   "content": "The adidas BW Army ADV skate shoe looks the same as the normal military trainer. Here, we break down the differences between the two models.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/adidas-bw-army-adv-skateboarding-comparison/",
-   "lang": "en",
-   "relatedBrands": [
-    "ADIDAS"
-   ]
-  },
-  {
-   "id": 22,
-   "title": "adidas’ Leading Loafer Means \"Big\" Business Now",
-   "source": "Highsnobiety",
-   "date": "2026-12-05",
-   "content": "adidas releases the Handball Spezial Loafer Bold, which sees the slick leather dress shoe reimagined with chunky platform soles.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/adidas-handball-spezial-loafer-bold/",
-   "lang": "en",
-   "relatedBrands": [
-    "ADIDAS"
-   ]
-  },
-  {
-   "id": 23,
+   "id": 27,
    "title": "Nike Kobe 6 Protro「Coals」聖誕節限定鞋款官方照片釋出",
    "source": "Hypebeast 中文",
    "date": "2026-12-04",
@@ -323,7 +375,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 24,
+   "id": 28,
    "title": "Aimé Leon Dore x New Balance 993 全新「Horween Leather」聯乘系列發布",
    "source": "Hypebeast 中文",
    "date": "2026-12-04",
@@ -336,94 +388,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 25,
-   "title": "ERL 推出「Sand」與「Oreo」兩款 Canvas Vamps 帆布鞋新色",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-04",
-   "content": "摘要 ERL 為品牌代表性鞋款 Canvas Vamps 推出兩款全新紋理配色「Sand」與「Oreo」鞋款由 Eli Russell Linnetz 於加州 Venice Beach 設計，延續品牌對剪裁形貌與美式日常服飾的探索兩款配色售價均為 $455 美元，提供尺碼 6 至 14 號，將於太平洋時間 12 月 3 日上午 8 時 30 分在 erl.store 官方網站及實體門市發售 ERL 為其標誌性的 ERL Canvas Vamps 推出「Sand」與「Oreo」兩款全新配色。這兩款新作由 Eli Russell Linnetz 於加州 Venice Beach 設計，為品牌的鞋履系列注入全新色調。「Sand」與「Oreo」版本為這款經典鞋型帶來了質感上的詮釋，並延續了 Linnetz 對形態與美國日常穿著的持續探索。每款配色皆展現了對 Canvas Vamps 的獨特見解，在擴展 ERL 鞋履系列的同時，亦保持了品牌自 2020 年 1 月推出首個完整男裝系列以來，一直秉持的加州悠閒風格。兩款鞋履提供 US 6 至 14 碼選擇，定價均為 $455 美元。一如 ERL 整體的創意方向——所有攝影、選角、造型、造型特輯及宣傳廣告均由 Linnetz 親自操刀——是次發布將充滿玩味的美式奢華風格轉化為日常鞋履必備單品。ERL Canvas Vamps「Sand」及「Oreo」配色現已於門市及官方網站發售，定價為 $455 美元。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Ferl-expands-footwear-lineup-sand-oreo-canvas-vamps-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/erl-expands-footwear-lineup-sand-oreo-canvas-vamps-release-info",
-   "lang": "zh",
-   "relatedBrands": []
-  },
-  {
-   "id": 26,
-   "title": "Nike 為大學球隊專屬打造 Caitlin 1 最新「Arizona Wildcats」PE 配色",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-04",
-   "content": "摘要 Nike 為 Caitlin Clark 的首款簽名鞋履 Nike Caitlin 1 打造了獨家「Arizona Wildcats」Player Edition 球員專屬版本這款採用紅藍配色的設計結合了 OptiCast 鞋面，上面印有微小的「CC」與「22」細節圖案，鞋舌上則綴有校隊標誌與運動員個人標誌這款 PE 配色特別為 Arizona 籃球計劃的球員打造，將不會公開發售 Nike 正式發佈 Caitlin Clark 首款個人簽名籃球鞋的最新大學球員專屬（Player Exclusive）配色——Nike Caitlin 1「Arizona Wildcats」PE。這款特別為 Arizona 大學籃球隊設計的鞋款，將該校標誌性的「A」字圖案醒目地呈現於正中央。左腳鞋舌上的紅色鞋帶上方點綴了學校的「A」字標誌，而右腳鞋舌的相同位置則換上 Clark 的金屬海軍藍個人標誌。此外，每個鞋帶環上皆印有小巧的「#22」字樣，增添了別具個人風格的細節。鞋面採用紅色 OptiCast 結構，遠看彷彿呈現出海軍藍色的條紋錯覺。近賞時可發現這些條紋實際上是由鞋外側成排的細小「CC」縮寫，以及鞋內側的「22」字樣所組成。中足部分環繞著疊加的紅色與海軍藍 Swoosh 標誌，進一步強化了大學代表色的主題。鞋底方面，印有 Clark 標誌的紅色 Cushlon 中底內置 Air Zoom Turbo 緩震系統，並搭配同色的紅色外底。這款「Wildcats」PE 配色專為 Arizona 籃球隊球員打造，將不會作公開發售。 View this post on InstagramA post shared by Arizona Basketball (@arizonawbb) Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fnike-caitlin-1-arizona-wildcats-pe-closer-look-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/nike-crafts-exclusive-caitlin-1-arizona-wildcats-pe-for-the-university-program",
-   "lang": "zh",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 27,
-   "title": "Reebok and Pierre Gasly Explored All Things Sport at Dubai Event",
-   "source": "Hypebeast",
-   "date": "2026-12-04",
-   "content": "With the Formula 1 season drawing to a close, Reebok invited Pierre Gasly to its Dubai Hills Mall store for an exclusive community event that celebrated far more than just his achievements on the track.As a global Reebok ambassador, Gasly has been a champion of the brand’s “Sport Is Everything” philosophy. Since kickstarting his career at the GP2 Championship, he’s joined several global racing teams, most recently competing with Alpine Formula 1. But it's Gasly’s ongoing dedication to playing sport in his free time that has made him a world-class athlete.“I grew up playing football for six years, but these days I love playing golf because it's all about yourself and it teaches you that self-control,” he shared with Hypebeast. “Life could have taken me in any direction; I always want to win and have that competitive spirit, but I'm happy with the career path I’ve chosen.”At the event, hos",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F03%2Freebok-pierre-gasly-dubai-event-recap-0.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/reebok-pierre-gasly-dubai-event-recap",
-   "lang": "en",
-   "relatedBrands": [
-    "REEBOK"
-   ]
-  },
-  {
-   "id": 28,
-   "title": "Nike Channels Holiday Coal Traditions on the Kobe 6 Protro \"Coals\"",
-   "source": "Hypebeast",
-   "date": "2026-12-04",
-   "content": "Summary Nike has unveiled the Nike Kobe 6 Protro \"Coals\" as part of this year's Kobe Christmas \"Coals\" PackInspired by Kobe Bryant's competitive Christmas Day mindset and the holiday naughty list tradition, the sneaker pairs a black snakeskin-textured upper with Venom Green and Purple Venom gradientsAvailable in family sizing with adult pairs priced at $190 USD, the shoe releases on December 25, 2026, via Nike SNKRS and select Nike Basketball retailers Name: Nike Kobe 6 Protro “Coals”Colorway: Black/Purple Venom-Venom GreenSKU: IO6261-001MSRP: $190 USDRelease Date: December 25, 2026Where to Buy: NikeNike is bringing a darker holiday theme to the court with the upcoming Nike Kobe 6 Protro \"Coals.\" Part of this year’s Kobe Christmas \"Coals\" Pack, the release draws inspiration from Kobe Bryant’s mentality of making Christmas Day games miserable for his opponents, trading the bright green pa",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F03%2Fnike-kobe-6-protro-coals-io6261-001-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/nike-kobe-6-protro-coals-io6261-001-release-info",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
    "id": 29,
-   "title": "Aimé Leon Dore and New Balance Dress the 993 in Full Horween Leather",
-   "source": "Hypebeast",
-   "date": "2026-12-04",
-   "content": "Summary Aimé Leon Dore and New Balance have officially revealed a two-pair Made in USA 993 collaboration crafted in full Horween leatherThe brown colorway highlights raw edges along its paneling, while the black iteration features white contrast stitching and yellow branding accentsTeased in an announcement film starring Japanese interior designer Masamichi Katayama, the capsule releases on December 4 at 11 a.m. EST via Aimé Leon Dore Aimé Leon Dore and New Balance have officially unveiled the Aimé Leon Dore x New Balance 993 \"Horween Leather\" capsule. Marking a first for the storied Made in USA silhouette, the two-pair collaboration outfits the runner in full Horween leather uppers across refined brown and black colorways.Each pair brings distinct finishing details to the elevated material execution. The brown edition arrives in a full dose of brown leather up top, emphasizing raw edges",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F04%2Faime-leon-dore-new-balance-dress-993-horween-leather-black-brown-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/aime-leon-dore-new-balance-dress-993-horween-leather-black-brown-release-info",
-   "lang": "en",
-   "relatedBrands": [
-    "NEW BALANCE"
-   ]
-  },
-  {
-   "id": 30,
-   "title": "ERL Expands Its Footwear Lineup With \"Sand\" and \"Oreo\" Canvas Vamps",
-   "source": "Hypebeast",
-   "date": "2026-12-04",
-   "content": "Summary ERL has introduced two new textured colorways, \"Sand\" and \"Oreo,\" for its signature Canvas Vamps footwear silhouetteDesigned by Eli Russell Linnetz in Venice Beach, California, the pairs continue the brand's exploration of form and everyday American dressOffered in sizes 6–14 for $455 USD, both colorways release on December 3 at 8:30 a.m. PST online via erl.store and in store ERL has unveiled two new colorways of its signature ERL Canvas Vamps, arriving in \"Sand\" and \"Oreo.\" Designed by Eli Russell Linnetz in Venice Beach, California, the latest iterations expand the label’s footwear lineup into a fresh palette.Bringing a textured interpretation to the established silhouette, the \"Sand\" and \"Oreo\" editions continue Linnetz’s ongoing exploration of form and everyday American dress. Each colorway offers a distinct take on the Canvas Vamps, extending ERL’s footwear offering while st",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F03%2Ferl-expands-footwear-lineup-sand-oreo-canvas-vamps-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/erl-expands-footwear-lineup-sand-oreo-canvas-vamps-release-info",
-   "lang": "en",
-   "relatedBrands": []
-  },
-  {
-   "id": 31,
-   "title": "Nike Crafts Exclusive Caitlin 1 \"Arizona Wildcats\" PE for the University Program",
-   "source": "Hypebeast",
-   "date": "2026-12-04",
-   "content": "Summary Nike has created an exclusive \"Arizona Wildcats\" Player Edition of Caitlin Clark's first signature shoe, the Nike Caitlin 1The red and navy design pairs an OptiCast upper patterned with tiny \"CC\" and \"22\" details alongside school and athlete tongue logosBuilt specifically for players in Arizona's basketball program, the PE colorway will not receive a public release Nike has unveiled a collegiate Player Exclusive colorway of Caitlin Clark’s debut signature sneaker, the Nike Caitlin 1 \"Arizona Wildcats\" PE. Designed specifically for Arizona’s basketball program, the silhouette highlights the university’s signature block \"A\" emblem front and center.On the left shoe, the school's block \"A\" logo sits directly above the red laces on the tongue, while Clark’s metallic navy logo occupies the same position on the right tongue. Adding another personal nod, a small \"#22\" detail appears on e",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F02%2Fnike-caitlin-1-arizona-wildcats-pe-closer-look-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/nike-crafts-exclusive-caitlin-1-arizona-wildcats-pe-for-the-university-program",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 32,
    "title": "Why PUMA Stopped Adapting Marathon Shoes for HYROX",
    "source": "Nice Kicks",
    "date": "2026-12-04",
@@ -436,46 +401,20 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 33,
-   "title": "Nike 為 Devin Booker 最新 Book 3「WNBA ASW」剔除鞋側 Swoosh 標誌",
-   "source": "Hypebeast 中文",
+   "id": 30,
+   "title": "Ducks of a Feather and Nike SB Celebrate Oregon’s Legendary Traditions",
+   "source": "Nice Kicks",
    "date": "2026-12-03",
-   "content": "摘要 Nike Basketball 於 New York 搶先預覽 Devin Booker 第三代簽名鞋款 Nike Book 3 的無 Swoosh 版本特別為 2027 年 WNBA All-Star Weekend 打造，這款「White/Metallic Silver」配色移除了鞋側的大 Swoosh，以凸顯其旭日紋理的鞋面設計鞋款輔以後跟小型 Swoosh 以及鞋舌上的立體標誌點綴，預計於 2027 年 7 月 31 日正式發售 名稱：Nike Book 3「WNBA ASW」配色：White/Metallic SilverSKU：JV0522-900建議零售價：有待確認發售日期：2027 年 7 月 31 日購買點：NikeNike 率先展示了 Devin Booker 第三代簽名籃球鞋的無 Swoosh 標誌版本——Nike Book 3「WNBA ASW」。這款即將推出的新作於紐約的 Nike Basketball 產品預覽會上亮相，目前正為 2027 年 WNBA 全明星週末作準備，與早前曝光的配色相比，外觀更顯簡潔俐落。這款無 Swoosh 標誌的 Nike Book 3「White/Metallic Silver」版本以白色為主調，其放射狀設計上點綴著 Metallic Silver 細節。此版本摒棄了橫跨鞋側的巨型 Swoosh 標誌，剔除惹眼的外側品牌元素，讓鞋面上錯綜複雜的細節成為視覺焦點。不過，Nike 並未完全移除這款鞋上的品牌標誌。外側鞋跟包邊點綴了一個小巧的 Swoosh，鞋舌上則飾有立體氣泡效果的 Booker 專屬標誌。與目前已曝光的其他 Book 3 配色相比，這種化繁為簡的設計手法更能讓人將注意力集中在鞋款的核心設計上。Nike Book 3 無 Swoosh 標誌「White/Metallic Silver」版本預計將於 2027 年 7 月 31 日，即 WNBA 全明星週末期間發售，更多相關發售詳情有待日後公布。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fnike-book-3-wnba-asw-jv0522-900-first-look-swooshless-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/nike-book-3-wnba-asw-jv0522-900-first-look-swooshless-release-info",
-   "lang": "zh",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 34,
-   "title": "Westside Gunn 曝光聯乘 Saucony Grid Jazz 9 以珍稀皮革與 Griselda 細節點綴",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-03",
-   "content": "摘要 Westside Gunn 推出全新聯乘 Grid Jazz 9，採用壓蛇紋皮革、馬毛皮革以及菱格磨砂革打造鞋款注入緞面襯裏、紅色半透明大底與刺繡蠍子圖案，並附有美國限定的蠍子吊牌此鞋款將率先於 12 月 2 日至 12 月 3 日透過 EQL 獨家抽籤發售，並於 12 月 4 日公布中籤名單 Westside Gunn 正式介紹了聯乘款 Saucony Grid Jazz 9。即將推出的新鞋款融合了珍稀紋理與標誌性品牌圖案，採用多種對比強烈的材質並飾有專屬雙品牌細節。鞋面採用蛇皮壓紋與毛面皮革的搶眼組合，並輔以絎縫磨砂革嵌片。內部平滑的緞面內襯提升了整體質感，而紅色半透明外底則穩固了腳下設計。標誌性的視覺元素將這雙鞋與 Westside Gunn 的創作宇宙緊密連結。鞋身飾有 Griselda 品牌標誌、刺繡蠍子圖案以及專屬雙品牌細節。此外，美國發售的版本更附有獨家蠍子吊牌。Westside Gunn x Grid Jazz 9 將率先透過 獨家 EQL 抽籤 形式發售，抽籤活動將於 12 月 2 日午夜 12 時開始，至 12 月 3 日晚上 11 時 59 分結束，中籤者將於 12 月 4 日（星期五）選出。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fwestside-gunn-collaborative-saucony-grid-jazz-9-exotic-leathers-griselda-details-raffle-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/westside-gunn-collaborative-saucony-grid-jazz-9-exotic-leathers-griselda-details-raffle-release-info",
-   "lang": "zh",
-   "relatedBrands": [
-    "SAUCONY"
-   ]
-  },
-  {
-   "id": 35,
-   "title": "Nike Strips the Side-Panel Swoosh From Devin Booker's Book 3 for \"WNBA ASW\"",
-   "source": "Hypebeast",
-   "date": "2026-12-03",
-   "content": "Summary Nike Basketball has previewed a Swooshless version of Devin Booker's third signature shoe, the Nike Book 3, in New YorkPrepared for the 2027 WNBA All-Star Weekend, the White and Metallic Silver edition removes the large side-panel Swoosh to spotlight its sunburst upper designFinished with a small heel Swoosh and a raised tongue logo, the sneaker is scheduled to release on July 31, 2027 Name: Nike Book 3 “WNBA ASW”Colorway: White/Metallic SilverSKU: JV0522-900MSRP: TBDRelease Date: July 31, 2027Where to Buy: NikeNike has previewed a Swooshless version of Devin Booker’s third signature shoe, the Nike Book 3 \"WNBA ASW.\" Spotted during a Nike Basketball product preview in New York, the upcoming pair is currently being prepared for the 2027 WNBA All-Star Weekend and offers a cleaner look compared to previously seen colorways.Arriving as the Nike Book 3 Swooshless \"White/Metallic Silve",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F02%2Fnike-book-3-wnba-asw-jv0522-900-first-look-swooshless-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/nike-book-3-wnba-asw-jv0522-900-first-look-swooshless-release-info",
+   "content": "Ducks of a Feather is bringing Oregon Ducks pride to the skate scene with two limited-edition Nike SB Dunk colorways created in partnership with… The post Ducks of a Feather and Nike SB Celebrate Oregon’s Legendary Traditions appeared first on Nice Kicks .",
+   "image": "https://www.nicekicks.com/files/2026/11/DOAF-x-Nike-SB-Dunk-_-Flight-Club-x-GOAT-HERO-1-scaled.jpg",
+   "link": "https://www.nicekicks.com/ducks-of-a-feather-nike-sb-pack/",
    "lang": "en",
    "relatedBrands": [
     "NIKE"
    ]
   },
   {
-   "id": 36,
+   "id": 31,
    "title": "Inside the adidas EVO SL 2: What Changed, What Didn’t and Why",
    "source": "Nice Kicks",
    "date": "2026-11-30",
@@ -488,20 +427,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 37,
-   "title": "Ducks of a Feather and Nike SB Celebrate Oregon’s Legendary Traditions",
-   "source": "Nice Kicks",
-   "date": "2026-11-27",
-   "content": "Ducks of a Feather is bringing Oregon Ducks pride to the skate scene with two limited-edition Nike SB Dunk colorways created in partnership with… The post Ducks of a Feather and Nike SB Celebrate Oregon’s Legendary Traditions appeared first on Nice Kicks .",
-   "image": "https://www.nicekicks.com/files/2026/11/DOAF-x-Nike-SB-Dunk-_-Flight-Club-x-GOAT-HERO-1-scaled.jpg",
-   "link": "https://www.nicekicks.com/ducks-of-a-feather-nike-sb-pack/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 38,
+   "id": 32,
    "title": "From Ye to MJ to DA: Three Untold Air Jordan 4 Stories",
    "source": "Nice Kicks",
    "date": "2026-11-25",
@@ -514,7 +440,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 39,
+   "id": 33,
    "title": "Nice Kicks Presents the Fourth Annual Sneaker of the Year (SOTY) Awards",
    "source": "Nice Kicks",
    "date": "2026-11-24",
@@ -525,7 +451,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 40,
+   "id": 34,
    "title": "Michael Jordan’s 4 Best Moments in the Air Jordan 4",
    "source": "Nice Kicks",
    "date": "2026-11-24",
@@ -538,7 +464,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 41,
+   "id": 35,
    "title": "No Marathon DNA: PUMA Unveils a Race Shoe Built Only for HYROX",
    "source": "Nice Kicks",
    "date": "2026-11-23",
@@ -551,7 +477,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 42,
+   "id": 36,
    "title": "Anthony Edwards and adidas Continue Their Signature Legacy With the AE 3",
    "source": "Nice Kicks",
    "date": "2026-11-16",
@@ -564,7 +490,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 43,
+   "id": 37,
    "title": "Devin Booker and Nike Turn the Page With the New Book 3",
    "source": "Nice Kicks",
    "date": "2026-11-16",
@@ -577,7 +503,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 44,
+   "id": 38,
    "title": "Fall Style Starts With adidas and the Essentials for Cooler Days",
    "source": "Nice Kicks",
    "date": "2026-11-10",
