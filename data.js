@@ -1,5 +1,5 @@
 window.SNEAKER_DATA = {
- "updatedAt": "2026-12-11 21:00",
+ "updatedAt": "2026-12-12 21:10",
  "sources": {
   "releases": "Sole Retriever (JSON-LD)",
   "news": [
@@ -20,6 +20,7 @@ window.SNEAKER_DATA = {
   "JORDAN",
   "NIKE",
   "PUMA",
+  "SALOMON",
   "TIMBERLAND",
   "UGG",
   "VANS"
@@ -28,6 +29,82 @@ window.SNEAKER_DATA = {
  "news": [
   {
    "id": 1,
+   "title": "Engineered Garments 與 Paraboot 聯乘「William」鞋款融合雙扣帶及翼紋打比鞋設計",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-12",
+   "content": "名稱：Engineered Garments x Paraboot William「Bril Noir Leather」、Engineered Garments x Paraboot William「Vel Congo Suede」配色：Bril Noir Leather、Marron – Vel Congo Suede商品編號：待定建議零售價：$740 美元發售日期：現已發售購買地點：Nepenthes、ParabootParaboot 與 Engineered Garments 攜手推出 2026 秋冬聯乘鞋款「William」，巧妙結合 Paraboot 兩款經典設計：雙扣帶（double monk strap）與翼紋打比鞋（wingtip derby）。此設計源於 Engineered Garments 方面提出的一個簡單疑問：如果他們是在 Paraboot 內部進行設計，這款鞋會是甚麼模樣？這個疑問奠定了整體的設計方向。與其單純在 Paraboot 既有型號上添加細節，「William」選擇將雙扣帶的雙重搭帶設計，與打比鞋的沖孔布洛克（brogue）細節及翼紋鞋頭相結合。乍看之下猶如正裝皮鞋，但同時融合兩種風格讓它展現出略帶驚喜的獨特面貌，這正體現了 Engineered Garments 重塑熟悉單品的一貫作風。鞋底部分延續了雙方過往企劃的配方。挪威縫製工藝（Norwegian welt）將鞋面與凹凸橡膠鞋底相連，為精緻的鞋面提供更具分量感且粗獷的基底。保留這款鞋底配置，讓「William」在鞋面探索新方向的同時，依然能清晰展現此持續合作系列的標誌性元素。此鞋款提供兩種配色選擇。「Bril Noir Leather」黑色皮革版本呼應了設計中較正式的一面；而「Marron – Vel Congo Suede」則採用啡色麂皮，為相同輪廓帶來更柔和休閒的詮釋。設定提醒，緊貼 Hypebeast Drops 掌握最新發售情報。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2FEngineered-Garments-Paraboot-william-fall-winter-fw-2026-collaboration-Release-Info-0.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/engineered-garments-paraboot-william-fall-winter-fw-2026-collaboration-release-info",
+   "lang": "zh",
+   "relatedBrands": []
+  },
+  {
+   "id": 2,
+   "title": "Nike 推出全新「Year of the Goat」Moon Shoe 慶祝 2027 農曆新年",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-12",
+   "content": "鞋款名稱：Nike Moon Shoe「Year of the Goat/Chinese New Year/CNY」配色：多色型號：JF1981-112、JF1980-660建議零售價：有待確認發布日期：2027 年 2 月購買點：Nike為了迎接 2027 年農曆新年，Nike 翻開最早期品牌檔案，準備於 2027 年 2 月推出包含兩款配色的 Nike Moon Shoe 系列。這款傳奇鞋型最初於 1972 年亮相，不僅是 Nike 歷史最悠久的運動鞋，更是品牌史上首款採用標誌性格紋橡膠 Waffle 大底的型號，其命名源於跑步時留下的足跡有如月球隕石坑般獨特。這個農曆新年慶祝系列結合現代科技，升級為適合當代日常著用的鞋款，並帶來兩種對比鮮明的配色。第一雙選用大膽的「Campus Red/Tar Black/Black/Campus Red」配色，呼應充滿節日氣氛的傳統文化；第二雙則換上「Natural White/Brandy White/Metallic Silver/Natural White」，呈現更為純粹簡潔的美學。售價目前尚未公布，預計 Nike Moon Shoe「Year of the Goat/Chinese New Year/CNY」將於 2027 年 2 月透過 Nike 及指定零售商發售。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fnike-moon-shoe-year-of-the-goat-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/nike-celebrates-lunar-new-year-2027-with-year-of-the-goat-moon-shoe",
+   "lang": "zh",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Engineered Garments and Paraboot’s \"William\" Silhouette Merges a Double Monk Strap and a Wingtip Derby",
+   "source": "Hypebeast",
+   "date": "2026-12-12",
+   "content": "Name: Engineered Garments x Paraboot William “Bril Noir Leather,” Engineered Garments x Paraboot William “Vel Congo Suede”Colorway: Bril Noir Leather, Marron – Vel Congo SuedeSKU: TBCMSRP: $740 USDRelease Date: Available nowWhere to Buy: Nepenthes, ParabootParaboot and Engineered Garments have unveiled the \"William,\" an FW26 collaboration that combines two Paraboot classics, the double monk strap and the wingtip derby, into a single shoe. The design began with a simple question from the Engineered Garments side: what would it look like if they were designing from inside Paraboot?That question shaped the whole design. Instead of adding a few details to an existing Paraboot model, the William takes the twin buckled straps of the double monk and pairs them with the perforated brogue detailing and wingtip toe of a derby. It reads as a dressy shoe at first glance, but having both styles in on",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F11%2FEngineered-Garments-Paraboot-william-fall-winter-fw-2026-collaboration-Release-Info-0.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/engineered-garments-paraboot-william-fall-winter-fw-2026-collaboration-release-info",
+   "lang": "en",
+   "relatedBrands": [
+    "UGG"
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Nike Celebrates Lunar New Year 2027 With \"Year of the Goat\" Moon Shoe",
+   "source": "Hypebeast",
+   "date": "2026-12-12",
+   "content": "Name: Nike Moon Shoe “Year of the Goat/Chinese New Year/CNY”Colorway: Multi-colorSKU: JF1981-112, JF1980-660MSRP: TBCRelease Date: February 2027Where to Buy: NikeNike is reaching back to its earliest archives for the 2027 Lunar New Year, prepping a two-piece Nike Moon Shoe collection for February 2027. Originally unveiled in 1972, the legendary silhouette stands as Nike's oldest sneaker and the first model in the brand's history to adopt the signature grid-patterned rubber Waffle outsole, a design that earned its moniker from the lunar crater-like footprints it left behind when running.Updated with modern technology for contemporary wear, the celebratory Chinese New Year pack arrives in two contrasting palettes. The first pair leans into festive heritage with a bold \"Campus Red/Tar Black/Black/Campus Red\" colorway, while the second opts for a cleaner aesthetic dressed in \"Natural White/B",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F11%2Fnike-moon-shoe-year-of-the-goat-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/nike-celebrates-lunar-new-year-2027-with-year-of-the-goat-moon-shoe",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 5,
+   "title": "adidas' Indoor Soccer Sneaker Is Ready for Its Close-Up",
+   "source": "Highsnobiety",
+   "date": "2026-12-12",
+   "content": "Meet adidas' F50 Sala, an indoor soccer sneaker that brings a fresh dose of style to the court with its sleek leather upper and retro-inspired design.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/adidas-f50-sala/",
+   "lang": "en",
+   "relatedBrands": [
+    "ADIDAS"
+   ]
+  },
+  {
+   "id": 6,
+   "title": "adidas' New Flashy Samba Is Kicking Up a Little Skatepark Dust",
+   "source": "Highsnobiety",
+   "date": "2026-12-12",
+   "content": "Meet the adidas Samba ADV, a skate-ready take on the iconic terrace sneaker, featuring a special-edition design with skateboarder Gui Silva.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/adidas-samba-adv/",
+   "lang": "en",
+   "relatedBrands": [
+    "ADIDAS"
+   ]
+  },
+  {
+   "id": 7,
    "title": "Trapstar 釋出全新三雙鞋款系列，將「Doomsday」帶入街頭",
    "source": "Hypebeast 中文",
    "date": "2026-12-11",
@@ -38,7 +115,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 2,
+   "id": 8,
    "title": "螢光綠細節點綴：Nike Air VaporMax Plus 最新「Just Do It」配色回歸",
    "source": "Hypebeast 中文",
    "date": "2026-12-11",
@@ -51,7 +128,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 3,
+   "id": 9,
    "title": "A$AP Rocky 為 PUMA Straycat 注入幸運「黑貓」元素",
    "source": "Hypebeast 中文",
    "date": "2026-12-11",
@@ -64,7 +141,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 4,
+   "id": 10,
    "title": "INVINCIBLE 為 Vans LX Authentic 注入「Crash Work」粗獷工裝風格",
    "source": "Hypebeast 中文",
    "date": "2026-12-11",
@@ -77,7 +154,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 5,
+   "id": 11,
    "title": "Nike 將 Air Force 1 左右分割，打造「Knicks Scarface」配色",
    "source": "Hypebeast 中文",
    "date": "2026-12-11",
@@ -90,7 +167,20 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 6,
+   "id": 12,
+   "title": "British Rapper JD Cliffe on What It Takes to Be Unpredictable in Music",
+   "source": "Hypebeast",
+   "date": "2026-12-11",
+   "content": "There aren’t many artists capable of blending indie rock with grime. JD Cliffe, however, is making it his musical identity. Heralded as the UK’s first “grindie” artist, JD Cliffe has pioneered the newly coined genre through singles like “BUSS YOUR HEAD,” “Bad Company” and one of his biggest tracks this year, “WAY U MOVE,” which sampled BodyRockers’ 2005 hit “I Like The Way You Move.” Having surpassed one million streams on Spotify, the single has ignited a widespread appetite for noughties-inspired music – something the breakthrough rapper is set on fulfilling.A large part of JD Cliffe’s signature sound comes down to his upbringing in London. From witnessing the rise of grime and indie music, the rapper’s taste became a melting pot of genres, which he went on to channel into his own music. “I like the idea of bringing worlds together that might not traditionally sit next to each other,” ",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F10%2Fend-salomon-acs-pro-jd-cliffe-interview-0.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/end-salomon-acs-pro-jd-cliffe-interview",
+   "lang": "en",
+   "relatedBrands": [
+    "SALOMON"
+   ]
+  },
+  {
+   "id": 13,
    "title": "Trapstar Brings \"Doomsday\" to the Streets With a Three-Piece Sneaker Collection",
    "source": "Hypebeast",
    "date": "2026-12-11",
@@ -101,7 +191,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 7,
+   "id": 14,
    "title": "Volt Accents Highlight the Returning Nike Air VaporMax Plus \"Just Do It\"",
    "source": "Hypebeast",
    "date": "2026-12-11",
@@ -114,7 +204,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 8,
+   "id": 15,
    "title": "A$AP Rocky Makes the Black Cat Lucky With the PUMA Straycat",
    "source": "Hypebeast",
    "date": "2026-12-11",
@@ -128,7 +218,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 9,
+   "id": 16,
    "title": "INVINCIBLE Roughs Up the Vans LX Authentic for \"Crash Work\"",
    "source": "Hypebeast",
    "date": "2026-12-11",
@@ -141,7 +231,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 10,
+   "id": 17,
    "title": "Nike Splits the Air Force 1 in Half for a \"Knicks Scarface\" Colorway",
    "source": "Hypebeast",
    "date": "2026-12-11",
@@ -154,7 +244,33 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 11,
+   "id": 18,
+   "title": "adidas' Daring New Basketball Sneaker Is a Hard(en) Act to Follow",
+   "source": "Highsnobiety",
+   "date": "2026-12-11",
+   "content": "Meet the adidas Harden Volume 11, James Harden's latest signature basketball sneaker, bringing bold style and court-ready performance to the hardwood.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/adidas-harden-volume-11/",
+   "lang": "en",
+   "relatedBrands": [
+    "ADIDAS"
+   ]
+  },
+  {
+   "id": 19,
+   "title": "Why Is Nike ACG Making Hockey Jerseys for a Small Italian Town?",
+   "source": "Highsnobiety",
+   "date": "2026-12-11",
+   "content": "A weekend in Cortina d'Ampezzo with the new Lava Flow Ultralight puffer.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/whats-nike-acg-doing-at-an-italian-hockey-game/",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 20,
    "title": "Nike Serves Up a Bowl of 3D-Printed Oatmeal",
    "source": "Highsnobiety",
    "date": "2026-12-11",
@@ -167,20 +283,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 12,
-   "title": "Street Souk Brings Full Lagos Energy With Its Air Force 1",
-   "source": "Highsnobiety",
-   "date": "2026-12-11",
-   "content": "Iretidayo Zaccheaus’ platform is set to drop the Street Souk x Nike Air Force 1 Low Rage Green at its annual Lagos convention ahead of a wider global drop.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/street-souk-nike-air-force-1/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 13,
+   "id": 21,
    "title": "回饋社群之作：Nike SB 聯手 PAISABOYS 推出 P-Rod 1 全新聯乘鞋款",
    "source": "Hypebeast 中文",
    "date": "2026-12-10",
@@ -193,7 +296,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 14,
+   "id": 22,
    "title": "StreetSouk 與 Nike 正式發佈首款聯乘 Air Force 1 Low 鞋款",
    "source": "Hypebeast 中文",
    "date": "2026-12-10",
@@ -206,7 +309,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 15,
+   "id": 23,
    "title": "66°North 重新演繹 HOKA Tor Ultra Lo 推出三款冰島靈感配色",
    "source": "Hypebeast 中文",
    "date": "2026-12-10",
@@ -219,7 +322,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 16,
+   "id": 24,
    "title": "fragment design 標誌性「閃電」注入 Timberland 6-Inch Boot 及 3-Eye Boat Shoe 鞋款",
    "source": "Hypebeast 中文",
    "date": "2026-12-10",
@@ -232,7 +335,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 17,
+   "id": 25,
    "title": "James Harden 與 adidas Basketball 正式發布 Harden Vol. 11",
    "source": "Hypebeast 中文",
    "date": "2026-12-10",
@@ -245,7 +348,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 18,
+   "id": 26,
    "title": "The PAISABOYS x P-Rod 1 by Nike SB is For the Community",
    "source": "Hypebeast",
    "date": "2026-12-10",
@@ -258,7 +361,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 19,
+   "id": 27,
    "title": "StreetSouk and Nike Unveil Debut Collaborative Air Force 1 Low",
    "source": "Hypebeast",
    "date": "2026-12-10",
@@ -271,7 +374,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 20,
+   "id": 28,
    "title": "66°North Reimagines HOKA’s Tor Ultra Lo in Three Icelandic-Inspired Colorways",
    "source": "Hypebeast",
    "date": "2026-12-10",
@@ -284,7 +387,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 21,
+   "id": 29,
    "title": "fragment design Stamps Its Lightning Bolt on Timberland's 6-Inch Boot and 3-Eye Boat Shoe",
    "source": "Hypebeast",
    "date": "2026-12-10",
@@ -297,68 +400,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 22,
-   "title": "James Harden and adidas Basketball Introduce the Harden Vol. 11",
-   "source": "Hypebeast",
-   "date": "2026-12-10",
-   "content": "Summary adidas Basketball and James Harden have officially unveiled the Harden Vol 11, marking the next chapter of the 11-time All-Star's signature lineEngineered for on- and off-court versatility, the silhouette combines next-generation Hyperboost cushioning, a Lightstrike EVA carrier, an articulated TPU torsion plate, and dual-zone tractionPriced at $160 USD, the sneaker debuts globally on December 11, 2026 in the \"Royalty\" colorway via adidas and select global retailers adidas Basketball and James Harden have officially unveiled the Harden Vol. 11, ushering in the next chapter of the 11-time All-Star's signature footwear line. Built for versatility both on and off the court, the latest iteration debuts in the \"Royalty\" colorway as Harden enters his 18th NBA season.Engineered to support dynamic movement from tip-off to the final buzzer, the Harden Vol. 11 pairs next-generation Hyperboo",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F08%2Fjames-harden-adidas-basketball-introduce-harden-vol-11-launch-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/james-harden-adidas-basketball-introduce-harden-vol-11-launch-info",
-   "lang": "en",
-   "relatedBrands": [
-    "ADIDAS"
-   ]
-  },
-  {
-   "id": 23,
-   "title": "Why Are We Wearing Pajamas to Work & Dress Shirts to Bed?",
-   "source": "Highsnobiety",
-   "date": "2026-12-10",
-   "content": "In December 10 newsletter, Shopping Editor Max Migowski goes all out on staying in.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/shopper-inside-wear-pajamas/",
-   "lang": "en",
-   "relatedBrands": []
-  },
-  {
-   "id": 24,
-   "title": "adidas Paints the Town Pastel",
-   "source": "Highsnobiety",
-   "date": "2026-12-10",
-   "content": "Legendary streetweat brand adidas partnered with Zalando to launch their new line of pastel-colored adiSignature sweatsuits with a painting and music event in Berlin.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/adidas-paints-the-town-pastel/",
-   "lang": "en",
-   "relatedBrands": [
-    "ADIDAS"
-   ]
-  },
-  {
-   "id": 25,
-   "title": "Hanwag 與 JJJJound 首度聯乘發布全新 Lhasa II 行山靴",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-09",
-   "content": "摘要 Hanwag 首度攜手 JJJJound，帶來 Lhasa II 行山靴的特別版本鞋款於歐洲製造，採用柔軟的黑色耗牛皮與麂皮打造，配置銀色金屬細節、無鉻皮革內襯以及 Vibram AW Integral 大底這款聯乘鞋款現已可於 JJJJound.com 選購 Hanwag 與 JJJJound 首次攜手合作，推出特別版 Hanwag x JJJJound Lhasa II 行山靴。此鞋款結合了 Hanwag 的百年製靴工藝與 JJJJound 簡約的設計理念，將專業級登山裝備與低調的日常實用性互相融合，設計靈感源自 2000 年代早期的紐約街頭文化與 Hip-hop 影像。此鞋款採用單色全黑設計，同色系令靴子的物料與結構更加突出。黑色底層配上銀色金屬細節，外側亦加上 JJJJound 金屬名牌，為俐落的外觀注入獨特風格。鞋款全程於歐洲製造，更可全面更換鞋底。鞋面採用 Hanwag 標誌性的柔軟氂牛皮與麂皮製成，內襯為米白色無鉻皮革。附有透氣孔的加厚軟皮鞋領，搭配德國製造的防潑水鞋帶，進一步提升舒適度。底部方面，PU 中底與 Vibram® AW Integral 大底互相結合，鞋跟和鞋頭的橡膠保護設計則增強了耐用性與防護力。全新 Hanwag x JJJJound Lhasa II 黑色款現已登陸 JJJJound 發售。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fjjjjound-hanwag-lhasa-ii-debut-collaborative-boot-black-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/jjjjound-hanwag-lhasa-ii-debut-collaborative-boot-black-release-info",
-   "lang": "zh",
-   "relatedBrands": []
-  },
-  {
-   "id": 26,
-   "title": "Timberland x Denim Tears FW26 系列將 Cotton Wreath 圖案印上紐約人氣靴款",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-09",
-   "content": "摘要 Denim Tears 首度攜手 Timberland，圍繞 Tremaine Emory 眼中的 New York 打造 FW26 系列Premium 6-Inch Waterproof Boot 壓印上 Cotton Wreath 圖案，而 Field Boot 則將皮革替換為深洗水丹寧與金色刺繡由 Jadakiss、Liim 與 Shaniqwa Jarvis 出鏡演繹的宣傳大片，場景從 Harlem 移師至 Avenue B，再到 Queens 的 Liberty Rock Timberland 與 Denim Tears 正式宣佈推出 Timberland x Denim Tears FW26 聯乘系列，標誌著這家 New Hampshire 靴款製造商與 Tremaine Emory 的品牌首次攜手合作。Emory 將此系列視為他專屬的紐約寫照；在他於 Queens 成長的時期，Timberland 靴款一直是他與朋友們的日常穿搭。此陣容分為兩款重塑靴款，以及一系列緊湊的牛仔與皮革服飾。Premium 6-Inch Waterproof Boot 以「Wheat」與「Black」配色成為系列焦點，其優質皮革鞋面壓印了已成為 Denim Tears 招牌的 Cotton Wreath 圖案。在全新品牌標誌之下，靴款保留了使其成為寒冷天氣首選的硬件配置：防水結構、PrimaLoft 保暖物料以及熟悉的橡膠凸紋大底。Field Boot 則迎來更具突破性的重塑，採用深色水洗牛仔布鞋面打造，並以金色刺繡作結。重磅布邊牛仔布與優質皮革構成了系列的服飾部分。Denim Jacket 將水洗靛藍衣身與皮革衣領結合，並飾有刺繡 Timberland 樹形標誌與 Denim Tears 字樣，搭配相襯的 Denim Pant 完善整個套裝。若想追求更深沉的風格，Leather Jacket 與 Leather Pant 則採用黑色小羊皮剪裁而成，並同時壓印 Cotton Wreath 與 Timberland 樹形標誌。Emory 在一份聲明中表示：「對我來說，這雙靴子",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fft-Timberland-Denim-Tears-fall-winter-fw-2026-Collaboration-collection-Release-Info.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/timberland-denim-tears-fall-winter-fw-2026-collaboration-collection-release-info",
-   "lang": "zh",
-   "relatedBrands": [
-    "TIMBERLAND"
-   ]
-  },
-  {
-   "id": 27,
+   "id": 30,
    "title": "Holiday Shopping Made Easy With adidas and Amazon Prime",
    "source": "Nice Kicks",
    "date": "2026-12-09",
@@ -371,7 +413,20 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 28,
+   "id": 31,
+   "title": "Chi McBride Was One of Us",
+   "source": "Nice Kicks",
+   "date": "2026-12-09",
+   "content": "Before sneaker culture went mainstream, the late actor was on NikeTalk, in boutique lines and on red carpets in rare pairs, chasing them like the rest of us. The post Chi McBride Was One of Us appeared first on Nice Kicks .",
+   "image": "https://www.nicekicks.com/files/2026/12/chi-mcbride-02-niketalk-tee.jpg",
+   "link": "https://www.nicekicks.com/chi-mcbride-was-one-of-us/",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 32,
    "title": "Why PUMA Stopped Adapting Marathon Shoes for HYROX",
    "source": "Nice Kicks",
    "date": "2026-12-04",
@@ -384,7 +439,20 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 29,
+   "id": 33,
+   "title": "Friday Finds: Moonwalk Loafers, Goblin Goadomes and the Return of the Sneaker Wedge",
+   "source": "Nice Kicks",
+   "date": "2026-12-04",
+   "content": "Post-holiday steals, a sole-swapped Flyknit, a rookie in rare Jordans and the shoes MJ first moonwalked in. The post Friday Finds: Moonwalk Loafers, Goblin Goadomes and the Return of the Sneaker Wedge appeared first on Nice Kicks .",
+   "image": "https://www.nicekicks.com/files/2026/12/friday-finds-02-04-goadome-low-green-goblin.jpg",
+   "link": "https://www.nicekicks.com/friday-finds-moonwalk-loafers-goblin-goadomes-and-the-return-of-the-sneaker-wedge/",
+   "lang": "en",
+   "relatedBrands": [
+    "JORDAN"
+   ]
+  },
+  {
+   "id": 34,
    "title": "Ducks of a Feather and Nike SB Celebrate Oregon’s Legendary Traditions",
    "source": "Nice Kicks",
    "date": "2026-12-03",
@@ -397,7 +465,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 30,
+   "id": 35,
    "title": "The Internet Hates the New Nike Shais — Historically, That’s a Good Thing",
    "source": "Nice Kicks",
    "date": "2026-12-02",
@@ -412,7 +480,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 31,
+   "id": 36,
    "title": "Inside the adidas EVO SL 2: What Changed, What Didn’t and Why",
    "source": "Nice Kicks",
    "date": "2026-11-30",
@@ -425,7 +493,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 32,
+   "id": 37,
    "title": "Friday Finds: Black Friday Edition",
    "source": "Nice Kicks",
    "date": "2026-11-27",
@@ -436,7 +504,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 33,
+   "id": 38,
    "title": "From Ye to MJ to DA: Three Untold Air Jordan 4 Stories",
    "source": "Nice Kicks",
    "date": "2026-11-25",
@@ -446,43 +514,6 @@ window.SNEAKER_DATA = {
    "lang": "en",
    "relatedBrands": [
     "JORDAN"
-   ]
-  },
-  {
-   "id": 34,
-   "title": "Nice Kicks Presents the Fourth Annual Sneaker of the Year (SOTY) Awards",
-   "source": "Nice Kicks",
-   "date": "2026-11-24",
-   "content": "From groundbreaking designs and unexpected collaborations to powerful storytelling and unforgettable releases, 2026 was another defining year for sneaker culture. Brands, designers, and independent… The post Nice Kicks Presents the Fourth Annual Sneaker of the Year (SOTY) Awards appeared first on Nice Kicks .",
-   "image": "https://www.nicekicks.com/files/2026/11/site-graphic-2.jpg",
-   "link": "https://www.nicekicks.com/nice-kicks-presents-the-fourth-annual-sneaker-of-the-year-soty-awards/",
-   "lang": "en",
-   "relatedBrands": []
-  },
-  {
-   "id": 35,
-   "title": "Michael Jordan’s 4 Best Moments in the Air Jordan 4",
-   "source": "Nice Kicks",
-   "date": "2026-11-24",
-   "content": "Some sneakers are remembered for their design. Others are remembered for the moments that made them legendary. The Air Jordan 4 has both, but… The post Michael Jordan’s 4 Best Moments in the Air Jordan 4 appeared first on Nice Kicks .",
-   "image": "https://www.nicekicks.com/files/2026/11/imgi_1_air-jordan-4-og-e1794858312643.jpeg",
-   "link": "https://www.nicekicks.com/michael-jordans-4-best-moments-in-the-air-jordan-4/",
-   "lang": "en",
-   "relatedBrands": [
-    "JORDAN"
-   ]
-  },
-  {
-   "id": 36,
-   "title": "No Marathon DNA: PUMA Unveils a Race Shoe Built Only for HYROX",
-   "source": "Nice Kicks",
-   "date": "2026-11-23",
-   "content": "The HYBRID RCN HYROX NITRO ELITE trades the marathon-shoe blueprint for a wider platform, a hybrid-tuned plate and a new outsole compound. It lands December 5 for $275. The post No Marathon DNA: PUMA Unveils a Race Shoe Built Only for HYROX appeared first on Nice Kicks .",
-   "image": "https://www.nicekicks.com/files/2026/11/puma-hybrid-rcn-hyrox-nitro-elite-camo-on-foot-5-scaled.jpg",
-   "link": "https://www.nicekicks.com/puma-hybrid-rcn-hyrox-nitro-elite-release-date/",
-   "lang": "en",
-   "relatedBrands": [
-    "PUMA"
    ]
   }
  ]
