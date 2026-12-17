@@ -1,5 +1,5 @@
 window.SNEAKER_DATA = {
- "updatedAt": "2026-12-16 18:42",
+ "updatedAt": "2026-12-17 12:04",
  "sources": {
   "releases": "Sole Retriever (JSON-LD)",
   "news": [
@@ -16,18 +16,66 @@ window.SNEAKER_DATA = {
  ],
  "brands": [
   "ADIDAS",
+  "ASICS",
   "JORDAN",
   "NEW BALANCE",
   "NIKE",
   "PUMA",
   "SAUCONY",
-  "UGG",
   "VANS"
  ],
  "releases": [],
  "news": [
   {
    "id": 1,
+   "title": "Vans 推出專屬棋盤格 Old Skool，完整齊集 Los Angeles Dodgers 聯乘陣容",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-17",
+   "content": "摘要 Vans 官方正式推出全尺碼 Los Angeles Dodgers x Vans Old Skool 聯乘鞋款設計採用 Dodger Blue 麂皮覆層，在棋盤格帆布面料融入交織的 LA 字樣，並搭配分體式鞋跟標誌成人尺碼定價為 $90 美元，現已於 Vans.com 開售 名稱：Los Angeles Dodgers x Vans Old Skool配色：Dodgers Checkerboard Classic Blue/Marshmallow WhiteSKU：VN0015DS45K建議零售價：$90 美元發售日期：現已發售購買渠道：VansVans 官方宣布正式推出 Los Angeles Dodgers x Vans Old Skool，進一步擴展其 MLB 主題鞋履系列。繼 9 月 MLB 季後賽前夕率先推出的 Era 與 Sk8-Hi 後，這款經典低筒鞋型終於加入陣容。設計靈感源自球隊的比賽帽，此鞋款將棋盤格帆布鞋面與點綴於鞋頭及鞋跟的 Dodger Blue 麂皮完美結合。交錯的「LA」字樣融入棋盤格圖案之中，藉此致敬球隊的悠久歷史。在鞋跟部分，Vans 將球會最具辨識度的兩大標誌分別點綴於左右腳，左腳鞋跟印有 Dodgers 字樣，右腳則飾有 LA 標誌。鞋底設計同樣一絲不苟，啡色橡膠外底下方隱約透出白色的 LA 圖案。Los Angeles Dodgers x Vans Old Skool 現已正式發售。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Flos-angeles-dodgers-vans-old-skool-vn0015ds45k-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/los-angeles-dodgers-vans-old-skool-vn0015ds45k-release-info",
+   "lang": "zh",
+   "relatedBrands": [
+    "VANS"
+   ]
+  },
+  {
+   "id": 2,
+   "title": "goyemon 將《KochiKame》虛構草鞋鞋款實體化",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-17",
+   "content": "名稱：Kochikame x goyemon Waraji '26 Model配色：待定SKU： 待定建議零售價： ￥29,800 JPY（約 $184 USD）發售日期：12 月 18 日發售點： goyemongoyemon 為慶祝《KochiKame: Tokyo Beat Cops》（烏龍派出所）50 週年，將漫畫中的一個搞笑元素變成真正的發售單品。Goyemon Waraji '26 Model 是一款繩索涼鞋風格的草鞋，最初由漫畫中性格古怪的主角兩津勘吉（Kankichi Ryotsu）所構思。該設計首次出現於 1997 年出版的第 103 卷中；這款鞋履透過 goyemon 將日本傳統與現代鞋履科技融合的標誌性視角，完美詮釋了他對現代草鞋的想像。鞋款結構忠實還原漫畫畫面。鞋面採用耐磨的尼龍繩，設計上可像真正的草鞋般綁緊。米色繩索從腳背一直纏繞至腳踝。在產品照片中，粗大扭曲的繩索盤繞成編織鞋床，並在腳趾、兩側和腳跟周圍打結，讓鞋款在使用更堅固的現代材質之餘，仍保留手工綁紮稻草的外觀。米金色金屬頭點綴於繩索末端，可在打結前纏繞於腳踝。最令人驚喜的細節位於腳底：透明鞋底下方配有黑色外底，讓繩索鞋床彷彿懸浮在空中，就如原畫中一樣。包裝上印有《KochiKame》與 goyemon 標誌，每雙鞋均如漫畫般附有桐木盒包裝。設定好你的提醒，緊貼 Hypebeast Drops 掌握最新的發售資訊。 View this post on InstagramA post shared by goyemon (@goyemon_official) Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fgoyemon-kochikame-tokyo-beat-cops-waraji-rope-sandal-limited-edition-collaboration-release-info.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/goyemon-kochikame-tokyo-beat-cops-waraji-rope-sandal-limited-edition-collaboration-release-info",
+   "lang": "zh",
+   "relatedBrands": []
+  },
+  {
+   "id": 3,
+   "title": "Vans Completes Its Los Angeles Dodgers Lineup With a Custom Checkerboard Old Skool",
+   "source": "Hypebeast",
+   "date": "2026-12-17",
+   "content": "Summary Vans has officially released the collaborative Los Angeles Dodgers x Vans Old Skool in full family sizingFeaturing Dodger Blue suede overlays, the design integrates interlocking LA lettering into its checkerboard canvas panels alongside split heel brandingAdult pairs are priced at $90 USD and are available now via Vans.com Name: Los Angeles Dodgers x Vans Old SkoolColorway: Dodgers Checkerboard Classic Blue/Marshmallow WhiteSKU: VN0015DS45KMSRP: $90 USDRelease Date: Available NowWhere to Buy: VansVans has officially released the Los Angeles Dodgers x Vans Old Skool, expanding its MLB-inspired footwear offering. Following a September capsule ahead of the MLB playoffs that featured only the Era and Sk8-Hi, the classic low-top silhouette finally joins the lineup.Drawing design cues from the franchise’s on-field cap, the sneaker pairs a checkerboard canvas upper with Dodger Blue sued",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F15%2Flos-angeles-dodgers-vans-old-skool-vn0015ds45k-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/los-angeles-dodgers-vans-old-skool-vn0015ds45k-release-info",
+   "lang": "en",
+   "relatedBrands": [
+    "VANS"
+   ]
+  },
+  {
+   "id": 4,
+   "title": "goyemon Brings the Fictional Waraji Sandal From ‘KochiKame’ to Life",
+   "source": "Hypebeast",
+   "date": "2026-12-17",
+   "content": "Name: Kochikame x goyemon Waraji '26 ModelColorway: TBCSKU: TBCMSRP: ￥29,800 JPY (approx. $184 USD)Release Date: December 18Where to Buy: goyemongoyemon is marking the 50th anniversary of the* KochiKame: Tokyo Beat Cops *by turning one of the manga's sight gags into a real release. The Goyemon Waraji '26 Model is a rope-sandal-style waraji that was originally dreamed up by the manga's eccentric protagonist, Kankichi Ryotsu (\"Ryo-san\"). The design first appeared in Volume 103 back in 1997; the footwear translates his vision of a modern waraji through goyemon’s signature lens of fusing Japanese tradition with modern footwear technology.The construction stays close to the manga panel. The upper uses abrasion-resistant nylon rope, designed to be tied on like a real waraji. Beige rope wraps and ties from the instep up to the ankle. In the product photos, the thick, twisted cord is coiled into",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F16%2Fgoyemon-kochikame-tokyo-beat-cops-waraji-rope-sandal-limited-edition-collaboration-release-info.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/goyemon-kochikame-tokyo-beat-cops-waraji-rope-sandal-limited-edition-collaboration-release-info",
+   "lang": "en",
+   "relatedBrands": []
+  },
+  {
+   "id": 5,
    "title": "James Harden 第 11 代簽名鞋款迎來農曆新年專屬設計",
    "source": "Hypebeast 中文",
    "date": "2026-12-16",
@@ -41,7 +89,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 2,
+   "id": 6,
    "title": "Westside Gunn 率先預覽 Saucony Paramount Max「Heels」聯乘鞋款",
    "source": "Hypebeast 中文",
    "date": "2026-12-16",
@@ -54,7 +102,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 3,
+   "id": 7,
    "title": "Nike Air Max 95 Big Bubble 最新配色「Black/Volt」將於 2027 年春季登場",
    "source": "Hypebeast 中文",
    "date": "2026-12-16",
@@ -67,7 +115,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 4,
+   "id": 8,
    "title": "Fugazi x New Balance Tokyo Design Studio 聯乘 Niobium C_1 帶來「一鞋三穿」破格設計",
    "source": "Hypebeast 中文",
    "date": "2026-12-16",
@@ -80,7 +128,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 5,
+   "id": 9,
    "title": "Air Jordan 1 Retro High OG「Antique Silver」以金屬質感為本年畫上完美句號",
    "source": "Hypebeast 中文",
    "date": "2026-12-16",
@@ -94,7 +142,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 6,
+   "id": 10,
    "title": "Air Jordan 4「Bin 23」以西部風格工藝登場",
    "source": "Hypebeast 中文",
    "date": "2026-12-16",
@@ -108,7 +156,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 7,
+   "id": 11,
    "title": "Air Jordan 4 最新「Pink Thunder」配色震撼登場",
    "source": "Hypebeast 中文",
    "date": "2026-12-16",
@@ -122,7 +170,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 8,
+   "id": 12,
    "title": "New Balance MADE in Japan 991v1「Lost Proto」全面換上「Elephant Skin」配色",
    "source": "Hypebeast 中文",
    "date": "2026-12-16",
@@ -135,7 +183,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 9,
+   "id": 13,
    "title": "Nike KD 6 經典「Christmas」配色將於 12 月正式回歸",
    "source": "Hypebeast 中文",
    "date": "2026-12-16",
@@ -148,7 +196,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 10,
+   "id": 14,
    "title": "Ishod Wair 率先曝光 Nike SB Ishod 3 最新鞋款",
    "source": "Hypebeast 中文",
    "date": "2026-12-16",
@@ -161,20 +209,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 11,
-   "title": "Nike 準備推出搭載變幻蛇紋的 Kobe Air Force 1 Low Protro「Coals」",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-16",
-   "content": "摘要 Nike 將於 2026 年 12 月 15 日推出 Kobe Air Force 1 Low Protro「Coals」，早於聖誕節登場的同款配色 Kobe 6 Protro鞋款靈感來自 Kobe Bryant 在聖誕大戰時的嚴肅專注心態，採用具變色效果的光柵蛇紋鞋面，並以 Venom Green 與 Purple Venom 色彩點綴搭載升級版嵌入式 ReactX 泡綿中底，成人尺碼售價為 $150 美元，童裝尺碼為 $105 美元，將透過 Nike SNKRS 及指定零售商發售 名稱： Nike Kobe Air Force 1 Low Protro「Coals」配色： Black/Multi-ColorSKU： IV4920-001建議零售價： $150 美元發售日期： 2026 年 12 月 15 日發售點： NikeNike 將於 2026 年 12 月 15 日正式發售 Nike Kobe Air Force 1 Low Protro「Coals」。作為涵蓋 Kobe 6 Protro 和 Vapor Edge Kobe 6 釘鞋的節日系列之一，其設計靈感源自 Kobe Bryant 在聖誕節當天的比賽心態——旨在延續 Kobe 6「Grinch」的傳統，讓對手在節日對決中感到盡可能痛苦。鞋款採用暗沉的煤炭色調，灰色層疊於變幻蛇紋鞋面之上，外觀會隨著觀看角度而改變。鮮豔的 Venom Green 點綴勾勒出 Swoosh 標誌，而 Purple Venom 細節則點綴於鞋舌標籤和鞋跟的 Kobe Sheath 標誌。內襯、中底和外底均以黑色收尾，為整體配色定調。與標準的 Air Force 1 結構不同，這款 Protro 版本配備了嵌入式 ReactX 泡棉中底，旨在提供升級的緩震與回彈效果。Nike Kobe Air Force 1 Low Protro「Coals」將搶先於聖誕節登場的配對鞋款 Kobe 6 Protro，在 2026 年 12 月 15 日正式發售。 Click here to view full gallery at Hyp",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fnike-kobe-air-force-1-low-protro-coals-IV4920-001-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/nike-kobe-air-force-1-low-protro-coals-iv4920-001-release-info",
-   "lang": "zh",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 12,
+   "id": 15,
    "title": "James Harden's 11th Signature Shoe Gets a Lunar New Year Makeover",
    "source": "Hypebeast",
    "date": "2026-12-16",
@@ -188,7 +223,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 13,
+   "id": 16,
    "title": "Kyle Wilson and Nike SB Team up on the Air Max 95",
    "source": "Hypebeast",
    "date": "2026-12-16",
@@ -201,7 +236,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 14,
+   "id": 17,
    "title": "Westside Gunn Teases the Saucony Paramount Max \"Heels\" Collaboration",
    "source": "Hypebeast",
    "date": "2026-12-16",
@@ -214,7 +249,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 15,
+   "id": 18,
    "title": "Nike Teams Up With Masiwei and AFGK for an Exclusive Air Force 1 Collaboration",
    "source": "Hypebeast",
    "date": "2026-12-16",
@@ -227,7 +262,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 16,
+   "id": 19,
    "title": "Nike Readies the Air Max 95 Big Bubble \"Black/Volt\" for Spring 2027",
    "source": "Hypebeast",
    "date": "2026-12-16",
@@ -240,7 +275,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 17,
+   "id": 20,
    "title": "The Fugazi x New Balance Tokyo Design Studio Niobium C_1 Is Three Shoes in One",
    "source": "Hypebeast",
    "date": "2026-12-16",
@@ -253,7 +288,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 18,
+   "id": 21,
    "title": "The Air Jordan 1 Retro High OG \"Antique Silver\" Sends the Year Out on a Metallic High",
    "source": "Hypebeast",
    "date": "2026-12-16",
@@ -267,7 +302,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 19,
+   "id": 22,
    "title": "The Air Jordan 4 \"Bin 23\" Saddles Up With Western-Inspired Craftsmanship",
    "source": "Hypebeast",
    "date": "2026-12-16",
@@ -281,7 +316,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 20,
+   "id": 23,
    "title": "The Air Jordan 4 \"Pink Thunder\" Is Here to Shock the System",
    "source": "Hypebeast",
    "date": "2026-12-16",
@@ -295,7 +330,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 21,
+   "id": 24,
    "title": "New Balance's MADE in Japan 991v1 \"Lost Proto\" Goes Full \"Elephant Skin\"",
    "source": "Hypebeast",
    "date": "2026-12-16",
@@ -308,33 +343,60 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 22,
-   "title": "The Nike KD 6 \"Christmas\" Makes Its Long-Awaited Return This December",
-   "source": "Hypebeast",
+   "id": 25,
+   "title": "Levi’s Will Always Be King of the Denim Collab",
+   "source": "Highsnobiety",
    "date": "2026-12-16",
-   "content": "Name: Nike KD 6 “Christmas”Colorway: Light Crimson/Green GlowSKU: IQ0145-600MSRP: $135 USDRelease Date: December 26Where to Buy: NikeKevin Durant's coveted holiday silhouette is officially back, as Nike reaches into its 2013 archive to revive the beloved KD 6 \"Christmas.\" Arriving just in time for the festive season, the low-profile hoops shoe marks a return to one of the signature line's most memorable eras. Beyond its seasonal appeal, the reissue doubles down on a defining chapter of Durant's career by spotlighting his Christmas Day performances.Visually, the silhouette grounds itself in a seasonal aesthetic while keeping an aggressive profile. Drawing inspiration from holiday ornaments, its glossy one-piece upper comes draped in Light Crimson with Chile Red accents. A large Metallic Gold Swoosh sweeps across the lateral toe, matching the KD logo on the heel. Vibrant Green Glow breaks ",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F16%2Fnike-kd6-christmas-iq0145-600-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/nike-kd6-christmas-iq0145-600-light-crimson-green-glow-release-info",
+   "content": "The denim brand has collaborated with everyone from Air Jordan to BEAMS. What’s their secret? We spoke with Collaborations Director Leo Gamboa for more.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/levis-will-always-be-king-of-the-denim-collab/",
+   "lang": "en",
+   "relatedBrands": [
+    "JORDAN"
+   ]
+  },
+  {
+   "id": 26,
+   "title": "This Kawhi 5 Sits in the Beautiful Grey Area",
+   "source": "Highsnobiety",
+   "date": "2026-12-16",
+   "content": "New Balance has rapidly transformed from an outsider into a central basketball powerhouse. The New Balance Kawhi 5 Slate Grey continues the journey.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/new-balance-kawhi-5-slate-grey/",
+   "lang": "en",
+   "relatedBrands": [
+    "NEW BALANCE"
+   ]
+  },
+  {
+   "id": 27,
+   "title": "From ASICS to New Balance, the Seven Best Sneakers to Cop This Week",
+   "source": "Highsnobiety",
+   "date": "2026-12-16",
+   "content": "From low-profile ASICS x Studio Nicholson to the fresh Action Bronson New Balances, this week is all about classics re-imagined.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/sneaker-releases-2026-december-week-3/",
+   "lang": "en",
+   "relatedBrands": [
+    "ASICS",
+    "NEW BALANCE"
+   ]
+  },
+  {
+   "id": 28,
+   "title": "Nike's Y2K Runner Has a CORDURA Complex",
+   "source": "Highsnobiety",
+   "date": "2026-12-16",
+   "content": "Nike gives its Air Max Moto 2K a CORDURA update, pairing the retro runner's familiar Y2K look with durable textiles, leather, and a tonal grey finish.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/nike-air-max-moto-2k-cordura-grey/",
    "lang": "en",
    "relatedBrands": [
     "NIKE"
    ]
   },
   {
-   "id": 23,
-   "title": "Ishod Wair Offers a First Look at the Nike SB Ishod 3",
-   "source": "Hypebeast",
-   "date": "2026-12-16",
-   "content": "Summary Ishod Wair has revealed a first glimpse of his third signature skate shoe, the Nike SB Ishod 3The silhouette removes the SB Ishod 2’s exposed Air units in favor of a drop-in midsole and an early 2000s Zoom FC-inspired designFeaturing a perforated leather upper, Jewel Swoosh, and Air Max 95-style laces, the sneaker is expected to arrive in 2027 Nike SB and team rider Ishod Wair have offered a first glimpse at the upcoming Nike SB Ishod 3. Following the momentum of the Ishod 2—which delivered several inline colorways alongside a Verdy collaboration—the reveal further cements Wair alongside Nyjah Huston as a cornerstone of Nike SB’s signature roster.Marking a clear technical departure from its predecessor, the Nike SB Ishod 3 eliminates exposed Air units entirely, opting instead for a drop-in midsole engineered to deliver cushioning without sacrificing board feel. Visually, the silh",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F14%2Fishod-wair-first-look-nike-sb-ishod-3-001.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/ishod-wair-first-look-nike-sb-ishod-3",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 24,
+   "id": 29,
    "title": "Nike's Pegasus-Inspired Runner Is No One-Trick Pony",
    "source": "Highsnobiety",
    "date": "2026-12-16",
@@ -347,7 +409,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 25,
+   "id": 30,
    "title": "It Took a “Thunderstorm” To Make a New Balance Dad Shoe This Good",
    "source": "Highsnobiety",
    "date": "2026-12-16",
@@ -360,7 +422,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 26,
+   "id": 31,
    "title": "adidas’ Hybrid Ballerina Shoes Are Proper Ballet Flats Now",
    "source": "Highsnobiety",
    "date": "2026-12-16",
@@ -373,60 +435,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 27,
-   "title": "To Make Its Nice “Sail” Jordans Better, Nike Bottega-fied Them",
-   "source": "Highsnobiety",
-   "date": "2026-12-16",
-   "content": "The Air Jordan 1 Low Method of Make sneaker enters its \"Bottega\" era with three woven leather options including a clean \"Sail\" colorway.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/jordan-1-low-method-of-make-sail/",
-   "lang": "en",
-   "relatedBrands": [
-    "JORDAN",
-    "NIKE"
-   ]
-  },
-  {
-   "id": 28,
-   "title": "Nike's Next Waterproof Air Max Is a Chocolate-Covered Treat",
-   "source": "Highsnobiety",
-   "date": "2026-12-16",
-   "content": "Nike's Air Max 95 Big Bubble GORE-TEX sneaker is back in new flavors like chocolatey \"Baroque Brown.\"",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/nike-air-max-95-gore-tex-baroque-brown/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 29,
-   "title": "Nike’s All-New Creamy Air Max Loafer Looks Phenomenal",
-   "source": "Highsnobiety",
-   "date": "2026-12-16",
-   "content": "Nike's Air Max Phenomena \"Light Orewood Brown\" is a creamy take on the smart sneaker-loafer hybrid. Here's everything on the newest release.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/nike-air-max-phenomena-light-orewood-brown/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 30,
-   "title": "Tyrese Haliburton 演繹 PUMA Hali 2 最新「Night Vision」配色",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-15",
-   "content": "名稱： PUMA Hali 2 Night Vision配色： Black/GreenSKU： 待定建議零售價： $130 美元發售日期： 12 月 18 日發售點： PUMA、Dick’s Sporting Goods、Champs、Foot LockerPUMA 與 Tyrese Haliburton 為 Hali 2 系列帶來最新「Night Vision」配色。這款全新簽名籃球鞋延續了 Haliburton 的故事，體現出他「0 Doubt」的心態，並向他獨具慧眼、總能早著先機的洞察力致敬。新鞋款的設計靈感源自夜視技術，流線型鞋面飾有引人注目的黑綠色漸層效果。PUMA 減少了層次並採用極簡物料，以減輕鞋身整體重量。這種簡約結構在保持輕盈貼合的同時，亦能為急停轉向提供穩固的鎖定效果；外部模壓支撐框架則為依賴速度和精準度的球員增強穩定性。在腳感方面，這款球鞋著重回彈與抓地力。注入氮氣的 NITROFOAM™ 緩震技術帶來輕盈舒適的支撐，並在每次進攻時提供爆發性的能量回饋。最後，高耐磨透明橡膠外底為設計作結，確保在球場上提供可靠的抓地力。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fpuma-x-tyrese-haliburton-puma-hali-2-collab-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/puma-x-tyrese-haliburton-puma-hali-2-collab-release-info",
-   "lang": "zh",
-   "relatedBrands": [
-    "PUMA"
-   ]
-  },
-  {
-   "id": 31,
+   "id": 32,
    "title": "Buyer’s Guide: The Best Nike Air Force 1s Available Right Now",
    "source": "Nice Kicks",
    "date": "2026-12-15",
@@ -436,20 +445,6 @@ window.SNEAKER_DATA = {
    "lang": "en",
    "relatedBrands": [
     "NIKE"
-   ]
-  },
-  {
-   "id": 32,
-   "title": "Vans' Minty-Fresh Skate Boot Is a Breath of Fresh Air",
-   "source": "Highsnobiety",
-   "date": "2026-12-15",
-   "content": "Vans takes its classic Half Cab in a more rugged direction with the OTW skate boot, pairing shaggy Rare Smoke Green suede with a Vibram sole.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/vans-otw-half-cab-sp-boot-vibram-mint/",
-   "lang": "en",
-   "relatedBrands": [
-    "UGG",
-    "VANS"
    ]
   },
   {
