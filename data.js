@@ -1,5 +1,5 @@
 window.SNEAKER_DATA = {
- "updatedAt": "2026-12-18 22:33",
+ "updatedAt": "2026-12-19 11:21",
  "sources": {
   "releases": "Sole Retriever (JSON-LD)",
   "news": [
@@ -26,6 +26,19 @@ window.SNEAKER_DATA = {
  "news": [
   {
    "id": 1,
+   "title": "Nike 將 Air Max 95 標誌性波浪紋換成心形圖案",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-18",
+   "content": "摘要 Nike 將 Air Max 95 的多層側邊面板替換為黑色和「Sail」配色的浮雕愛心圖案兩款女裝配色已於 12 月 18 日在 Japan 發售，售價均為 ¥25,520 日圓 名稱：Nike Air Max 95 Big Bubble「Valentine’s Day」配色：Black/Challenge Red/Black 與 Sail/Challenge Red/Sail款式代碼：IR5114-001 與 IR5114-100建議售價：各 25,520 日圓（含稅）發售日期：2026 年 12 月 18 日（日本）發售地點：BILLY’S ENT（黑色與「Sail」）欣賞 Nike 最新 Air Max 95 時，首先映入眼簾的是圍繞在腳跟 Swoosh 標誌旁的紅色心形圖案。將鞋身迎向光線，其餘的心形圖案便會隨之顯現。傳統 95 鞋款的兩側通常疊加波浪紋材質，而這次「Valentine’s Day」版本則換上壓印了一排排心形圖案的光澤面料。這些圖案順著原版設計熟悉的弧度延伸至鞋頭。在黑色版本中，凸起的邊緣能在光線下折射出亮眼效果；至於「Sail」配色，圖案則巧妙地隱入鞋面之中。兩款女裝配色均保留了羅紋鞋帶環，以及腳跟與前掌的可見式 Air 氣墊。鞋背「LOVE IS IN THE AIR」字樣上方點綴了第二顆紅心，每邊鞋墊亦印有一個更大的心形圖案。兩款配色已於日本 BILLY’S ENT 上架，美國的發售日期則有待確認。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fnike-trades-the-air-max-95s-signature-waves-for-rows-of-hearts-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/nike-trades-the-air-max-95s-signature-waves-for-rows-of-hearts",
+   "lang": "zh",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 2,
    "title": "adidas Originals 與 Avirex 攜手釋出最終回奢華皮革聯乘系列",
    "source": "Hypebeast 中文",
    "date": "2026-12-18",
@@ -38,7 +51,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 2,
+   "id": 3,
    "title": "Hartcopy 與 adidas 攜手推出全新 Hyperboost Run 反轉波點套裝",
    "source": "Hypebeast 中文",
    "date": "2026-12-18",
@@ -51,7 +64,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 3,
+   "id": 4,
    "title": "率先近賞 Nike Kobe 10 Flyknit Elite Protro 最新「Year of the Goat」配色",
    "source": "Hypebeast 中文",
    "date": "2026-12-18",
@@ -64,7 +77,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 4,
+   "id": 5,
    "title": "PSG x Air Jordan 5 最新「Off-White」配色中底舊化細節曝光",
    "source": "Hypebeast 中文",
    "date": "2026-12-18",
@@ -78,7 +91,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 5,
+   "id": 6,
    "title": "HIDDEN.NY 與 UGG 再次攜手推出低調風格第二波聯乘",
    "source": "Hypebeast 中文",
    "date": "2026-12-18",
@@ -91,7 +104,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 6,
+   "id": 7,
    "title": "Jordan Brand 帶回 Air Jordan 7 OG「Playoffs」以慶祝其問世 35 週年",
    "source": "Hypebeast 中文",
    "date": "2026-12-18",
@@ -105,7 +118,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 7,
+   "id": 8,
    "title": "Air Jordan 4 最新「Spotlight」配色發布，換上黑色鱷魚皮與金屬銀設計",
    "source": "Hypebeast 中文",
    "date": "2026-12-18",
@@ -119,7 +132,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 8,
+   "id": 9,
    "title": "Air Jordan 14「Chartreuse」以灰色麂皮隱藏綠色細節",
    "source": "Hypebeast 中文",
    "date": "2026-12-18",
@@ -133,33 +146,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 9,
-   "title": "New Balance TL900 最新「Field Green/Black」配色登場",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-18",
-   "content": "摘要 New Balance 透過 TL900 將越野靈感注入都市風格，主打「Field Green/Black」配色，並同步推出另外 5 款選擇鞋款採用柔軟耐用的底盤設計，搭配簡約且具保護力的鞋面、鞋側較小的「N」字標誌，以及舌頂附近令人聯想到登山靴的鞋帶環TL900 定價為 $130 美元起，將於 2026 年 12 月 15 日及 12 月 17 日透過 NewBalance.com 發售 名稱： New Balance TL900「Field Green/Black」配色： Field Green/BlackSKU： UTL908KW定價： $130 美元發售日期： 2026 年 12 月 17 日購買連結： New BalanceNew Balance 憑藉 New Balance TL900，將戶外越野風格帶入城市，本次焦點為其「Field Green/Black」配色。比過往如 Rainier 等戶外鞋款更具流線感與時尚氣息，這款鞋型帶來了品牌所形容的「舒適現代化的越野健行靴，並向 New Balance 的傳統致敬」。雖然 New Balance 對戶外領域並不陌生，但品牌在越野風格鞋款上尚未取得巨大成功——TL900 正是為了改變這一點而生。該鞋款與時下流行的 Gorpcore 鞋履並列，在輕巧時尚的城市穿搭魅力與越野耐用性之間取得了平衡。這雙鞋融合了現代與復古美學，將耐用的柔軟鞋底與簡約而具保護性的精緻鞋面結合。經典的「N」字標誌捨棄了傳統呈現方式，改以較小的尺寸點綴於鞋身外側，而鞋舌上方仿效登山靴的鞋帶環則令整體結構更臻完善。首發陣容以「Field Green/Black」為首，反映出復古越野鞋款的風格，低調百搭的配色加上搶眼的藍、綠等色調，展現更具時尚感的演繹。其餘五款配色分別為「Altitude/Black」、「Linen/Wakame」、「Quicksand/Morel」、「Black Cement/Black」及「Sport Green/Black」，共同組成六款配色的陣容。 Click here to view full gallery ",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fnew-balance-tl900-field-green-black-utl908kw-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/new-balance-tl900-field-green-black-utl908kw-release-info",
-   "lang": "zh",
-   "relatedBrands": [
-    "NEW BALANCE"
-   ]
-  },
-  {
    "id": 10,
-   "title": "New Balance 官方確認 JJJJound x New Balance 990v3「Beige Suede」12 月發售日期",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-18",
-   "content": "摘要 New Balance 正式確認 JJJJound x New Balance 990v3「Beige Suede」將於 2026 年 12 月 22 日迎來更廣泛的公開發售鞋款改寫了傳統的網眼面料設計，全新構造以淺棕色麂皮覆蓋整個鞋面，並配搭黑色品牌標誌與大底細節繼 10 月率先於 JJJJound 登場後，此鞋款將於 NewBalance.com 發售，定價為 $220 美元 名稱： JJJJound x New Balance 990v3「Beige Suede」配色： Beige/BlackSKU： U9904D8建議零售價： $220 美元發售日期： 2026 年 12 月 22 日發售地點： New BalanceNew Balance 官方確認了 JJJJound x New Balance 990v3「Beige Suede」的公開發售日期。繼 2026 年 10 月 22 日於 JJJJound 網站率先登場後，這雙聯乘鞋型將於 2026 年 12 月 22 日正式登陸 NewBalance.com。有別於 JJJJound 在 2018 年與 2022 年推出的早期 990v3 聯乘傳統結構，今次版本完全摒棄了常見的網眼底層。取而代之的是覆蓋整個鞋面的沙色麂皮，在保留經典輪廓的同時，為這雙熟悉的跑鞋注入嶄新的物料配置。鮮明的黑色細節點綴於側面的標誌性「N」字圖案、飾邊與外底上，鞋舌則帶有 New Balance 刺繡。是次發布延續了該工作室近期對重塑物料結構的專注——緊隨其無縫設計的 JJJJound x New Balance 740 之後——更令 JJJJound 成為繼 Kith 之後，2026 年僅有的兩個推出度身訂製 990v3 的聯乘單位之一。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fjjjjound-new-balance-990v3-beige-suede-u9904d8-general-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/jjjjound-new-balance-990v3-beige-suede-u9904d8-general-release-info",
-   "lang": "zh",
-   "relatedBrands": [
-    "NEW BALANCE"
-   ]
-  },
-  {
-   "id": 11,
    "title": "Devin Booker 與 Chevy Impala SS 創始人 Jon Moss 會面，並簽署全三款 Chevrolet x Nike Book 1 PE",
    "source": "Hypebeast 中文",
    "date": "2026-12-18",
@@ -172,7 +159,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 12,
+   "id": 11,
    "title": "ERL 推出首款硫化套穿式樂福鞋 ERL VULCS",
    "source": "Hypebeast 中文",
    "date": "2026-12-18",
@@ -181,6 +168,19 @@ window.SNEAKER_DATA = {
    "link": "https://hypebeast.com/zh/2026/12/erl-introduces-vulcs-first-vulcanized-slip-on-loafer-release-info",
    "lang": "zh",
    "relatedBrands": []
+  },
+  {
+   "id": 12,
+   "title": "Nike Gives the Air Max 95 a Heart Transplant",
+   "source": "Hypebeast",
+   "date": "2026-12-18",
+   "content": "Summary Embossed hearts take the place of the Air Max 95’s signature wavy panelsBoth women’s colorways landed at BILLY’S ENT in Japan on December 18 Name: Nike Air Max 95 Big Bubble “Valentine’s Day”Colorways: Black/Challenge Red/Black and Sail/Challenge Red/SailSKUs: IR5114-001 and IR5114-100MSRP: ¥25,520 JPY each (tax included, approximately $158 USD)Release Date: December 18, 2026 (Japan)Where to Buy: BILLY’S ENT (Black and Sail)Sergio Lozano gave the Air Max 95 a spine, ribs and muscles. For Valentine’s Day, Nike is giving it a heart. Or rather, rows of them.The red heart framing the Swoosh is easy to spot. The others are hiding where the 95 usually wears its waves. When Lozano modeled the original on the human body, the layers of mesh and suede stood in for muscle fibers. You can still trace those layers on the recent “Black/Volt” pair. Here, embossed hearts follow the same slope fr",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F18%2Fnike-trades-the-air-max-95s-signature-waves-for-rows-of-hearts-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/nike-trades-the-air-max-95s-signature-waves-for-rows-of-hearts",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
   },
   {
    "id": 13,
@@ -332,17 +332,71 @@ window.SNEAKER_DATA = {
   },
   {
    "id": 24,
-   "title": "ERL Introduces the ERL VULCS, Its First Vulcanized Slip-On Loafer",
-   "source": "Hypebeast",
+   "title": "A Beautiful Brown Nike Air Max Ready for War",
+   "source": "Highsnobiety",
    "date": "2026-12-18",
-   "content": "Summary ERL has unveiled the ERL VULCS, a brand-new silhouette marking the label’s first vulcanized shoeBuilt as a slip-on loafer, it pairs a cowhide suede upper and cotton-blend lining with cushioned foam, an EVA midsole, and a vulcanized rubber outsoleThe new shoe drops via ERL.STORE and the ERL Holiday Store ERL has officially introduced the ERL VULCS, adding a brand-new silhouette to its range of acclaimed footwear. Designed by Eli Russell Linnetz in Venice Beach, California, the slip-on loafer marks the label’s first vulcanized shoe.Taking shape as an elegant slip-on loafer, the ERL VULCS pair a cowhide suede upper with a cotton-blend lining. Cushioned foam travels throughout the design to provide both volume and comfort, while additional foam at the heel delivers cushioning and foot support. Grounding the upper, an EVA midsole and a vulcanized rubber outsole complete the constructi",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F17%2Ferl-introduces-vulcs-first-vulcanized-slip-on-loafer-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/erl-introduces-vulcs-first-vulcanized-slip-on-loafer-release-info",
+   "content": "Nike's Cordura chronicles continues in 2027 with the release of the Air Max Plus Cordura \"Baroque Brown\" sneaker.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/nike-air-max-plus-cordura-baroque-brown/",
    "lang": "en",
-   "relatedBrands": []
+   "relatedBrands": [
+    "NIKE"
+   ]
   },
   {
    "id": 25,
+   "title": "adidas’ Slim Suede Mary Jane Is Fine Like Wine",
+   "source": "Highsnobiety",
+   "date": "2026-12-18",
+   "content": "adidas releases a new \"Noble Maroon\" Tokyo MJ, which marries rich wine-level flavor with the model's signature balletcore energy.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/adidas-tokyo-mj-noble-maroon/",
+   "lang": "en",
+   "relatedBrands": [
+    "ADIDAS"
+   ]
+  },
+  {
+   "id": 26,
+   "title": "Nike’s Dunk-ish Skate Shoe Ends the Year on a Creamy Note",
+   "source": "Highsnobiety",
+   "date": "2026-12-18",
+   "content": "Nike SB's Code 58 \"Cream II\" is a clean & creamy take on the Dunk-coded skate model.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/nike-sb-code-58-cream-ii/",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 27,
+   "title": "Nike’s Best-Looking Trail Sneaker-Boot Just Hit Goat Status",
+   "source": "Highsnobiety",
+   "date": "2026-12-18",
+   "content": "The Nike ACG Zegama Hike sneaker gets its own \"Year of the Goat\" spin, resulting in easily the most beautiful versions yet.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/nike-acg-zegama-hike-year-of-the-goat/",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 28,
+   "title": "adidas’ Springy Mary Janes Might Be the Freakiest Ballet Sneakers Yet",
+   "source": "Highsnobiety",
+   "date": "2026-12-18",
+   "content": "adidas debuts the Springblade Mary Jane, reworking its bladed running shoe into an otherworldly balletcore model.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/adidas-springblade-mary-jane/",
+   "lang": "en",
+   "relatedBrands": [
+    "ADIDAS"
+   ]
+  },
+  {
+   "id": 29,
    "title": "Drake Takes Nike's Underrated Air Max to the Desert",
    "source": "Highsnobiety",
    "date": "2026-12-18",
@@ -355,33 +409,20 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 26,
-   "title": "This Fur-lined Nike Classic Is Part Basketball, Part Football",
-   "source": "Highsnobiety",
-   "date": "2026-12-18",
-   "content": "Borrowing a signature cue straight from its heritage football line, Nike unveils the women's Nike Air Force 1 Low '07 WRM Mink Brown.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/nike-air-force-1-low-wrm-mink-brown/",
-   "lang": "en",
+   "id": 30,
+   "title": "Devin Booker 穿上 Nike Book 2「Red Wings」PE 向 Hockeytown 致敬",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-17",
+   "content": "Devin Booker 穿上 Nike Book 2「Red Wings」PE 展現對 Hockeytown 的支持。在 Michigan 州 Grand Rapids 出生並長大的 Booker 雖然身處 Phoenix，但依然心繫 Detroit。這次鞋款進一步豐富了他向「Motor City」致敬的系列——此前該系列已涵蓋他收藏的經典 Chevy 汽車，以及特別版 Lions 與 Tigers 版本的 Book 2。在對陣 Pistons 的比賽中，Booker 準備在熱身時穿上 Nike Book 2「Red Wings」PE，隨後在正式比賽時換上 Book 3「Pink Rattlesnake」。他過往的致敬鞋款已經涵蓋了 Motor City 的許多元素，而這次的熱身鞋款則將焦點完全放在 Hockeytown 上。視覺上，這次設計與 Booker 過往的 Detroit 版本截然不同。購買過早前 Lions 及 Tigers Book 2 版本的人應該記得，鞋跟上僅有小巧的球隊標誌。「Red Wings」PE 則採用了更大膽的手法：巨大的 Winged Wheel 標誌幾乎橫跨了整個鞋側，猶如直接將 Red Wings 球衣胸前的圖案移植過來。Nike Book 2「Red Wings」PE 將保留在 Booker 的個人收藏中，目前未有公開發售的計劃。 View this post on InstagramA post shared by Phoenix Suns (@suns) Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fdevin-booker-pays-tribute-hockeytown-nike-book-2-red-wings-pe-detroit-nba-match-closer-look-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/devin-booker-pays-tribute-hockeytown-nike-book-2-red-wings-pe-detroit-nba-match-closer-look",
+   "lang": "zh",
    "relatedBrands": [
     "NIKE"
    ]
   },
   {
-   "id": 27,
-   "title": "This Clean 440 Celebrates 40 Years of Slam City Skates",
-   "source": "Highsnobiety",
-   "date": "2026-12-18",
-   "content": "Celebrating a 40-year milestone, New Balance taps the UK’s oldest skate shop for the Slam City Skates x New Balance Numeric 440.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/slam-city-skates-new-balance-numeric-440/",
-   "lang": "en",
-   "relatedBrands": [
-    "NEW BALANCE"
-   ]
-  },
-  {
-   "id": 28,
+   "id": 31,
    "title": "247 and PUMA Return With the Deviate NITRO Elite 4 and Deviate Pure NITRO",
    "source": "Nice Kicks",
    "date": "2026-12-17",
@@ -394,7 +435,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 29,
+   "id": 32,
    "title": "The Best Nike Vomero Styles for Every Rotation",
    "source": "Nice Kicks",
    "date": "2026-12-17",
@@ -407,7 +448,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 30,
+   "id": 33,
    "title": "Buyer’s Guide: The Best Nike Air Force 1s Available Right Now",
    "source": "Nice Kicks",
    "date": "2026-12-15",
@@ -420,7 +461,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 31,
+   "id": 34,
    "title": "Holiday Shopping Made Easy With adidas and Amazon Prime",
    "source": "Nice Kicks",
    "date": "2026-12-09",
@@ -433,7 +474,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 32,
+   "id": 35,
    "title": "Chi McBride Was One of Us",
    "source": "Nice Kicks",
    "date": "2026-12-09",
@@ -446,7 +487,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 33,
+   "id": 36,
    "title": "Why PUMA Stopped Adapting Marathon Shoes for HYROX",
    "source": "Nice Kicks",
    "date": "2026-12-04",
@@ -459,7 +500,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 34,
+   "id": 37,
    "title": "Friday Finds: Moonwalk Loafers, Goblin Goadomes and the Return of the Sneaker Wedge",
    "source": "Nice Kicks",
    "date": "2026-12-04",
@@ -472,7 +513,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 35,
+   "id": 38,
    "title": "Ducks of a Feather and Nike SB Celebrate Oregon’s Legendary Traditions",
    "source": "Nice Kicks",
    "date": "2026-12-03",
@@ -485,7 +526,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 36,
+   "id": 39,
    "title": "The Internet Hates the New Nike Shais — Historically, That’s a Good Thing",
    "source": "Nice Kicks",
    "date": "2026-12-02",
