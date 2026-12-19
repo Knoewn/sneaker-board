@@ -1,5 +1,5 @@
 window.SNEAKER_DATA = {
- "updatedAt": "2026-12-19 11:21",
+ "updatedAt": "2026-12-19 21:44",
  "sources": {
   "releases": "Sole Retriever (JSON-LD)",
   "news": [
@@ -17,15 +17,119 @@ window.SNEAKER_DATA = {
  "brands": [
   "ADIDAS",
   "JORDAN",
-  "NEW BALANCE",
   "NIKE",
   "PUMA",
-  "UGG"
+  "UGG",
+  "VANS"
  ],
  "releases": [],
  "news": [
   {
    "id": 1,
+   "title": "FTP 將 Vans 標誌性 Sidestripe 變成可拆式設計",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-19",
+   "content": "鞋款名稱： FTP x OTW by Vans Crosspath XC配色： FTP Silver/Black商品編號： VN000V47Y43建議售價： $170 美元發售日期： 2026 年 12 月 21 日發售地點： VansFTP 將品牌名字佈滿 Vans 運動鞋最具代表性的部分，然後讓穿著者自由選擇將其撕下。在該 Los Angeles 品牌全新推出的 OTW by Vans Crosspath XC 鞋款上，連續的黑色 FTP 標誌沿著銀色 Sidestripe 的弧線從中足延伸至鞋跟，而整條飾條均可從鞋面上完全拆除。即使除下飾條，包覆鞋頭及鞋跟的銀色面板在黑色 Cordura 材質襯托下依然顯眼。快速綁帶系統取代了傳統鞋帶打結設計，而帶有品牌標誌的矽膠拉環則成為 FTP 在鞋款上的另一個印記。鞋底方面，厚實的 Vibram 大底向上延伸至鞋頭並環繞鞋跟。宣傳廣告將這雙鞋帶離平坦街道，展示鞋款在崎嶇岩地上的姿態，並搭配印有雙方品牌名字的黑色長褲呈現上腳效果。FTP x OTW by Vans Crosspath XC 將於 12 月 21 日發售，定價為 $170 美元。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fftp-otw-vans-crosspath-xc-00.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/ftp-otw-by-vans-crosspath-xc-silver-black-vn000v47y43-release-info",
+   "lang": "zh",
+   "relatedBrands": [
+    "VANS"
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Nike Air Force 1 Low「Black/Hyper Pink」帶領讀者夜遊罪惡之城",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-19",
+   "content": "名稱：Nike Air Force 1 Low「Black/Hyper Pink」配色：Black/Metallic Silver-Hyper PinkSKU：JA3791-010建議零售價：$125 美元發售日期：2027 年Nike 為 Air Force 1 Low 換上全新「Black/Hyper Pink」配色（官方定名為 Black/Metallic Silver-Hyper Pink），呈現出充滿夜生活氛圍的設計。此鞋款保留了其經典輪廓，並在暗黑的皮革基底上加入亮眼的螢光粉紅點綴，同時兼具低調與搶眼特質。鞋面採用啞光黑色皮革，讓兩側的亮面黑色 Swoosh 標誌更加突出。Nike 以粉紅色縫線勾勒出這些 Swoosh，這個細節只有近看才能發現。同樣的亮面處理也出現在鞋跟拉環上，背面繡有粉紅色的「Nike Air」字樣。前方則有扁平的黑色鞋帶向下延伸至打孔鞋頭，上方並配有相襯的黑色 AF1 標籤。鞋底的設計更加搶眼。黑色中底延續了同色調的風格，但在側面加入了一條幼細的 Hyper Pink 線條，這條線延伸至全粉紅色的大底，並在前後腳掌保留了 AF1 經典的樞紐圈圖案。雙色設計也延伸至鞋內：鞋舌標籤與鞋墊上的粉紅色底色印有黑色 Nike Air 標誌。這個色彩組合令人聯想起 Rockstar Games 《Grand Theft Auto》系列中以邁亞密為藍本的罪惡之城（Vice City）的霓虹燈光，那裡的粉紅色招牌照亮了黑暗的街道。這個設計非常適合這款自 1982 年由 Bruce Kilgore 設計以來一直被視為空白畫布的鞋款，它也是首對採用 Nike Air 技術的籃球鞋。這次，這塊畫布加入了一絲邁亞密夜生活的色彩，同時不失其日常的百搭特性。設定提醒，緊貼 Hypebeast Drops 掌握最新發售資訊。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2FNike-Air-Force-1-Low-Black-Hyper-Pink-JA3791-010-Official-Images.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/nike-air-force-1-low-black-hyper-pink-ja3791-010-official-images",
+   "lang": "zh",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Nike 推出 Air Griffey Max 1「Seattle's Finest」向兩位太平洋西北區體壇傳奇致敬",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-19",
+   "content": "名稱：Nike Air Griffey Max 1「Seattle's Finest」配色：Multi-colorSKU：JA7699-300建議售價：$180 美元發售日期：2027 年 3 月 5 日購買點：Nike鮮有運動員能像 Ken Griffey Jr. 和 Gary Payton 那樣代表 Seattle 的體壇歷史。隨著 SuperSonics 預計將作為擴編球隊於 2029-30 賽季重返 NBA，Nike 將兩位本土傳奇的影響力結合，推出全新 Air Griffey Max 1「Seattle's Finest」。此次發售延續了該鞋款 30 週年紀念的熱潮，將 Griffey 經典訓練鞋換上由 Payton 穿紅的 90 年代末期 SuperSonics 球衣配色。外觀上，俐落的白色皮革鞋面輔以搶眼的球隊色彩。「Fan Green」包覆擋泥板、鞋頭及鞋面，建立起強烈的視覺基礎。「University Gold」點綴鞋帶、前掌 Swoosh 標誌以及 Griffey 標誌性的 24 號徽章。最後，「Sport Red」注入腳踝束帶、鞋舌、內襯及中底，忠實致敬該球隊的經典美學。經典細節同樣延伸至鞋款內部。每邊鞋墊均印有「Seattle's Finest」字樣，並採用令人聯想起 1970 年代 SuperSonics 標誌的復古字體。在 Griffey 離開棒球場超過 15 年後，這款配色為 Seattle 體壇的一個代表性時代獻上了恰如其分的致敬。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fnike-air-griffey-max-1-seattles-finest-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/nike-air-griffey-max-1-seattles-finest-release-info",
+   "lang": "zh",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 4,
+   "title": "FTP Makes Vans’ Signature Sidestripe Removable",
+   "source": "Hypebeast",
+   "date": "2026-12-19",
+   "content": "Summary FTP and OTW by Vans are releasing a silver and black Crosspath XCThe shoe’s removable Sidestripe carries a repeating FTP logoVans lists the pair for $170 USD ahead of its December 21 release Name: FTP x OTW by Vans Crosspath XCColorway: FTP Silver/BlackSKU: VN000V47Y43MSRP: $170 USDRelease Date: December 21, 2026Where to Buy: Vans and FTPFTP put its name all over the most recognizable part of a Vans sneaker, then gave wearers the option to peel it off. On the Los Angeles label’s new OTW by Vans Crosspath XC, a repeating black FTP logo follows the curve of the silver Sidestripe from the midfoot toward the heel. The entire strip comes away from the upper.Even with the stripe off, the silver panels wrapping the toe and heel stand out against black Cordura. A speed-lacing system replaces the usual bow, while a branded silicone pull tab gives FTP a second spot on the shoe. Underfoot, ",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F19%2Fftp-otw-vans-crosspath-xc-00.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/ftp-otw-by-vans-crosspath-xc-silver-black-vn000v47y43-release-info",
+   "lang": "en",
+   "relatedBrands": [
+    "VANS"
+   ]
+  },
+  {
+   "id": 5,
+   "title": "The Nike Air Force 1 Low \"Black/Hyper Pink\" Takes a Night Drive Through Vice City",
+   "source": "Hypebeast",
+   "date": "2026-12-19",
+   "content": "Name: Nike Air Force 1 Low “Black/Hyper Pink”Colorway: Black/Metallic Silver-Hyper PinkSKU: JA3791-010MSRP: $125 USDRelease Date: 2027Nike is giving the Air Force 1 Low an after-dark look with a new \"Black/Hyper Pink\" colorway, officially listed as Black/Metallic Silver-Hyper Pink. The pair keeps the silhouette's familiar shape and pits a moody black leather base against bright hits of hot pink, so it reads both stealthy and loud.The upper uses matte black leather, which leaves room for the glossy black Swooshes on each side to stand out. Nike traces those Swooshes in pink stitching, a detail you only notice up close. The same high-shine finish shows up on the heel tabs, which carry \"Nike Air\" embroidered in pink across the back. Up front, flat black laces run down toward the perforated toe box, with a matching black AF1 lace tag just above it.Underfoot, the shoe gets louder. The black m",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F18%2FNike-Air-Force-1-Low-Black-Hyper-Pink-JA3791-010-Official-Images.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/nike-air-force-1-low-black-hyper-pink-ja3791-010-official-images",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 6,
+   "title": "Nike Honors Two Pacific Northwest Icons With the Air Griffey Max 1 \"Seattle's Finest\"",
+   "source": "Hypebeast",
+   "date": "2026-12-19",
+   "content": "Name: Nike Air Griffey Max 1 \"Seattle's Finest\"Colorway: Multi-colorSKU: JA7699-300MSRP: $180 USDRelease Date: March 5, 2027Where to Buy: NikeFew athletes embody Seattle sports history like Ken Griffey Jr. and Gary Payton. With the SuperSonics slated to return to the NBA as an expansion franchise for the 2029-30 season, Nike brings the legacies of both hometown icons together on the upcoming Air Griffey Max 1 \"Seattle's Finest.\" The release continues the momentum from the sneaker's 30th anniversary celebration, dressing Griffey's classic trainer in a palette inspired by the late '90s SuperSonics uniforms Payton made famous.Visually, a crisp white leather upper is anchored by bold team colors. Fan Green wraps the mudguard, toe, and vamp to establish a strong visual base. University Gold accents brighten the laces, the forefoot Swoosh, and Griffey's signature number 24 emblem. Sport Red th",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F18%2Fnike-air-griffey-max-1-seattles-finest-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/nike-air-griffey-max-1-seattles-finest-release-info",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 7,
+   "title": "6PM Says TELLYOURFRIENDS About Its Debut Nike",
+   "source": "Highsnobiety",
+   "date": "2026-12-19",
+   "content": "Nike taps one of Germany’s brightest stars. Marking its debut Nike collaboration, 6PM presents the 6PM x Nike Air Max 90.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/6pm-nike-air-max-90/",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 8,
+   "title": "This SB Dunk Low Is Retro & Regal",
+   "source": "Highsnobiety",
+   "date": "2026-12-19",
+   "content": "Looking ahead to next year’s inline range, Nike announces the Nike SB Dunk Low Dark Hazel/Purple Dynasty.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/nike-sb-dunk-low-dark-hazel-purple-dynasty/",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 9,
    "title": "Nike 將 Air Max 95 標誌性波浪紋換成心形圖案",
    "source": "Hypebeast 中文",
    "date": "2026-12-18",
@@ -38,7 +142,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 2,
+   "id": 10,
    "title": "adidas Originals 與 Avirex 攜手釋出最終回奢華皮革聯乘系列",
    "source": "Hypebeast 中文",
    "date": "2026-12-18",
@@ -51,7 +155,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 3,
+   "id": 11,
    "title": "Hartcopy 與 adidas 攜手推出全新 Hyperboost Run 反轉波點套裝",
    "source": "Hypebeast 中文",
    "date": "2026-12-18",
@@ -64,7 +168,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 4,
+   "id": 12,
    "title": "率先近賞 Nike Kobe 10 Flyknit Elite Protro 最新「Year of the Goat」配色",
    "source": "Hypebeast 中文",
    "date": "2026-12-18",
@@ -77,7 +181,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 5,
+   "id": 13,
    "title": "PSG x Air Jordan 5 最新「Off-White」配色中底舊化細節曝光",
    "source": "Hypebeast 中文",
    "date": "2026-12-18",
@@ -91,7 +195,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 6,
+   "id": 14,
    "title": "HIDDEN.NY 與 UGG 再次攜手推出低調風格第二波聯乘",
    "source": "Hypebeast 中文",
    "date": "2026-12-18",
@@ -104,7 +208,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 7,
+   "id": 15,
    "title": "Jordan Brand 帶回 Air Jordan 7 OG「Playoffs」以慶祝其問世 35 週年",
    "source": "Hypebeast 中文",
    "date": "2026-12-18",
@@ -118,7 +222,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 8,
+   "id": 16,
    "title": "Air Jordan 4 最新「Spotlight」配色發布，換上黑色鱷魚皮與金屬銀設計",
    "source": "Hypebeast 中文",
    "date": "2026-12-18",
@@ -132,7 +236,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 9,
+   "id": 17,
    "title": "Air Jordan 14「Chartreuse」以灰色麂皮隱藏綠色細節",
    "source": "Hypebeast 中文",
    "date": "2026-12-18",
@@ -146,31 +250,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 10,
-   "title": "Devin Booker 與 Chevy Impala SS 創始人 Jon Moss 會面，並簽署全三款 Chevrolet x Nike Book 1 PE",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-18",
-   "content": "摘要 Devin Booker 在其住所會見了 1994 至 1996 年款 Chevy Impala SS 的創作者 Jon MossMoss 在 Booker 其中一部愛車的引擎蓋下留下簽名，並為數雙鞋款親筆簽名獲簽名的鞋款包括全部三款以 1996 年款 Impala SS 車身配色為靈感、尚未發售的 Chevrolet x Nike Book 1 PE 配色 Devin Booker 與 Chevy Impala SS 創始人 Jon Moss 會面，向這款未發布的 Chevrolet x Nike Book 1 PE 背後的經典房車致敬。經典車款——尤其是 Impala SS——一直是 Booker 每一款簽名球鞋的重要主題，這使得與他最喜愛車款之一的幕後工程師會面，成為一個別具意義的時刻。身為資深 General Motors 工程師並曾領導 Chevrolet 特殊車輛部門（Specialty Vehicles Group）的 Moss，一手促成了 1994 至 1996 年 Chevy Impala SS 的誕生。在停產數十年後，這款美國性能房車依然擁有一批忠實擁躉，而 1996 年款對 Booker 而言更具特殊意義，因為那正是他出生的年份。當 Moss 造訪 Booker 的寓所時，他在 Booker 隨行的一輛汽車引擎蓋下留下簽名，並為他簽署了幾雙球鞋。其中包括全三款配色的 Chevrolet x Nike Book 1 PE，這些鞋款均未曾公開發售。這三款鞋履直接汲取了 1996 年 Impala SS 的可用色調，備有「Black」、「Dark Cherry Metallic」和「Dark Green Gray Metallic」可供選擇。Booker 鮮有要求他人為其球鞋簽名，此舉無疑是對 Moss 傑作的一大崇高致敬。 View this post on InstagramA post shared by Book (@dbook) View this post on InstagramA post shared by Book (@dboo",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fdevin-booker-meets-chevy-impala-ss-creator-jon-moss-sign-all-three-chevrolet-nike-book-1-pe-shoes-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/devin-booker-meets-chevy-impala-ss-creator-jon-moss-sign-all-three-chevrolet-nike-book-1-pe-shoes",
-   "lang": "zh",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 11,
-   "title": "ERL 推出首款硫化套穿式樂福鞋 ERL VULCS",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-18",
-   "content": "摘要 ERL 正式發佈 ERL VULCS，這款全新鞋型代表品牌首度登場的硫化鞋款採用一腳踢樂福鞋設計，結合牛麂皮鞋面與混紡棉內襯，並配備緩震泡沫、EVA 中底及硫化橡膠大底這款全新鞋型現已登陸 ERL.STORE 及 ERL Holiday Store ERL 正式推出 ERL VULCS，為其廣受好評的鞋履系列增添全新鞋款。這款套穿式樂福鞋由 Eli Russell Linnetz 於加州 Venice Beach 設計，是該品牌首款硫化鞋。ERL VULCS 採用優雅的套穿式樂福鞋輪廓，以牛皮絨面革鞋面搭配棉紡混紡內裡。緩震泡棉貫穿整個設計，提供飽滿的立體感與舒適度；鞋跟處的額外泡棉則帶來緩震效果與足部支撐。鞋款底部搭載 EVA 中底與硫化橡膠外底，完善整體結構。此鞋款提供男裝尺寸 6 至 14。這次發布進一步擴展了 ERL 備受讚譽的鞋履系列。這個美國成衣品牌由 Linnetz 於加州 Venice Beach 創立設計。自 2020 年 1 月推出首個完整的男裝系列以來，品牌透過對美式奢華必備單品的趣味詮釋，完美捕捉加州色彩繽紛、悠閒隨性的精神。所有攝影、選角、造型、造型特輯及宣傳廣告均由 Linnetz 親自操刀策劃。ERL VULCS 現已透過 ERL.STORE 網店發售，並於 ERL Holiday Store 實體店同步上架。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Ferl-introduces-vulcs-first-vulcanized-slip-on-loafer-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/erl-introduces-vulcs-first-vulcanized-slip-on-loafer-release-info",
-   "lang": "zh",
-   "relatedBrands": []
-  },
-  {
-   "id": 12,
+   "id": 18,
    "title": "Nike Gives the Air Max 95 a Heart Transplant",
    "source": "Hypebeast",
    "date": "2026-12-18",
@@ -183,7 +263,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 13,
+   "id": 19,
    "title": "adidas Originals and Avirex Sign Off With a Luxury Leather Finale",
    "source": "Hypebeast",
    "date": "2026-12-18",
@@ -196,7 +276,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 14,
+   "id": 20,
    "title": "Hartcopy and adidas Flip the Script on the Hyperboost Run With an Inverted Polka Dot Pack",
    "source": "Hypebeast",
    "date": "2026-12-18",
@@ -209,7 +289,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 15,
+   "id": 21,
    "title": "First Look at the Nike Kobe 10 Flyknit Elite Protro \"Year of the Goat\"",
    "source": "Hypebeast",
    "date": "2026-12-18",
@@ -222,7 +302,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 16,
+   "id": 22,
    "title": "The PSG x Air Jordan 5 \"Off-White\" Wears Its Age on the Midsole",
    "source": "Hypebeast",
    "date": "2026-12-18",
@@ -236,7 +316,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 17,
+   "id": 23,
    "title": "HIDDEN.NY and UGG Reunite for a Stealthy Second Collab",
    "source": "Hypebeast",
    "date": "2026-12-18",
@@ -249,7 +329,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 18,
+   "id": 24,
    "title": "Jordan Brand Brings Back the Air Jordan 7 OG \"Playoffs\" for Its 35th Anniversary",
    "source": "Hypebeast",
    "date": "2026-12-18",
@@ -263,7 +343,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 19,
+   "id": 25,
    "title": "The Air Jordan 4 \"Spotlight\" Suits Up in Black Croc and Metallic Silver",
    "source": "Hypebeast",
    "date": "2026-12-18",
@@ -277,7 +357,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 20,
+   "id": 26,
    "title": "The Air Jordan 14 \"Chartreuse\" Hides Its Green in Grey Suede",
    "source": "Hypebeast",
    "date": "2026-12-18",
@@ -292,46 +372,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 21,
-   "title": "New Balance TL900 \"Field Green/Black\" Brings Trail-Inspired Style to the City",
-   "source": "Hypebeast",
-   "date": "2026-12-18",
-   "content": "Summary New Balance brings trail-inspired style to the city with the TL900, spotlighted in its \"Field Green/Black\" colorway alongside five additional optionsThe silhouette pairs a plush, durable sole unit with a minimal, protective upper, a smaller lateral \"N\" logo, and a mountain boot-reminiscent lace loop near the top of the tonguePriced from $130 USD, the TL900 lists release dates of December 17, 2026, and December 15, 2026, via NewBalance.com Name: New Balance TL900 \"Field Green/Black\"Colorway: Field Green/BlackSKU: UTL908KWMSRP: $130 USDRelease Date: December 17. 2026Where to Buy: New BalanceNew Balance brings trail-inspired style to the city with the New Balance TL900, spotlighted here in its \"Field Green/Black\" colorway. Sleeker and trendier than past outdoor proposals like the Rainier, the silhouette delivers what the brand describes as a \"comfortable modernization of a trail wal",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F17%2Fnew-balance-tl900-field-green-black-utl908kw-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/new-balance-tl900-field-green-black-utl908kw-release-info",
-   "lang": "en",
-   "relatedBrands": [
-    "NEW BALANCE"
-   ]
-  },
-  {
-   "id": 22,
-   "title": "New Balance Confirms December Release for JJJJound x New Balance 990v3 \"Beige Suede\"",
-   "source": "Hypebeast",
-   "date": "2026-12-18",
-   "content": "Summary New Balance has confirmed a wider release for the JJJJound x New Balance 990v3 \"Beige Suede\" on December 22, 2026Replacing traditional mesh paneling, the updated construction covers the entire upper in tan suede paired with black branding and outsole detailsFollowing an initial October drop through JJJJound, the pair will retail for $220 USD via NewBalance.com Name: JJJJound x New Balance 990v3 \"Beige Suede\"Colorway: Beige/BlackSKU: U9904D8MSRP: $220 USDRelease Date: December 22, 2026Where to Buy: New BalanceNew Balance has officially confirmed the general release date for the JJJJound x New Balance 990v3 \"Beige Suede.\" Following an initial launch via JJJJound’s website on October 22, 2026, the collaborative silhouette is set to arrive on NewBalance.com on December 22, 2026.Departing from the traditional build seen on JJJJound’s earlier 990v3 collaborations from 2018 and 2022, th",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F16%2Fjjjjound-new-balance-990v3-beige-suede-u9904d8-general-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/jjjjound-new-balance-990v3-beige-suede-u9904d8-general-release-info",
-   "lang": "en",
-   "relatedBrands": [
-    "NEW BALANCE"
-   ]
-  },
-  {
-   "id": 23,
-   "title": "Devin Booker Meets Chevy Impala SS Creator Jon Moss to Sign All Three Chevrolet x Nike Book 1 PEs",
-   "source": "Hypebeast",
-   "date": "2026-12-18",
-   "content": "Summary Devin Booker met with Jon Moss, the creator of the 1994–1996 Chevy Impala SS, at Booker’s placeMoss left his mark under the hood of one of Booker’s cars and autographed several pairs of shoesThe signed pairs included all three unreleased Chevrolet x Nike Book 1 PE colorways based on 1996 Impala SS colors Devin Booker met with Jon Moss, the creator of the Chevy Impala SS, to pay tribute to the classic sedan behind the unreleased Chevrolet x Nike Book 1 PE. Classic cars—and the Impala SS in particular—have been a major theme across each of Booker’s signature shoes, making the meetup with the engineer behind one of his all-time favorites a fitting moment.A longtime General Motors engineer who previously led Chevrolet’s Specialty Vehicles Group, Moss was responsible for bringing the 1994–1996 Chevy Impala SS to life. Decades after production ended, the American performance sedan stil",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F17%2Fdevin-booker-meets-chevy-impala-ss-creator-jon-moss-sign-all-three-chevrolet-nike-book-1-pe-shoes-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/devin-booker-meets-chevy-impala-ss-creator-jon-moss-sign-all-three-chevrolet-nike-book-1-pe-shoes",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 24,
+   "id": 27,
    "title": "A Beautiful Brown Nike Air Max Ready for War",
    "source": "Highsnobiety",
    "date": "2026-12-18",
@@ -344,7 +385,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 25,
+   "id": 28,
    "title": "adidas’ Slim Suede Mary Jane Is Fine Like Wine",
    "source": "Highsnobiety",
    "date": "2026-12-18",
@@ -357,7 +398,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 26,
+   "id": 29,
    "title": "Nike’s Dunk-ish Skate Shoe Ends the Year on a Creamy Note",
    "source": "Highsnobiety",
    "date": "2026-12-18",
@@ -370,7 +411,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 27,
+   "id": 30,
    "title": "Nike’s Best-Looking Trail Sneaker-Boot Just Hit Goat Status",
    "source": "Highsnobiety",
    "date": "2026-12-18",
@@ -383,7 +424,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 28,
+   "id": 31,
    "title": "adidas’ Springy Mary Janes Might Be the Freakiest Ballet Sneakers Yet",
    "source": "Highsnobiety",
    "date": "2026-12-18",
@@ -396,33 +437,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 29,
-   "title": "Drake Takes Nike's Underrated Air Max to the Desert",
-   "source": "Highsnobiety",
-   "date": "2026-12-18",
-   "content": "Handing the sleeper classic its loudest modern stage yet, Drake’s sub-label drops the NOCTA x Nike Air Max BW Dusty Cactus.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/nocta-nike-air-max-bw-dusty-cactus/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 30,
-   "title": "Devin Booker 穿上 Nike Book 2「Red Wings」PE 向 Hockeytown 致敬",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-17",
-   "content": "Devin Booker 穿上 Nike Book 2「Red Wings」PE 展現對 Hockeytown 的支持。在 Michigan 州 Grand Rapids 出生並長大的 Booker 雖然身處 Phoenix，但依然心繫 Detroit。這次鞋款進一步豐富了他向「Motor City」致敬的系列——此前該系列已涵蓋他收藏的經典 Chevy 汽車，以及特別版 Lions 與 Tigers 版本的 Book 2。在對陣 Pistons 的比賽中，Booker 準備在熱身時穿上 Nike Book 2「Red Wings」PE，隨後在正式比賽時換上 Book 3「Pink Rattlesnake」。他過往的致敬鞋款已經涵蓋了 Motor City 的許多元素，而這次的熱身鞋款則將焦點完全放在 Hockeytown 上。視覺上，這次設計與 Booker 過往的 Detroit 版本截然不同。購買過早前 Lions 及 Tigers Book 2 版本的人應該記得，鞋跟上僅有小巧的球隊標誌。「Red Wings」PE 則採用了更大膽的手法：巨大的 Winged Wheel 標誌幾乎橫跨了整個鞋側，猶如直接將 Red Wings 球衣胸前的圖案移植過來。Nike Book 2「Red Wings」PE 將保留在 Booker 的個人收藏中，目前未有公開發售的計劃。 View this post on InstagramA post shared by Phoenix Suns (@suns) Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fdevin-booker-pays-tribute-hockeytown-nike-book-2-red-wings-pe-detroit-nba-match-closer-look-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/devin-booker-pays-tribute-hockeytown-nike-book-2-red-wings-pe-detroit-nba-match-closer-look",
-   "lang": "zh",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 31,
+   "id": 32,
    "title": "247 and PUMA Return With the Deviate NITRO Elite 4 and Deviate Pure NITRO",
    "source": "Nice Kicks",
    "date": "2026-12-17",
@@ -435,7 +450,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 32,
+   "id": 33,
    "title": "The Best Nike Vomero Styles for Every Rotation",
    "source": "Nice Kicks",
    "date": "2026-12-17",
@@ -448,7 +463,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 33,
+   "id": 34,
    "title": "Buyer’s Guide: The Best Nike Air Force 1s Available Right Now",
    "source": "Nice Kicks",
    "date": "2026-12-15",
@@ -461,7 +476,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 34,
+   "id": 35,
    "title": "Holiday Shopping Made Easy With adidas and Amazon Prime",
    "source": "Nice Kicks",
    "date": "2026-12-09",
@@ -474,7 +489,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 35,
+   "id": 36,
    "title": "Chi McBride Was One of Us",
    "source": "Nice Kicks",
    "date": "2026-12-09",
@@ -487,7 +502,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 36,
+   "id": 37,
    "title": "Why PUMA Stopped Adapting Marathon Shoes for HYROX",
    "source": "Nice Kicks",
    "date": "2026-12-04",
@@ -500,7 +515,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 37,
+   "id": 38,
    "title": "Friday Finds: Moonwalk Loafers, Goblin Goadomes and the Return of the Sneaker Wedge",
    "source": "Nice Kicks",
    "date": "2026-12-04",
@@ -513,7 +528,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 38,
+   "id": 39,
    "title": "Ducks of a Feather and Nike SB Celebrate Oregon’s Legendary Traditions",
    "source": "Nice Kicks",
    "date": "2026-12-03",
@@ -526,7 +541,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 39,
+   "id": 40,
    "title": "The Internet Hates the New Nike Shais — Historically, That’s a Good Thing",
    "source": "Nice Kicks",
    "date": "2026-12-02",
