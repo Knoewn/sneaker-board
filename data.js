@@ -1,5 +1,5 @@
 window.SNEAKER_DATA = {
- "updatedAt": "2026-12-20 21:58",
+ "updatedAt": "2026-12-21 11:23",
  "sources": {
   "releases": "Sole Retriever (JSON-LD)",
   "news": [
@@ -20,6 +20,7 @@ window.SNEAKER_DATA = {
   "NEW BALANCE",
   "NIKE",
   "PUMA",
+  "TIMBERLAND",
   "UGG",
   "VANS"
  ],
@@ -27,45 +28,82 @@ window.SNEAKER_DATA = {
  "news": [
   {
    "id": 1,
-   "title": "Action Bronson 率先透露其第 20 款 New Balance 聯乘作 2811「Brushwolf」",
+   "title": "Nike Air Force 1 Low「Valentine’s Day」捨棄粉色換上黑色漆皮",
    "source": "Hypebeast 中文",
-   "date": "2026-12-20",
-   "content": "名稱： Action Bronson x New Balance 2811「Brushwolf」配色： 待定SKU： 待定發售日期： 2027 年Action Bronson 分享了即將推出的 New Balance 2811「Brushwolf」近賞圖片，為其與 New Balance 的第 20 次聯乘作準備。這款配色以棲息於大草原的郊狼別稱命名，最初在「Juice Juice」與「Raindance」發佈的宣傳圖片背景中亮相，其後這位來自 Queens 的饒舌歌手更穿上它現身 Madison Square Garden 觀賞球賽。貫徹 Bronson 兼容並蓄、色彩豐富的設計語言，鞋面結合了桃色、啡色與卡其色的溫暖基調。根據早期報導中的預覽圖片，桃色網眼與米色鞋頭飾片置於金屬覆蓋層之下，而淺灰色的中足鞋籠則與大地色調形成對比，增添結構感。鮮明的點綴色彩進一步突顯了鞋款的品牌標誌與細節，兩側的磨砂藍綠色「N」字標誌尤為搶眼；深酒紅色（亦稱李子色）鞋舌上同樣飾有酒紅色「N」字標誌與傳統的 Baklava 標誌。鞋底方面，配備 ABZORB 緩震技術的米色中底承托著層次豐富的鞋面，並延伸至寶藍色外底，帶來整個調色板中最強烈的視覺對比。當「Brushwolf」在 Specializing in Life Instagram 帳號上曝光時，Bronson 留言表示這款具里程碑意義的鞋款「是獻給粉絲的」，引發外界猜測它可能會在 Specializing in Life 獨家發售或以專屬權限形式推出。雖然確切的發售日期、建議零售價及發售渠道尚未確認，但 Action Bronson x New Balance 2811「Brushwolf」預計將於 2027 年正式登場。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Faction-bronson-teases-new-balance-2811-brushwolf-for-2027-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/action-bronson-teases-new-balance-2811-brushwolf-for-2027",
+   "date": "2026-12-21",
+   "content": "摘要 Nike 官方發佈了近乎全黑配色的 Air Force 1 Low「Valentine’s Day」版本官方圖片鞋面採用黑色漆皮質感打造，鞋頭與側邊面板印有低調的壓花心形圖案，並配以紅色心型鞋跟標籤此鞋款預計將於 2027 年 1 月底或 2 月登場 名稱： Nike Air Force 1 Low「Valentine’s Day」配色： Black/Metallic Gold-Challenge RedSKU： JA7843-010建議零售價： 待定發售日期： 2027 年初發售點： NikeNike 官方正式發佈 Air Force 1 Low「Valentine’s Day」，一改節慶常見的粉紅與紅色調，帶來低調的全新演繹。此鞋款率先於近期的品牌預覽中亮相，如今官方照片正式釋出，這對即將發售的經典低筒鞋款以幾乎全黑的姿態重新登場。鞋身捨棄了明顯的節日色彩，改以黑色漆皮呈現。鞋面細節極具巧思，鞋頭與側區直接壓印了迷你黑色心形圖案——同色系的點綴在第一眼看去時容易被忽略。仔細一看便能發現充滿玩味的「Valentine’s Day」細節，其中標準的鞋跟標籤換成了對比鮮明的紅色心形圖案。為完善整體設計，內側 Swoosh 標誌下方亦加入了一個較小的心形圖案。Nike Air Force 1 Low「Valentine’s Day」預計將於明年年初發售。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fnike-air-force-1-low-valentines-day-ja7843-010-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/nike-air-force-1-low-valentines-day-ja7843-010-release-info",
    "lang": "zh",
    "relatedBrands": [
-    "NEW BALANCE"
+    "NIKE"
    ]
   },
   {
    "id": 2,
-   "title": "New Balance Made in USA 990v4 最新「Yellow/Black」配色官方圖輯釋出",
+   "title": "NOCTA 與 Nike 重新演繹 Air Max BW 最新「Dusty Cactus」配色",
    "source": "Hypebeast 中文",
-   "date": "2026-12-20",
-   "content": "鞋款名稱： New Balance Made in USA 990v4「Yellow/Black」配色： Yellow/Black型號： U990YK4建議售價： $185 美元發售日期： 2027 年購買地點： New Balance 踏入 2027 年，由 Teddy Santis 領軍的 New Balance 繼續擴展其 Made in USA 陣容，帶來對比鮮明的 990v4「Yellow/Black」配色。作為 1982 年面世之旗艦跑鞋的第四代，此鞋款於 2016 年首度亮相，結合美國本土製造工藝、稍顯纖細的輪廓及提升的透氣度。揮別品牌標誌性的低調灰色，鞋面採用透氣的黑色網眼材質，可見於開窗細節、鞋領、鞋舌與鞋帶，並輔以從鞋頭延伸至鞋跟的芥末黃色覆蓋層作加固。帶有光澤的金屬銀色飾邊與滾邊勾勒出網眼邊緣、鞋頭、中足開窗及鞋帶孔區域；而炭灰色鞋帶孔墊片與黃色鞋領內襯，則進一步突顯搶眼外觀色調與科技感內層之間的層次互動。該配色亦在外底融入銀色底層與對比鮮明的藍色。金屬銀色勾勒出網眼細節與鞋帶孔，兩側碩大的「N」字標誌則以銀色呈現並帶有黑色外框。豐富的細節一直延伸至後方，灰色面板上點綴了黃色後跟穩定片與「Made in the U.S.A.」字樣，中底後跟位置橫跨著一塊銀色「new balance」飾板，而後跟側面更印有帶速度線條的「990」標誌。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fnew-balance-990v4-yellow-black-u990yk4-official-images-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/new-balance-990v4-yellow-black-u990yk4-official-images-release-info",
+   "date": "2026-12-21",
+   "content": "摘要 繼「Black/White」配色的諜照流出後，NOCTA 與 Nike 曝光了 Air Max BW「Dusty Cactus」，作為預計於 2027 年登場的多款配色之一這款鞋型與 Grime 音樂及英國球鞋文化緊密相連，以雙色藍色皮革鞋身搭配鮮艷的橙色 Swoosh、後跟 NOCTA 標誌，以及銀色鞋墊這款球鞋預計將於 2027 年春季以男女通用尺碼推出，售價為 $150 美元，屆時可經由 NOCTA、Nike 及指定零售商發售 名稱：NOCTA x Nike Air Max BW「Dusty Cactus」配色：Dusty Cactus/Safety OrangeSKU：IW7854-300建議售價：$150 美元發售日期：2027 年春季發售點： NikeNOCTA 和 Nike 正透過 NOCTA x Nike Air Max BW「Dusty Cactus」進一步擴展雙方的合作關係。在透過 Drake 旗下的 NOCTA 支線推出一系列原創鞋款（最近期的包括 Hot Step Terra 和 Air Modmax）之後，是次聯乘將目光轉向了 Air Max 系列中較為經典的鞋型。繼早前曝光的「Black/White」配色圖片後，「Dusty Cactus」版本讓大家能一覽定於 2027 年推出的多款 Air Max BW 新作之一。Air Max BW 在英國廣受歡迎，與 Grime 音樂有著密切的關係，而 Drake 正好是這類型音樂的擁躉。這款鞋型亦曾出現在 Dizzee Rascal 的首張專輯《Boy in da Corner》封面上。皮革鞋面以兩種深淺不一的藍色為定調：較深沉的色調包覆鞋身下方的大部分區域，而較明亮的淺藍色則點綴於鞋頭、鞋舌和鞋帶上。鮮豔的橙色覆蓋了 Swoosh 標誌，帶來讓人聯想到 Miami Dolphins 配色的鮮明對比。至於聯乘細節方面，NOCTA 標誌出現在鞋跟後方以及銀色鞋墊上，其位置與「Black/White」版本上的設計如出一轍。NOCTA x Nike Air Max BW「Dusty Cactus」預計",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fnocta-nike-air-max-bw-dusty-cactus-iw7854-300-first-look-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/nocta-nike-air-max-bw-dusty-cactus-iw7854-300-first-look-release-info",
    "lang": "zh",
    "relatedBrands": [
-    "NEW BALANCE"
+    "NIKE"
    ]
   },
   {
    "id": 3,
-   "title": "New Balance 為 Made in UK 991v1 換上 Harris Tweed 與奢華皮革",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-20",
-   "content": "名稱： New Balance Made in UK 991v1 Tweed Luxe Leather配色： Raven/ChipmunkSKU： M991HT1建議零售價： $280 美元發售日期： 12 月 21 日購買連結： New BalanceNew Balance 憑藉 991v1 Tweed Luxe Leather 將蘇格蘭的紡織傳統融入其 Made in UK 系列，這款中性特別版季度休閒鞋源自於英國 Flimby 製造的經典跑步風格。這款採用「Raven with Chipmunk」配色的 2001 年復古跑步鞋款，以蘇格蘭 Outer Hebrides 手工編織的紋理 Harris Tweed 羊毛底層取代標準網眼布，展現源自 1880 年代蘇格蘭的經典黑色、啡黃色和啡色千鳥格圖案。柔軟的荔枝紋黑色牛皮覆面框著圖案羊毛底層，在毛茸茸的梭織布料與光滑的皮革飾面之間形成了鮮明的紋理對比。配有黑色鞋帶的傳統綁帶設計完善了鞋面，鞋領和鞋舌邊緣的啡黃色襯裡更添點綴。為了讓千鳥格編織成為視覺核心，鞋款刻意保持低調，融入了與鞋面融為一體的深色同色系模製「N」標誌，以及鞋舌和鞋踭上的 New Balance 刺繡品牌標誌。腳底採用對比鮮明的灰色 ENCAP 中底（比黑色皮革覆面淺一度），將輕量泡棉及耐用的聚氨酯邊緣與經典的嵌入式 ABZORB 緩震氣墊結合，並置於橡膠外底之上。設定你的提醒，並在 Hypebeast Drops 上掌握即將推出的最新鞋款。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fnew-balance-made-in-uk-991v1-tweed-luxe-leather-raven-chipmunk-m991ht1-release-info-0.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/new-balance-made-in-uk-991v1-tweed-luxe-leather-raven-chipmunk-m991ht1-release-info",
-   "lang": "zh",
+   "title": "Nike Swaps Pink for Black Patent Leather on the Air Force 1 Low \"Valentine’s Day\"",
+   "source": "Hypebeast",
+   "date": "2026-12-21",
+   "content": "Summary Nike has unveiled official images of a nearly all-black Air Force 1 Low \"Valentine’s Day\" editionCrafted with a black patent leather look, the upper features subtle embossed hearts on the toe box and side panels alongside a red heart heel tabThe pair is expected to launch in late January or February 2027 Name: Nike Air Force 1 Low \"Valentine’s Day\"Colorway: Black/Metallic Gold-Challenge RedSKU: JA7843-010MSRP: TBDRelease Date: Early 2027Where to Buy: NikeNike has officially revealed the Air Force 1 Low \"Valentine’s Day\", offering a stealthy departure from the holiday’s usual pink-and-red palette. First spotted at a recent brand preview and now showcased in official imagery, the upcoming release reimagines the classic low-top silhouette in a nearly all-black execution.Instead of overt festive hues, the exterior takes on a black patent leather appearance. Subtlety defines the upper",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F15%2Fnike-air-force-1-low-valentines-day-ja7843-010-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/nike-air-force-1-low-valentines-day-ja7843-010-release-info",
+   "lang": "en",
    "relatedBrands": [
-    "NEW BALANCE"
+    "NIKE"
    ]
   },
   {
    "id": 4,
+   "title": "NOCTA and Nike Revisit the Air Max BW in \"Dusty Cactus\"",
+   "source": "Hypebeast",
+   "date": "2026-12-21",
+   "content": "Summary Following emerging images of a \"Black/White\" pair, NOCTA and Nike have surfaced the Air Max BW \"Dusty Cactus\" as one of several colorways set to drop in 2027Closely tied to Grime and UK sneaker culture, the silhouette pairs a two-tone blue leather upper with vivid orange Swooshes, rear NOCTA hits, and a silver insoleExpected in Spring 2027 in unisex sizing, the sneaker will retail for $150 USD via NOCTA, Nike, and other retailers Name: NOCTA x Nike Air Max BW \"Dusty Cactus\"Colorway: Dusty Cactus/Safety OrangeSKU: IW7854-300MSRP: $150 USDRelease Date: Spring 2027Where to Buy: NikeNOCTA and Nike are expanding their partnership with the NOCTA x Nike Air Max BW \"Dusty Cactus\". After unveiling a run of original models through Drake’s NOCTA line—most recently the Hot Step Terra and Air Modmax—the collaboration now turns to an older silhouette from the Air Max range. Following emerging ",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F18%2Fnocta-nike-air-max-bw-dusty-cactus-iw7854-300-first-look-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/nocta-nike-air-max-bw-dusty-cactus-iw7854-300-first-look-release-info",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 5,
+   "title": "IShowSpeed 將日本「Hayabusa」新幹線列車化作運動鞋",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-20",
+   "content": "摘要 Balun 的 SPD-01 從 JR 東日本 E5 系新幹線汲取靈感，融入綠色鞋面、白色鞋底與粉紅色條紋這款限量 300 雙的「Hayabusa」版本已於 12 月 20 日在日本發售，售價為 ¥10,900 日圓 鞋款名稱： Balun x JR East SPD-01「Hayabusa」配色： 綠色/粉紅色產品編號： SPD012701-716-MS建議零售價： ¥10,900 JPY發售日期： 2026 年 12 月 20 日（日本）發售地點： mita sneakers最引人注目的細節在於那條粉紅色條紋。在 JR East 的 E5 系新幹線上，該條紋貫穿整列列車，將上半部的綠色與下方的白色車身俐落分隔；而在 IShowSpeed 的 Balun SPD-01「Hayabusa」鞋款上，這條紋則環繞鞋跟，並在鞋頭前逐漸收窄。這次是該人氣實況主旗下全新鞋履品牌的首個聯乘企劃，他與這家日本鐵路營運商攜手合作，推出限量 300 雙的懶人鞋款。在官方發布的宣傳企劃中，Speed 穿上相配的連帽衛衣與短褲，單手倒立在迷你版列車模型上。從俯角觀察，鞋身的透氣孔沿著前掌呈弧形排列。充滿立體感的脊狀紋理一直延伸至白色大底與鞋底，外底中央更點綴了小巧的 Balun 標誌。這款無鞋帶設計全鞋皆採用 EVA 泡棉製作而成。甚至連取貨地點也融入了是次聯乘體驗之中。除了 mita sneakers 外，JR East 亦為成功預訂的顧客提供額外選項，讓他們能夠在 12 月 27 日前前往上野站或原宿站的 NewDays 便利店提取實物。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fishowspeed-balun-jr-east-hayabusa-00.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/ishowspeed-balun-jr-east-spd-01-hayabusa-japan-release-info",
+   "lang": "zh",
+   "relatedBrands": []
+  },
+  {
+   "id": 6,
+   "title": "Nike Shox Monsterfly 結合修長前掌與雕刻感銀色鞋跟",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-20",
+   "content": "摘要 女裝 Nike Shox Monsterfly 推出黑灰配色，並配上外露式銀色後跟鞋柱atmos Japan 標示兩款鞋款將於 12 月 27 日發售，售價均為 ¥22,000 日圓 名稱：Nike Women’s Shox Monsterfly配色：黑色與灰色選項SKU：IQ7384-001（黑色），IQ7384-002（灰色）建議零售價：各 ¥22,000 JPY發售日期：2026 年 12 月 27 日（日本）購買點：atmos Japan（黑色及灰色）從正面看，Nike Shox Monsterfly 更像是一對平底賽車鞋，而非 Shox。側面看來，鞋底在前掌下方幾乎與地面平齊，然後穿過足弓處急劇向上彎曲，為一組銀色 Shox 圓柱騰出空間。兩款登陸日本 atmos 的女裝鞋款均採用黑色網眼底層和小型金屬 Swoosh。黑色版本上，一條幼細的銀線沿著鞋帶孔邊緣延伸，然後環繞鞋跟。灰色版本則令該覆蓋層的形狀更為突出，從穿孔鞋頭一直延伸至後方，形成對比鮮明的拼貼。兩款配色將於日本時間 12 月 27 日上午 9 時發售。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fnike-shox-monsterfly-iq7384-00.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/nike-shox-monsterfly-black-grey-iq7384-001-iq7384-002-release-info",
+   "lang": "zh",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 7,
    "title": "Slam City Skates 為 adidas Samba 注入 Predator 摺疊鞋舌設計",
    "source": "Hypebeast 中文",
    "date": "2026-12-20",
@@ -78,7 +116,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 5,
+   "id": 8,
    "title": "Nike Air Force 1 '07 Low 最新「Canvas/Woodland Camo」官方照片釋出",
    "source": "Hypebeast 中文",
    "date": "2026-12-20",
@@ -91,7 +129,31 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 6,
+   "id": 9,
+   "title": "IShowSpeed Turns Japan’s Hayabusa Bullet Train Into a Sneaker",
+   "source": "Hypebeast",
+   "date": "2026-12-20",
+   "content": "Summary Balun’s SPD-01 borrows its green upper, white sole and pink stripe from JR East’s E5 series ShinkansenThe 300-pair “Hayabusa” edition released in Japan on December 20 for ¥10,900 JPY Name: Balun x JR East SPD-01 “Hayabusa”Colorway: Green/White/PinkSKU: SPD012701-716-MSMSRP: ¥10,900 JPYRelease Date: December 20, 2026 (Japan)Where to Buy: mita sneakersThe giveaway is the pink stripe. On JR East’s E5 series Shinkansen, it runs the length of the train, separating the green upper half from the white body below. On IShowSpeed’s Balun SPD-01 “Hayabusa,” it wraps around the heel and tapers off just before the toe.For the first collaboration from his new footwear label, the streamer teamed up with the Japanese railway operator on a 300-pair run of the slip-on. The campaign puts Speed in a matching hoodie and shorts, balancing on one hand atop a miniature version of the train.Seen from abo",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F20%2Fishowspeed-balun-jr-east-hayabusa-00.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/ishowspeed-balun-jr-east-spd-01-hayabusa-japan-release-info",
+   "lang": "en",
+   "relatedBrands": []
+  },
+  {
+   "id": 10,
+   "title": "Nike’s Shox Monsterfly Pairs a Slim Forefoot With a Sculpted Silver Heel",
+   "source": "Hypebeast",
+   "date": "2026-12-20",
+   "content": "Summary The women’s Nike Shox Monsterfly comes in black and gray with exposed silver heel columnsatmos Japan lists both pairs for December 27 at ¥22,000 JPY each Name: Nike Women’s Shox MonsterflyColorway: Black and gray optionsSKU: IQ7384-001 (black), IQ7384-002 (gray)MSRP: ¥22,000 JPY eachRelease Date: December 27, 2026 (Japan)Where to Buy: atmos Japan (Black and Gray)From the front, Nike’s Shox Monsterfly looks more like a racing flat than a pair of Shox. In profile, the sole runs almost flush with the ground under the forefoot, then curves up sharply through the arch to make room for a set of silver Shox columns.The two women’s pairs landing at atmos in Japan share a black mesh base and a small metallic Swoosh. On the black version, a fine silver line traces the edge of the eyestay before looping around the heel. The gray pair brings the shape of that overlay into focus, running a co",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F20%2Fnike-shox-monsterfly-iq7384-00.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/nike-shox-monsterfly-black-grey-iq7384-001-iq7384-002-release-info",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 11,
    "title": "Action Bronson Teases His 20th New Balance Release With the 2811 “Brushwolf”",
    "source": "Hypebeast",
    "date": "2026-12-20",
@@ -104,7 +166,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 7,
+   "id": 12,
    "title": "Official Images of the New Balance Made in USA 990v4 in “Yellow/Black”",
    "source": "Hypebeast",
    "date": "2026-12-20",
@@ -117,7 +179,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 8,
+   "id": 13,
    "title": "New Balance Dresses the Made in UK 991v1 in Harris Tweed and Luxe Leather",
    "source": "Hypebeast",
    "date": "2026-12-20",
@@ -130,7 +192,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 9,
+   "id": 14,
    "title": "Slam City Skates Gives the adidas Samba a Predator Tongue",
    "source": "Hypebeast",
    "date": "2026-12-20",
@@ -143,7 +205,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 10,
+   "id": 15,
    "title": "Official Look at the Nike Air Force 1 ‘07 Low in “Canvas/Woodland Camo”",
    "source": "Hypebeast",
    "date": "2026-12-20",
@@ -156,7 +218,86 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 11,
+   "id": 16,
+   "title": "The Fiery Air Max 1/97 Is Back & Even Bolder Than Before",
+   "source": "Highsnobiety",
+   "date": "2026-12-20",
+   "content": "The Nike Air Max 1/97 Doernbecher Owen Flint hands the runner over to a young designer with a story worth wearing.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/nike-air-max-1-97-doernbecher-owen-flint/",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 17,
+   "title": "Vans’ Best-Looking Trail Sneaker Is a FTP Flex Now",
+   "source": "Highsnobiety",
+   "date": "2026-12-20",
+   "content": "FTP's next Vans collab is clean OTW Crosspath XC trail sneaker with reflective details, Cordura, & Vibram.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/ftp-vans-otw-crosspath-xc/",
+   "lang": "en",
+   "relatedBrands": [
+    "VANS"
+   ]
+  },
+  {
+   "id": 18,
+   "title": "Even in a Ballerina ‘Fit, This Flat adidas Shoe Stays True to Itself",
+   "source": "Highsnobiety",
+   "date": "2026-12-20",
+   "content": "The adidas Tokyo Ruche is a new scrunched satin ballet-style sneaker that keeps its laces. Here's everything on the drop.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/adidas-tokyo-ruche/",
+   "lang": "en",
+   "relatedBrands": [
+    "ADIDAS"
+   ]
+  },
+  {
+   "id": 19,
+   "title": "Nike’s Timberland-Coded Forces Are Ridiculously Clean",
+   "source": "Highsnobiety",
+   "date": "2026-12-20",
+   "content": "Nike's Air Force 1 Low appear with hiking boot-style details & a clean \"Black/Taupe\" colorway. It's like a Timberland boot in AF1 form.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/nike-air-force-1-low-black-taupe/",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE",
+    "TIMBERLAND"
+   ]
+  },
+  {
+   "id": 20,
+   "title": "Nike’s Signature Skate Shoe Has No Business Looking This Good",
+   "source": "Highsnobiety",
+   "date": "2026-12-20",
+   "content": "The Nike SB Nyjah 4 skate shoe returns in a clean \"Summit White\" colorway. Here's everything on the release.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/nike-sb-nyjah-4-summit-white/",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 21,
+   "title": "Nike Stitches Together Its Own “Levi’s” Air Maxes",
+   "source": "Highsnobiety",
+   "date": "2026-12-20",
+   "content": "Nike releases a new \"Denim\" Air Max 90 sneaker, which features a clean Levi's-style design.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/nike-air-max-90-denim/",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 22,
    "title": "Nike's Chrome-coded Air Force 1 Is a Star",
    "source": "Highsnobiety",
    "date": "2026-12-20",
@@ -169,7 +310,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 12,
+   "id": 23,
    "title": "This Jordan 1 Comes Winter Hike-Ready",
    "source": "Highsnobiety",
    "date": "2026-12-20",
@@ -182,7 +323,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 13,
+   "id": 24,
    "title": "FTP 將 Vans 標誌性 Sidestripe 變成可拆式設計",
    "source": "Hypebeast 中文",
    "date": "2026-12-19",
@@ -195,7 +336,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 14,
+   "id": 25,
    "title": "Nike Air Force 1 Low「Black/Hyper Pink」帶領讀者夜遊罪惡之城",
    "source": "Hypebeast 中文",
    "date": "2026-12-19",
@@ -208,7 +349,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 15,
+   "id": 26,
    "title": "Nike 推出 Air Griffey Max 1「Seattle's Finest」向兩位太平洋西北區體壇傳奇致敬",
    "source": "Hypebeast 中文",
    "date": "2026-12-19",
@@ -221,7 +362,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 16,
+   "id": 27,
    "title": "The Air Force 1 That Doesn’t Wait for Clear Skies",
    "source": "Hypebeast",
    "date": "2026-12-19",
@@ -235,7 +376,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 17,
+   "id": 28,
    "title": "FTP Makes Vans’ Signature Sidestripe Removable",
    "source": "Hypebeast",
    "date": "2026-12-19",
@@ -248,111 +389,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 18,
-   "title": "The Nike Air Force 1 Low \"Black/Hyper Pink\" Takes a Night Drive Through Vice City",
-   "source": "Hypebeast",
-   "date": "2026-12-19",
-   "content": "Name: Nike Air Force 1 Low “Black/Hyper Pink”Colorway: Black/Metallic Silver-Hyper PinkSKU: JA3791-010MSRP: $125 USDRelease Date: 2027Nike is giving the Air Force 1 Low an after-dark look with a new \"Black/Hyper Pink\" colorway, officially listed as Black/Metallic Silver-Hyper Pink. The pair keeps the silhouette's familiar shape and pits a moody black leather base against bright hits of hot pink, so it reads both stealthy and loud.The upper uses matte black leather, which leaves room for the glossy black Swooshes on each side to stand out. Nike traces those Swooshes in pink stitching, a detail you only notice up close. The same high-shine finish shows up on the heel tabs, which carry \"Nike Air\" embroidered in pink across the back. Up front, flat black laces run down toward the perforated toe box, with a matching black AF1 lace tag just above it.Underfoot, the shoe gets louder. The black m",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F18%2FNike-Air-Force-1-Low-Black-Hyper-Pink-JA3791-010-Official-Images.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/nike-air-force-1-low-black-hyper-pink-ja3791-010-official-images",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 19,
-   "title": "Nike Honors Two Pacific Northwest Icons With the Air Griffey Max 1 \"Seattle's Finest\"",
-   "source": "Hypebeast",
-   "date": "2026-12-19",
-   "content": "Name: Nike Air Griffey Max 1 \"Seattle's Finest\"Colorway: Multi-colorSKU: JA7699-300MSRP: $180 USDRelease Date: March 5, 2027Where to Buy: NikeFew athletes embody Seattle sports history like Ken Griffey Jr. and Gary Payton. With the SuperSonics slated to return to the NBA as an expansion franchise for the 2029-30 season, Nike brings the legacies of both hometown icons together on the upcoming Air Griffey Max 1 \"Seattle's Finest.\" The release continues the momentum from the sneaker's 30th anniversary celebration, dressing Griffey's classic trainer in a palette inspired by the late '90s SuperSonics uniforms Payton made famous.Visually, a crisp white leather upper is anchored by bold team colors. Fan Green wraps the mudguard, toe, and vamp to establish a strong visual base. University Gold accents brighten the laces, the forefoot Swoosh, and Griffey's signature number 24 emblem. Sport Red th",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F18%2Fnike-air-griffey-max-1-seattles-finest-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/nike-air-griffey-max-1-seattles-finest-release-info",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 20,
-   "title": "This Nike Archive Icon Is Inspired By Straitjackets",
-   "source": "Highsnobiety",
-   "date": "2026-12-19",
-   "content": "Riding fresh momentum after Supreme and Nike SB revived the low-top remix earlier this year, Nike drops the Nike Air Max 2 CB '94 Low Phoenix Suns.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/nike-air-max-2-cb-94-low-phoenix-suns/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 21,
-   "title": "Slam City Remixes the adidas Samba Into a Scaly \"Slamba\" Skate Shoe",
-   "source": "Highsnobiety",
-   "date": "2026-12-19",
-   "content": "For Slam City's next 40th birthday gift, adidas gives the brand its own Predator-inspired Samba skate shoe. Its name? The \"Slamba.\"",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/slam-city-adidas-samba-skate-shoes/",
-   "lang": "en",
-   "relatedBrands": [
-    "ADIDAS"
-   ]
-  },
-  {
-   "id": 22,
-   "title": "adidas’ Plush Brown Sneaker Is a Slimmed-Out Chocolate Bar",
-   "source": "Highsnobiety",
-   "date": "2026-12-19",
-   "content": "The adidas Tokyo sneaker lands in a new \"Shadow Brown\" colorway alongside quilted uppers. It's as plush as it is sweet.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/417-edifice-adidas-tokyo-brown/",
-   "lang": "en",
-   "relatedBrands": [
-    "ADIDAS"
-   ]
-  },
-  {
-   "id": 23,
-   "title": "Nike’s Coolest Waterproof Trail Shoe Unlocks Another Killer Colorway",
-   "source": "Highsnobiety",
-   "date": "2026-12-19",
-   "content": "Nike drops a new ACG Mountain Fly Low GORE-TEX sneaker in \"Light Orewood Brown.\" And it's still the coolest trail sneaker out in its new colorway.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/nike-acg-mountain-fly-low-gore-tex-light-orewood-brown/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 24,
-   "title": "With Pretty Pastel Air Maxes, Nike Manifests an Early Spring",
-   "source": "Highsnobiety",
-   "date": "2026-12-19",
-   "content": "Nike's Air Max 95 \"Spruce Fog\" is a pastel-colored sneaker that belongs in Spring 2027 rotations. Here's everything on the release.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/nike-air-max-95-spruce-fog/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 25,
-   "title": "Nike’s Next Air Max Wears the Coolest Patchwork Leather Jacket",
-   "source": "Highsnobiety",
-   "date": "2026-12-19",
-   "content": "Nike releases an Air Max 90 \"Multicolor\" sneaker featuring impressive leather patchwork uppers.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/nike-air-max-90-multicolor/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 26,
+   "id": 29,
    "title": "Nike 將 Air Max 95 標誌性波浪紋換成心形圖案",
    "source": "Hypebeast 中文",
    "date": "2026-12-18",
@@ -365,7 +402,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 27,
+   "id": 30,
    "title": "adidas Originals 與 Avirex 攜手釋出最終回奢華皮革聯乘系列",
    "source": "Hypebeast 中文",
    "date": "2026-12-18",
@@ -373,45 +410,6 @@ window.SNEAKER_DATA = {
    "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fadidas-original-x-avirex-final-collab-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
    "link": "https://hypebeast.com/zh/2026/12/adidas-original-avirex-final-collaboration-release-info",
    "lang": "zh",
-   "relatedBrands": [
-    "ADIDAS"
-   ]
-  },
-  {
-   "id": 28,
-   "title": "Hartcopy 與 adidas 攜手推出全新 Hyperboost Run 反轉波點套裝",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-18",
-   "content": "名稱： Hartcopy x adidas Hyperboost Run配色： Red/White PolkaSKU： 待定建議零售價： $180 美元發售日期： 現已發售購買點： Hartcopy StoreHartcopy 與 adidas 再次攜手，為 Hyperboost Run 鞋型帶來驚喜之作。在過去一年持續預告佈滿紅色波點的白色跑鞋後，雙方今次將配色反轉，推出首款公開發售的聯乘跑鞋。是次發售以完整套裝形式登場，將這雙風格大膽的日常訓練鞋與專屬配套襪款完美結合。在視覺上，這雙鞋款將 Hyperboost Run 轉化為展現自我風格的鮮明畫布。鮮豔的紅色基調覆蓋鞋面，並點綴上巨大的白色波點，營造出強烈的圖像效果。同色系紅色鞋帶置於帶有白色 adidas 標誌的鞋舌下方，鞋側則飾有黑色 Three Stripes 點綴。鞋款內部，Hartcopy 的名稱印於白色鞋墊之上。配套的襪款同樣採用紅白波點圖案，令整個套裝的風格更顯統一。除了引人注目的視覺效果外，是次企劃更挑戰了現時主導跑步文化的低調美學。現代機能鞋款通常偏向採用灰色、中性色和暗色調，將嚴謹的實用性置於樂趣之上。Hartcopy 與 adidas 則打破這套公式，將 Hyperboost Run 視為充滿樂趣與表現力的畫布。這種玩味十足的視角與 Hartcopy 一貫的定位不謀而合。作為橫跨數碼與實體空間的鞋履文化目錄，該平台致力紀錄整個行業的發展，並將當中的成功與失敗轉化為永恆的印記。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fhartcopy-x-adidas-hyperboost-run-collab-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/hartcopy-adidas-hyperboost-run-collaboration-release-info",
-   "lang": "zh",
-   "relatedBrands": [
-    "ADIDAS"
-   ]
-  },
-  {
-   "id": 29,
-   "title": "Nike Gives the Air Max 95 a Heart Transplant",
-   "source": "Hypebeast",
-   "date": "2026-12-18",
-   "content": "Summary Embossed hearts take the place of the Air Max 95’s signature wavy panelsBoth women’s colorways landed at BILLY’S ENT in Japan on December 18 Name: Nike Air Max 95 Big Bubble “Valentine’s Day”Colorways: Black/Challenge Red/Black and Sail/Challenge Red/SailSKUs: IR5114-001 and IR5114-100MSRP: ¥25,520 JPY each (tax included, approximately $158 USD)Release Date: December 18, 2026 (Japan)Where to Buy: BILLY’S ENT (Black and Sail)Sergio Lozano gave the Air Max 95 a spine, ribs and muscles. For Valentine’s Day, Nike is giving it a heart. Or rather, rows of them.The red heart framing the Swoosh is easy to spot. The others are hiding where the 95 usually wears its waves. When Lozano modeled the original on the human body, the layers of mesh and suede stood in for muscle fibers. You can still trace those layers on the recent “Black/Volt” pair. Here, embossed hearts follow the same slope fr",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F18%2Fnike-trades-the-air-max-95s-signature-waves-for-rows-of-hearts-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/nike-trades-the-air-max-95s-signature-waves-for-rows-of-hearts",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 30,
-   "title": "adidas Originals and Avirex Sign Off With a Luxury Leather Finale",
-   "source": "Hypebeast",
-   "date": "2026-12-18",
-   "content": "Summary adidas Originals and Avirex end their partnership with a final capsule.It pairs a $1,500 USD Italian leather jacket with a $140 USD BW Army sneaker.Both launch December 18 exclusively on CONFIRMED and the Avirex webstore. adidas Originals and Avirex are bringing their celebrated partnership to a close with a third and final collaborative capsule. Drawing from more than five decades of shared influence across sport, style, and New York street culture, the release merges two distinct archives into a focused two-piece collection. Headlining the drop are the all-new adidas Originals x Avirex Jacket and the adidas Originals x Avirex BW Army, each showcasing the elevated craftsmanship that defines both labels.Leading the apparel offering is the adidas Originals x Avirex Jacket, a heavy-hitting outerwear staple built to command attention. The regular-fit silhouette is crafted from 100% ",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F18%2Fadidas-original-x-avirex-final-collab-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/adidas-original-avirex-final-collaboration-release-info",
-   "lang": "en",
    "relatedBrands": [
     "ADIDAS"
    ]
