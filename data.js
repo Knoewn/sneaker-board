@@ -1,5 +1,5 @@
 window.SNEAKER_DATA = {
- "updatedAt": "2026-12-22 12:59",
+ "updatedAt": "2026-12-22 23:27",
  "sources": {
   "releases": "Sole Retriever (JSON-LD)",
   "news": [
@@ -16,8 +16,9 @@ window.SNEAKER_DATA = {
  ],
  "brands": [
   "ADIDAS",
+  "ASICS",
   "CONVERSE",
-  "JORDAN",
+  "HOKA",
   "NEW BALANCE",
   "NIKE",
   "PUMA"
@@ -26,6 +27,59 @@ window.SNEAKER_DATA = {
  "news": [
   {
    "id": 1,
+   "title": "Drake 主理 NOCTA x Nike Air Modmax 最新「Volt」與「Black/Light Racer Blue」配色率先曝光",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-22",
+   "content": "摘要 繼 11 月登場的「Pink Spell」首發配色後，Drake 旗下品牌 NOCTA x Nike Air Modmax 再次迎來兩款全新配色。「Volt」配色將螢光綠延伸至大底，而「Black/Light Racer Blue」則以藍色絎縫搭配紅色 Air 氣墊。據 Sneaker Market 透露，兩款配色預計將於 2027 年春季登場，售價均為 $180 美元，具體發售日期仍有待官方確認。 「Volt」曾是首款 NOCTA x Nike Air Modmax 的點綴色，如今這抹螢光黃綠色幾乎覆蓋整個鞋身。由 Vlad Ciutacu 分享的片段讓我們能率先一覽 Drake 在 11 月推出首發「Pink Spell」之後的兩款後續之作。「Volt」款式（IQ6711-700）將靈感源自足球鞋的絎縫設計、鞋帶及立體中底均注入相同色調。一個小巧的 Swoosh 標誌點綴在由鞋頭向上延伸的銀色飾片上，這也是少數沒有被「Volt」色調覆蓋的地方之一。至於「Black/Light Racer Blue」配色（IQ6711-001），藍色縫線在前腳掌勾勒出一系列弧線，隨後隱入黑色鞋跟之中。從後方看，橙色拉環正正位於 6 個半透明紅色 Air 氣墊的上方。據 Sneaker Market 報導，兩款配色預計將於 2027 年春季登場，定價同樣為 $180 美元，與「Pink Spell」售價相同。Nike 與 NOCTA 目前尚未公布官方發售日期。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fnocta-nike-air-modmax-volt-light-racer-blue-spring-2027-00.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/nocta-nike-air-modmax-volt-light-racer-blue-iq6711-700-iq6711-001-first-look",
+   "lang": "zh",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Nike 24.7 恢復靴陣容新增「Baroque Brown/Seal Brown」版本",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-22",
+   "content": "鞋款：Nike 24.7 Boot「Baroque Brown/Seal Brown」配色：Baroque Brown/Seal Brown/IronstoneSKU：IR0450-201建議售價：￥23,760 JPY（$147 USD）發售日期：2027 年發售點：NikeNike 擴充其 24.7 陣容，帶來及踝設計的 Nike 24.7 Boot「Baroque Brown/Seal Brown/Ironstone」。這款鞋履專為運動後及休息日恢復而設，採用無鞋帶的一腳蹬設計；圓潤飽滿的輪廓結合了具麂皮質感的啞光拉絲皮革鞋面、全方位柔軟填充物以及緩震舒適的鞋領。微妙的色調變化從接縫極少、低光澤度的前掌與對角線中足接縫，一直延伸至略淺的啡色、帶有細膩絨面質感的鞋領與橢圓形開口。在鞋跟周圍，層疊的水平凸脊從腳踝下方一直延伸至鞋底，形成如手風琴般的波紋壓縮結構——此設計不免讓人聯想起 Air Yeezy 2 的後跟凸脊細節——在視覺上打破了簡潔的前面板設計，同時提供具結構性的支撐與壓縮感。舒適感一直延伸至鞋底。中底採用多層彈性泡棉，提供柔軟緩震效果，同時保持穩定而不至於過度下陷。外底部分則分為四個緩震區塊，表面布滿圓潤、猶如按摩觸感的凸起物，賦予這雙恢復靴獨特且極具觸感的鞋底設計。設定提醒，緊貼 Hypebeast Drops 的最新發售情報。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fnike-24-7-boot-baroque-brown-seal-brown-baroque-brown-seal-brown-ironstone-ir0450-201-official-images-release-info-0.png?w=800&cbr=1&q=90&format=png&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/nike-24-7-boot-baroque-brown-seal-brown-baroque-brown-seal-brown-ironstone-ir0450-201-official-images-release-info",
+   "lang": "zh",
+   "relatedBrands": [
+    "ADIDAS",
+    "NIKE"
+   ]
+  },
+  {
+   "id": 3,
+   "title": "HOKA 推出全新 Bondi 10 跑鞋將極致緩震性能再度昇華",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-22",
+   "content": "名稱： Hoka Bondi 10建議售價： $180 美元發售日期： 2027 年 1 月 14 日購買地點： HokaHOKA 推出全新 Bondi 10，為旗下旗艦級路跑鞋迎來重要里程碑。這款第 10 代跑鞋向來以厚實鞋底和極致舒適的腳感見稱，如今在保留標誌性柔軟度的同時，更帶來流暢步伐並提升外底耐用度。鞋底方面，鞋款率先採用全新研發的 PROGLIDE+ 科技。這款雙密度中底疊加了兩種不同的泡棉以營造回彈腳感，並配合弧形的 MetaRocker 幾何結構，引導每一步從落地到起步都更為順暢。此外，包覆腳跟的支撐框架有助提升穩定性，而中足和外側腳跟的易磨損區域則加入了抗磨橡膠作加固。鞋面採用透氣網眼材質，結合環繞式的 3D 立體印花與低調的反光細節。厚實的鞋舌與符合人體工學的鞋領設計，為腳踝提供柔軟舒適的包覆感。系列將分階段推出 14 款男裝及 15 款女裝配色，當中涵蓋極具運動氣息的螢光綠與鮮亮粉紅色調，以及低調的米色、啡色和俐落的黑色鞋底版本。有興趣的讀者不妨瀏覽上方圖輯，一覽全數配色。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fhoka-bondi-10-1181350-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/hoka-bondi-10-1181350-release-info",
+   "lang": "zh",
+   "relatedBrands": [
+    "HOKA"
+   ]
+  },
+  {
+   "id": 4,
+   "title": "率先預覽 FIDAN NOVRUZOVA x adidas Originals「STAN SMITH LO PRO」鞋款",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-22",
+   "content": "名稱： FIDAN NOVRUZOVA x adidas Originals「STAN SMITH LO PRO」配色： 黑色產品編號： 待定建議零售價： 待定發售日期： 2027 年購買點： adidas總部位於摩爾多瓦的品牌 FIDAN NOVRUZOVA 與 adidas Originals 攜手合作，推出聯乘版「STAN SMITH LO PRO」。這款即將推出的鞋履解構了流線型的低筒輪廓，將 Novruzova 的獨特設計語言融入這雙經典球場鞋款。聯乘版「STAN SMITH LO PRO」以低調的黑色登場，摒棄傳統的厚重感，改以標誌性的薄底外型示人。這款設計最與眾不同之處在於其破格的鞋面結構：鞋頭位置採用了三排獨立鞋帶，以充滿玩味的方式向 adidas 標誌性的三間設計致敬。極簡的色調讓前衛的三排鞋帶設計成為焦點，將熟悉的經典輪廓轉化為搶眼的矚目之作。FIDAN NOVRUZOVA x adidas Originals「STAN SMITH LO PRO」預計於 2027 年透過 adidas 官方網站及 BILLY'S ENT 等指定零售商發售。敬請設定提醒，緊貼 Hypebeast Drops 的最新發售消息。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fdidas-originals-stan-smith-lo-pro-001.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/fidan-novruzova-adidas-originals-stan-smith-lo-pro-release-info",
+   "lang": "zh",
+   "relatedBrands": [
+    "ADIDAS"
+   ]
+  },
+  {
+   "id": 5,
    "title": "A Few Good Kids x Nike Air Force 1 ’01 最新「Gorge Green」聯乘鞋款將於 Boxing Day 正式發售",
    "source": "Hypebeast 中文",
    "date": "2026-12-22",
@@ -38,7 +92,60 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 2,
+   "id": 6,
+   "title": "Drake’s NOCTA x Nike Air Modmax Surfaces in “Volt” and “Black/Light Racer Blue”",
+   "source": "Hypebeast",
+   "date": "2026-12-22",
+   "content": "Summary Two new colorways of Drake’s NOCTA x Nike Air Modmax have surfaced following November’s “Pink Spell” debut“Volt” carries the neon shade through the sole, while “Black/Light Racer Blue” pairs blue quilting with red Air unitsSneaker Market expects both pairs in Spring 2027 at $180 USD each, with release dates still unconfirmed “Volt” was an accent color on the first NOCTA x Nike Air Modmax. Now the neon yellow-green takes over almost the entire shoe. Footage shared by Vlad Ciutacu offers a first look at two follow-ups to Drake’s “Pink Spell” debut in November.The “Volt” pair (IQ6711-700) gives the soccer-inspired quilting, laces and sculpted midsole the same treatment. A small Swoosh sits on a silver insert that curves up from the toe, one of the few places where the color lets up.On “Black/Light Racer Blue” (IQ6711-001), the blue stitching traces a series of arcs across the forefo",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F22%2Fnocta-nike-air-modmax-volt-light-racer-blue-spring-2027-00.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/nocta-nike-air-modmax-volt-light-racer-blue-iq6711-700-iq6711-001-first-look",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 7,
+   "title": "Nike Adds a “Baroque Brown/Seal Brown” Variant to its 24.7 Recovery Boot Lineup",
+   "source": "Hypebeast",
+   "date": "2026-12-22",
+   "content": "Name: Nike 24.7 Boot “Baroque Brown/Seal Brown”Colorway: Baroque Brown/Seal Brown/IronstoneSKU: IR0450-201MSRP: ￥23,760 JPY ($147 USD)Release Date: 2027Where to Buy: NikeNike expands its 24.7 roster with the ankle-high Nike 24.7 Boot in “Baroque Brown/Seal Brown/Ironstone”. Engineered as a lace-free slip-on for post-workout and off-day recovery, the rounded, voluminous silhouette pairs a suede-textured, matte brushed-leather upper with plush, 360-degree padding and a generously cushioned collar.Subtle tonal shifts carry from a minimal-seam, low-sheen forefoot and diagonal midfoot seam into a slightly lighter brown, finely napped collar and oval opening. Around the heel, stacked horizontal ridges descend from beneath the ankle toward the sole in a sculpted, accordion-like “bellows” compression structure - drawing comparisons to the ridged back of the Air Yeezy 2 - that visually breaks up ",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F22%2Fnike-24-7-boot-baroque-brown-seal-brown-baroque-brown-seal-brown-ironstone-ir0450-201-official-images-release-info-0.png?w=800&cbr=1&q=90&format=png&fit=max",
+   "link": "https://hypebeast.com/2026/12/nike-24-7-boot-baroque-brown-seal-brown-baroque-brown-seal-brown-ironstone-ir0450-201-official-images-release-info",
+   "lang": "en",
+   "relatedBrands": [
+    "ADIDAS",
+    "NIKE"
+   ]
+  },
+  {
+   "id": 8,
+   "title": "HOKA Doubles Down on Maximalist Cushioning With the Bondi 10",
+   "source": "Hypebeast",
+   "date": "2026-12-22",
+   "content": "Name: Hoka Bondi 10MSRP: $180 USDRelease Date: January 14, 2027Where to Buy: HokaHOKA is celebrating a major milestone for its flagship road runner with the debut of the Bondi 10. Known for its voluminous sole and plush ride, the tenth-generation sneaker preserves its signature softness while delivering fluid footwork and improved outsole longevity.Underfoot, the silhouette introduces newly developed PROGLIDE+ technology. This dual-density midsole layers two distinct foams for a bouncy feel, pairing with a curved MetaRocker structure to guide every stride smoothly from landing to toe-off. A supportive heel-cradling frame enhances stability, and abrasion-resistant rubber reinforces high-wear zones along the midfoot and outer heel.Up top, breathable mesh meets a wraparound three-dimensional print and subtle reflective accents. A thick tongue and an anatomically molded collar wrap the ankle",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F22%2Fhoka-bondi-10-1181350-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/hoka-bondi-10-1181350-release-info",
+   "lang": "en",
+   "relatedBrands": [
+    "HOKA"
+   ]
+  },
+  {
+   "id": 9,
+   "title": "Here's Your First Look at the FIDAN NOVRUZOVA x adidas Originals \"STAN SMITH LO PRO\"",
+   "source": "Hypebeast",
+   "date": "2026-12-22",
+   "content": "Name: FIDAN NOVRUZOVA x adidas Originals \"STAN SMITH LO PRO\"Colorway: BlackSKU: TBCMSRP: TBCRelease Date: 2027Where to Buy: adidasMoldova-based brand FIDAN NOVRUZOVA and adidas Originals are partnering on a collaborative edition of the \"STAN SMITH LO PRO\". Reconstructing the sleek, low-profile silhouette, the upcoming release infuses the classic court model with Novruzova's distinct design language.Arriving in a stealthy black colorway, the collaborative \"STAN SMITH LO PRO\" strips back the traditional bulky feel in favor of its signature thin-soled profile. What immediately sets this edition apart is the unconventional upper construction. In a playful homage to adidas' iconic Three Stripes branding, the sneaker incorporates three separate rows of shoelaces across the forefoot.The minimalist palette allows the bold, tripled-up lacing arrangement to take center stage, transforming a famili",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F22%2Fdidas-originals-stan-smith-lo-pro-001.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/fidan-novruzova-adidas-originals-stan-smith-lo-pro-release-info",
+   "lang": "en",
+   "relatedBrands": [
+    "ADIDAS"
+   ]
+  },
+  {
+   "id": 10,
    "title": "MERRELL x Hender Scheme Unveil First Collaboration Shoe",
    "source": "Hypebeast",
    "date": "2026-12-22",
@@ -49,7 +156,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 3,
+   "id": 11,
    "title": "A Few Good Kids To Release Its Nike Air Force 1 ’01 “Gorge Green” Collab This Boxing Day",
    "source": "Hypebeast",
    "date": "2026-12-22",
@@ -62,7 +169,85 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 4,
+   "id": 12,
+   "title": "ASICS’ GEL-SJ33 Has 33 Reasons to Move Differently",
+   "source": "Highsnobiety",
+   "date": "2026-12-22",
+   "content": "ASICS' new GEL-SJ33 brings a seamless, second-skin upper, sculptural proportions and 3D-printed detailing into an everyday silhouette.⁠",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/asics-gel-sj33/",
+   "lang": "en",
+   "relatedBrands": [
+    "ASICS"
+   ]
+  },
+  {
+   "id": 13,
+   "title": "adidas' GORE-TEX Hiking Sneaker Has Its Priorities Straight",
+   "source": "Highsnobiety",
+   "date": "2026-12-22",
+   "content": "The adidas Terrex Freehiker 365 combines GORE-TEX protection, everyday comfort, and outdoor-ready performance in a versatile hiking sneaker.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/adidas-terrex-freehiker-365-gore-tex-hiking-shoes/",
+   "lang": "en",
+   "relatedBrands": [
+    "ADIDAS"
+   ]
+  },
+  {
+   "id": 14,
+   "title": "Only Y-3 Can Make a Distorted adidas Shoe Look This Luxe",
+   "source": "Highsnobiety",
+   "date": "2026-12-22",
+   "content": "adidas Y-3 releases new Tokyo Warped sneakers in fresh colorways like black/off-white. Here's everything on the drop.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/adidas-y-3-tokyo-warped/",
+   "lang": "en",
+   "relatedBrands": [
+    "ADIDAS"
+   ]
+  },
+  {
+   "id": 15,
+   "title": "Nike Gave Its Thicc Running Shoe a BBL (Big Beautiful Logo)",
+   "source": "Highsnobiety",
+   "date": "2026-12-22",
+   "content": "Nike's Vomero Plus running shoe gets a \"Natural\" makeover complete with an oversized logo.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/nike-vomero-plus-natural/",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 16,
+   "title": "Nike's Brand-New Dad Shoe Is a Saucy Air Max Wannabe",
+   "source": "Highsnobiety",
+   "date": "2026-12-22",
+   "content": "Nike debuts the Triax Fire, a new stylishly chunky sneaker that resembles running models from the brand's past.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/nike-triax-fire/",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 17,
+   "title": "Nike’s Running-Coded Skate Shoe Is Fuzzy in All the Right Places",
+   "source": "Highsnobiety",
+   "date": "2026-12-22",
+   "content": "Nike SB releases a new PS8 \"Pear\" skate shoe, featuring bold hairy suede details. It's one of the best-looking problem-solvers yet.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/nike-sb-ps8-pear/",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 18,
    "title": "Converse 全新絲絨 All Star Kungfu Slip-On 鞋款登場：從老虎換成飛龍",
    "source": "Hypebeast 中文",
    "date": "2026-12-21",
@@ -75,7 +260,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 5,
+   "id": 19,
    "title": "Supreme x Dr. Martens 全新聯乘 1461 3-Eye 鞋款發佈",
    "source": "Hypebeast 中文",
    "date": "2026-12-21",
@@ -86,7 +271,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 6,
+   "id": 20,
    "title": "Nike Air Force 1 Low '01「Valentine's Day」滿佈心形糖果圖案",
    "source": "Hypebeast 中文",
    "date": "2026-12-21",
@@ -99,7 +284,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 7,
+   "id": 21,
    "title": "Nike 在 Air Force 1「Taupe/Black」上巧妙隱藏同色系迷彩",
    "source": "Hypebeast 中文",
    "date": "2026-12-21",
@@ -112,7 +297,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 8,
+   "id": 22,
    "title": "mita sneakers 與 Herringbone Footwear 為 KEEN UNEEK LOAFER WK 注入精緻格調",
    "source": "Hypebeast 中文",
    "date": "2026-12-21",
@@ -123,7 +308,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 9,
+   "id": 23,
    "title": "Nike 推出 2027 年情人節專屬 Dunk Low 全紅心形糖果設計",
    "source": "Hypebeast 中文",
    "date": "2026-12-21",
@@ -136,7 +321,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 10,
+   "id": 24,
    "title": "Nike 睽違 18 年重新帶回 Air Max 95「Green Mist」並換上 Big Bubble 配置",
    "source": "Hypebeast 中文",
    "date": "2026-12-21",
@@ -149,60 +334,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 11,
-   "title": "黑影與麂皮交織：New Balance 992 Made in USA 全新「Faded Poppy」配色",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-21",
-   "content": "名稱： New Balance 992 Made in USA「Faded Poppy」配色： Light Faded Poppy/Black/Faded PoppySKU： U992OK建議零售價： $200 美元發售日期： 2027 年春季發售點： New BalanceNew Balance 繼續擴展其 Made in USA 系列，為 992 鞋款帶來充滿深沉氛圍的全新演繹。即將推出的版本運用強烈的色調對比與豐富材質，將這款經典跑鞋提升至更高層次。該鞋款透過鞋面上精心設計的層次感來塑造獨特個性。Light Faded Poppy 配色的麂皮覆面勾勒出 992 複雜的拼接細節，在深色底色的襯托下瞬間成為視覺焦點。在這些飾片正下方，黑色皮革底層增添了結構感與深度。網眼鞋面與中底同樣採用黑色處理，為整體輪廓帶來俐落且一致的沉穩收尾。New Balance 對主題 Faded Poppy 色調的運用相當克制，並未讓其過度搶眼。零星的色彩點綴突顯了鞋款的品牌標誌，並在外底再次出現，使整體構圖更為連貫。藉由將點綴色彩集中，設計讓柔和的麂皮與深色鞋底組件之間的對比成為主角。這次預覽釋出之際，由 Teddy Santis 擔任創意總監主導的 2026 年秋冬 Made in USA 系列才剛完結不久。New Balance 992「Faded Poppy」預計將於 2027 年春季透過 New Balance 官方發售，定價為 $200 美元。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fnew-balance-992-made-in-usa-faded-poppy-release-info-0000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/new-balance-992-made-in-usa-faded-poppy-release-info",
-   "lang": "zh",
-   "relatedBrands": [
-    "NEW BALANCE"
-   ]
-  },
-  {
-   "id": 12,
-   "title": "據報 Teyana Taylor x Air Jordan 16 全新聯乘鞋款將於 2027 年秋季登場",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-21",
-   "content": "摘要 據報導，繼《One Battle After Another》以及「Concrete Rose」Air Jordan 3 取得成功後，Teyana Taylor 將再度與 Jordan Brand 合作推出 Air Jordan 16。目前尚未有實物圖片曝光，但據傳此鞋款將採用「Aviator Grey」、「Old Royal」及「University Orange」配色，具體靈感來源等細節則尚未公開。該聯乘企劃預計將於 2027 年秋季登陸 Nike 及指定 Jordan Brand 零售商，定價為 $255 美元。 名稱：Teyana Taylor x Air Jordan 16配色：「Aviator Grey/Old Royal-University Orange」SKU：JU4622-001建議售價：$255 美元發售日期：2027 年秋季發售點： Nike據報 Teyana Taylor 將與 Jordan Brand 於 2027 年秋季推出全新 Air Jordan 16 聯乘鞋款。根據 KicksFinder 透露，這款傳聞中的聯乘之作是繼 One Battle After Another 及早前發佈的 Teyana Taylor「Concrete Rose」Air Jordan 3 取得成功後，雙方的最新合作企劃。目前尚未有該鞋款的照片曝光，不過 Air Jordan 16 近期憑藉火速售罄的「Free the Youth」及「Black Pack」系列累積了極高人氣。據悉新鞋將採用「Aviator Grey」、「Old Royal」與「University Orange」配色。關於這對聯乘鞋款的設計靈感，目前官方尚未公佈進一步消息。然而，參考她以往的作品，外界推測是次設計很可能會融入對她具有重大意義的元素。據悉 Teyana Taylor x Air Jordan 16 預計將於 2027 年秋季登陸 Nike 及指定 Jordan Brand 零售商，建議售價為 $255 美元。 Click here to view full gallery",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fteyana-taylor-air-jordan-16-aviator-grey-old-royal-university-orange-ju4622-001-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/teyana-taylor-air-jordan-16-aviator-grey-old-royal-university-orange-ju4622-001-release-info",
-   "lang": "zh",
-   "relatedBrands": [
-    "JORDAN",
-    "NIKE"
-   ]
-  },
-  {
-   "id": 13,
-   "title": "6PM 首度攜手 Nike 為聯乘鞋款注入絎縫奢華細節",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-21",
-   "content": "鞋款名稱： 6PM x Nike Air Max 90「Pink Rise」配色： Summit White/Pink Rise型號： JA5603-121建議售價： 有待公布發售日期： 2027 年春季發售點： 6PM、Nike德國街頭服飾品牌 6PM 迎來首次 Nike 合作，正式踏上全球鞋履舞台，透過低調奢華的視角重新構想經典的 Air Max 90。緊接在與 NFL、True Religion、《Call of Duty》 和 Slawn 推出備受注目的聯乘系列後，品牌將其不斷增長的勢頭轉化為對這款經典跑鞋的精緻演繹。視覺上，6PM 以柔軟優質皮革打造俐落的「Summit White」鞋面，為這款熟悉的鞋型帶來更潔淨且更具觸感的輪廓。柔軟的絎縫裁片覆蓋了鞋頭與鞋領，注入豐富的立體感與緩震美學，讓這雙鞋款立刻從一般版本中脫穎而出。鞋面的其餘部分則採用光滑的白色皮革來襯托這些縫線紋理，讓整體同色調基底從鞋跟到鞋頭都保持流線且一致。精緻的「Pink Rise」細節點綴著白色皮革結構。柔和的粉紅色調突顯了雙品牌聯乘鞋舌標籤與側邊腳踝標誌，將 6PM 的品牌特色巧妙地融入 Nike 的經典藍圖中。將鞋款翻轉過來，則會展現出其最俏皮的細節。半透明的粉紅色外底為設計奠定基礎，並以白色字體在底部印上「TELL YOUR FRIENDS」字樣。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2F6pm-x-nike-air-max-90-pink-rise-collab-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/6pm-nike-air-max-90-pink-rise-ja5603-121-collab-release-info",
-   "lang": "zh",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 14,
-   "title": "Nike Air Force 1 Low「Valentine’s Day」捨棄粉色換上黑色漆皮",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-21",
-   "content": "摘要 Nike 官方發佈了近乎全黑配色的 Air Force 1 Low「Valentine’s Day」版本官方圖片鞋面採用黑色漆皮質感打造，鞋頭與側邊面板印有低調的壓花心形圖案，並配以紅色心型鞋跟標籤此鞋款預計將於 2027 年 1 月底或 2 月登場 名稱： Nike Air Force 1 Low「Valentine’s Day」配色： Black/Metallic Gold-Challenge RedSKU： JA7843-010建議零售價： 待定發售日期： 2027 年初發售點： NikeNike 官方正式發佈 Air Force 1 Low「Valentine’s Day」，一改節慶常見的粉紅與紅色調，帶來低調的全新演繹。此鞋款率先於近期的品牌預覽中亮相，如今官方照片正式釋出，這對即將發售的經典低筒鞋款以幾乎全黑的姿態重新登場。鞋身捨棄了明顯的節日色彩，改以黑色漆皮呈現。鞋面細節極具巧思，鞋頭與側區直接壓印了迷你黑色心形圖案——同色系的點綴在第一眼看去時容易被忽略。仔細一看便能發現充滿玩味的「Valentine’s Day」細節，其中標準的鞋跟標籤換成了對比鮮明的紅色心形圖案。為完善整體設計，內側 Swoosh 標誌下方亦加入了一個較小的心形圖案。Nike Air Force 1 Low「Valentine’s Day」預計將於明年年初發售。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fnike-air-force-1-low-valentines-day-ja7843-010-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/nike-air-force-1-low-valentines-day-ja7843-010-release-info",
-   "lang": "zh",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 15,
+   "id": 25,
    "title": "Action Bronson’s New Balance 2811 “Brushwolf” Is an Exclusive Access Release",
    "source": "Hypebeast",
    "date": "2026-12-21",
@@ -215,7 +347,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 16,
+   "id": 26,
    "title": "Converse Swaps Tigers for Dragons on the Velvet All Star Kungfu Slip-On",
    "source": "Hypebeast",
    "date": "2026-12-21",
@@ -228,7 +360,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 17,
+   "id": 27,
    "title": "Supreme and Dr. Martens Rework the 1461 3-Eye Shoe With a Woven Leather Upper",
    "source": "Hypebeast",
    "date": "2026-12-21",
@@ -239,7 +371,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 18,
+   "id": 28,
    "title": "Candy Hearts Cover the Nike Air Force 1 Low '01 \"Valentine's Day\"",
    "source": "Hypebeast",
    "date": "2026-12-21",
@@ -252,7 +384,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 19,
+   "id": 29,
    "title": "Nike Hides Tonal Camo in Plain Sight on the Air Force 1 “Taupe/Black”",
    "source": "Hypebeast",
    "date": "2026-12-21",
@@ -265,7 +397,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 20,
+   "id": 30,
    "title": "mita sneakers and Herringbone Footwear Put a Refined Spin on KEEN’s UNEEK LOAFER WK",
    "source": "Hypebeast",
    "date": "2026-12-21",
@@ -276,59 +408,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 21,
-   "title": "Nike Covers the Dunk Low in All-Red Candy Hearts for Valentine's Day 2027",
-   "source": "Hypebeast",
-   "date": "2026-12-21",
-   "content": "Summary Nike is bringing its Valentine's Day 2027 candy heart theme to the Dunk Low after the motif appeared on an all-white Air Force 1 Low in OctoberSet across an all-red color scheme with white branding and midsole, the pair mixes inscriptions like \"Be Mine,\" \"Bite Me,\" and \"Just Do It\" with a lone pink candy heart on the heelThe Nike Dunk Low \"Valentine's Day Candy Heart Red\" releases on January 14, 2027, via Nike.com Name: Nike Dunk Low \"Valentine’s Day Candy Heart Red\"Colorway: Challenge Red/Pink Foam-Pale PinkSKU: IR2427-600MSRP: $120 USDRelease Date: January 14, 2027Where to Buy: NikeNike is bringing its seasonal candy heart motif to the Dunk Low \"Valentine's Day Candy Heart Red\". Remaining a common theme throughout much of Nike's Valentine's Day 2027 range, the hearts cover most of this silhouette after appearing on an all-white Air Force 1 Low in October.Unlike the earlier Air ",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F20%2Fnike-dunk-low-valentines-day-candy-heart-red-ir2427-600-official-look-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/nike-dunk-low-valentines-day-candy-heart-red-ir2427-600-official-look-release-info",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 22,
-   "title": "Nike Revives the Air Max 95 \"Green Mist\" With Big Bubble Tooling After 18 Years",
-   "source": "Hypebeast",
-   "date": "2026-12-21",
-   "content": "Summary Nike is reviving the Air Max 95 \"Green Mist\" after 18 years following its original 2009 debut alongside \"Fresh Mint\"Retaining the \"Neon\"-inspired grey side panels and black midsole, the pair features blue-tinted mint accents and Big Bubble toolingThe sneaker releases in Spring 2027 for $190 USD at select Nike Sportswear retailers and Nike.com Name: Nike Air Max 95 \"Green Mist\"Colorway: White/Black-Anthracite-Green MistSKU: JU4622-001MSRP: $190 USDRelease Date: Spring 2027Where to Buy: NikeNike is bringing back the Air Max 95 \"Green Mist\" after 18 years. Originally released in 2009 alongside the \"Fresh Mint\" edition, the retro follows two \"Fresh Mint\" returns in 2019 and at the start of 2026. Word of its comeback also lands shortly after reports that Nike is bringing back the JD Sports-exclusive \"Neptune\" Air Max 95 in 2027.Visually, much of what made the original \"Neon\" a favorit",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F20%2Fnike-air-max-95-green-mist-hm4740-104-teaser-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/nike-air-max-95-green-mist-hm4740-104-teaser-release-info",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 23,
-   "title": "Shadow and Suede Collide on the New Balance 992 Made in USA \"Faded Poppy\"",
-   "source": "Hypebeast",
-   "date": "2026-12-21",
-   "content": "Name: New Balance 992 Made in USA \"Faded Poppy\"Colorway: Light Faded Poppy/Black/Faded PoppySKU: U992OKMSRP: $200 USDRelease Date: Spring 2027Where to Buy: New BalanceNew Balance continues to expand its Made in USA catalog with a moody new interpretation of the 992 silhouette. The upcoming edition uses sharp tonal contrast and rich materials to elevate the archival runner.The shoe builds its character through deliberate layering across the upper. Suede overlays in Light Faded Poppy frame the 992's intricate paneling, creating an immediate focal point against the darker base. Directly beneath those panels, black leather underlays add structure and depth. Matching black treatments extend across the mesh upper and flow down into the midsole, grounding the silhouette with a sleek, cohesive finish.New Balance applies the titular Faded Poppy hue with careful restraint rather than letting it ov",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F21%2Fnew-balance-992-made-in-usa-faded-poppy-release-info-0000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/new-balance-992-made-in-usa-faded-poppy-release-info",
-   "lang": "en",
-   "relatedBrands": [
-    "NEW BALANCE"
-   ]
-  },
-  {
-   "id": 24,
-   "title": "Converse Launches Year of the Sheep Limited-Edition Collection",
-   "source": "Hypebeast",
-   "date": "2026-12-21",
-   "content": "Converse has officially launched its new Year of the Sheep limited-edition collection. Driven by the creative concept \"Whatever You Want, You Got It,\" the collection integrates Year of the Sheep zodiac elements, traditional auspicious patterns, and gold accent details into classic footwear and apparel designs. Centered around the CHUCK 70 X, the collection also features the Run Star Crush, the Chuck Taylor All Star Lift, and a variety of Lunar New Year apparel. The brand has invited youth ambassadors R.E.D Li Yulin, SEEDS Fan Zimo, and Xu Yisheng to model the collection, showcasing a youthful Lunar New Year style through fun interactions and unique outfits.For footwear, the Year of the Sheep limited-edition CHUCK 70 X is available in both high-top and low-top versions, featuring off-white and New Year red colorways, respectively. Details include sheep-shaped eyelets, double shoelaces, Ye",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2FCHUCK-70-X-%E7%BE%8A%E5%B9%B4%E9%99%90%E5%AE%9A%E7%B3%BB%E5%88%97%E4%BD%8E%E5%B8%AE%E6%AC%BE11.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/converse-2",
-   "lang": "en",
-   "relatedBrands": [
-    "CONVERSE"
-   ]
-  },
-  {
-   "id": 25,
+   "id": 31,
    "title": "Hartcopy Flips the Polka Dots on Its adidas Hyperboost Run",
    "source": "Nice Kicks",
    "date": "2026-12-21",
@@ -341,7 +421,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 26,
+   "id": 32,
    "title": "New Balance’s Spring-Worthy Dad Shoe Is (Almost) in Full Bloom",
    "source": "Highsnobiety",
    "date": "2026-12-21",
@@ -354,96 +434,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 27,
-   "title": "Only Y-3 Can Make a Distorted adidas Shoe Look This Luxe",
-   "source": "Highsnobiety",
-   "date": "2026-12-21",
-   "content": "adidas Y-3 releases new Tokyo Warped sneakers in fresh colorways like black/off-white. Here's everything on the drop.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/adidas-y-3-tokyo-warped/",
-   "lang": "en",
-   "relatedBrands": [
-    "ADIDAS"
-   ]
-  },
-  {
-   "id": 28,
-   "title": "Nike Gave Its Thicc Running Shoe a BBL (Big Beautiful Logo)",
-   "source": "Highsnobiety",
-   "date": "2026-12-21",
-   "content": "Nike's Vomero Plus running shoe gets a \"Natural\" makeover complete with an oversized logo.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/nike-vomero-plus-natural/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 29,
-   "title": "Nike's Brand-New Dad Shoe Is a Saucy Air Max Wannabe",
-   "source": "Highsnobiety",
-   "date": "2026-12-21",
-   "content": "Nike debuts the Triax Fire, a new stylishly chunky sneaker that resembles running models from the brand's past.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/nike-triax-fire/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 30,
-   "title": "Nike’s Running-Coded Skate Shoe Is Fuzzy in All the Right Places",
-   "source": "Highsnobiety",
-   "date": "2026-12-21",
-   "content": "Nike SB releases a new PS8 \"Pear\" skate shoe, featuring bold hairy suede details. It's one of the best-looking problem-solvers yet.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/nike-sb-ps8-pear/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 31,
-   "title": "This Inaugural Jordan Pays Homage to Six Rings",
-   "source": "Highsnobiety",
-   "date": "2026-12-21",
-   "content": "Arriving in Spring 2027, the Air Jordan 1 Low Summit White/New Slate ties Michael Jordan’s first model back to his full six-ring run.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/air-jordan-1-low-summit-white-new-slate/",
-   "lang": "en",
-   "relatedBrands": [
-    "JORDAN"
-   ]
-  },
-  {
-   "id": 32,
-   "title": "Nike’s Original Sneaker Is Having a Material Moment",
-   "source": "Highsnobiety",
-   "date": "2026-12-21",
-   "content": "Nike revisits its original Moon Shoe with a satin-covered special edition, pairing archival running-shoe design with a dressier finish.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/nike-moon-shoe-og-se-satin/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
    "id": 33,
-   "title": "Dr. Martens Is Not Goatin' Around This Lunar New Year",
-   "source": "Highsnobiety",
-   "date": "2026-12-21",
-   "content": "Dr. Martens celebrates the Year of the Goat with a Lunar New Year collection of boots, shoes, and accessories featuring festive red and gold details.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/dr-martens-lunar-new-year/",
-   "lang": "en",
-   "relatedBrands": []
-  },
-  {
-   "id": 34,
    "title": "Friday Finds: MTA Air Max 95s, a $100 Satoshi Alternative and $500 New Balances",
    "source": "Nice Kicks",
    "date": "2026-12-18",
@@ -456,7 +447,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 35,
+   "id": 34,
    "title": "247 and PUMA Return With the Deviate NITRO Elite 4 and Deviate Pure NITRO",
    "source": "Nice Kicks",
    "date": "2026-12-17",
@@ -469,7 +460,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 36,
+   "id": 35,
    "title": "The Best Nike Vomero Styles for Every Rotation",
    "source": "Nice Kicks",
    "date": "2026-12-17",
@@ -482,7 +473,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 37,
+   "id": 36,
    "title": "Buyer’s Guide: The Best Nike Air Force 1s Available Right Now",
    "source": "Nice Kicks",
    "date": "2026-12-15",
@@ -495,7 +486,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 38,
+   "id": 37,
    "title": "Holiday Shopping Made Easy With adidas and Amazon Prime",
    "source": "Nice Kicks",
    "date": "2026-12-09",
@@ -508,7 +499,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 39,
+   "id": 38,
    "title": "Chi McBride Was One of Us",
    "source": "Nice Kicks",
    "date": "2026-12-09",
@@ -521,7 +512,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 40,
+   "id": 39,
    "title": "Why PUMA Stopped Adapting Marathon Shoes for HYROX",
    "source": "Nice Kicks",
    "date": "2026-12-04",
