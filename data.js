@@ -1,5 +1,5 @@
 window.SNEAKER_DATA = {
- "updatedAt": "2026-12-22 01:26",
+ "updatedAt": "2026-12-22 12:59",
  "sources": {
   "releases": "Sole Retriever (JSON-LD)",
   "news": [
@@ -20,15 +20,49 @@ window.SNEAKER_DATA = {
   "JORDAN",
   "NEW BALANCE",
   "NIKE",
-  "PUMA",
-  "TIMBERLAND",
-  "UGG",
-  "VANS"
+  "PUMA"
  ],
  "releases": [],
  "news": [
   {
    "id": 1,
+   "title": "A Few Good Kids x Nike Air Force 1 ’01 最新「Gorge Green」聯乘鞋款將於 Boxing Day 正式發售",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-22",
+   "content": "鞋款名稱：A Few Good Kids x Nike Air Force 1 ’01「Gorge Green」配色：Gorge Green/University Gold-Black商品編號：JJ9852-300建議售價：$150 美元發售日期：12 月 26 日發售點：Nike由 Higher Brothers 成員馬思唯與另一位說唱歌手張馳共同創立的中國街頭品牌 A Few Good Kids，首次與 Nike 合作推出 Air Force 1 '01，為這款 2000 年代初期的經典球場鞋款注入獨特風格。這雙運動鞋以昔日的 ’01 輪廓為基礎，採用了 2000 年代初期 Air Force 1 標誌性的圓潤短鞋頭及厚實比例設計。採用「Gorge Green/University Gold-Black」配色，皮革鞋面呼應 AFGK 標誌性的綠色調，並以稍暗的同色系佈滿枝葉圖案——在最初的報導中被描述為楓葉，並與此次「Rising, Together」聯乘概念下成都公路天橋上的攀藤植物相呼應。兩側飾有鮮明對比的 University Gold Swoosh 標誌，標準的 Gorge Green 鞋帶穿過同色鞋帶扣，並附有額外的黃色和紅色鞋帶選擇。內部採用紅色毛巾布內襯包覆鞋領，而底部的黑色中底點綴著黃色 AIR 字樣，並以纖細的金色縫線勾勒出輪廓。靠近鞋跟處綴有立體的黑色 AFGK 標誌並拼出「a few Good kids」字樣，兩腳鞋舌標籤分別寫上「THIS IS LIFE」和「THIS IS ATTITUDE」，而紅色鞋墊上則印有環形的 AFGK 字母。每個綠色鞋跟拉環上均繡有 Nike Air 標誌。每對鞋還額外附送紅、黃兩色鞋帶，讓穿著人士可替換原有的同色系綠色鞋帶。敬請設定提醒，並密切留意 Hypebeast Drops 掌握最新發售情報。 View this post on Instagram A post shared by HYPEBEAST (@hypebeast) Click here to view full gallery at Hypeb",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fa-few-good-kids-nike-air-force-1-01-gorge-green-university-gold-black-jj9852-300-release-info.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/a-few-good-kids-nike-air-force-1-01-gorge-green-university-gold-black-jj9852-300-release-info",
+   "lang": "zh",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 2,
+   "title": "MERRELL x Hender Scheme Unveil First Collaboration Shoe",
+   "source": "Hypebeast",
+   "date": "2026-12-22",
+   "content": "The JUNGLE MOC SE x Hender Scheme, the first collaborative model from US outdoor brand MERRELL and Ryo Kashiwazaki's Hender Scheme, has arrived.This model reconstructs MERRELL's classic JUNGLE MOC, which debuted in 1998, through Hender Scheme's craftsmanship and leather shoe design.The upper uses chrome-tanned smooth leather known for its rich expression. The toe, polished to bring out a shine, features a medallion, incorporating dress shoe elements into the outdoor shoe silhouette. Additionally, the side stretch gore has been changed to a zipper, paired with a cowhide tassel pull.Furthermore, accented by an ecru zipper tape and contrasting heel lining, it features the vegetable-tanned leather branding part \"tick tag\"—which develops a patina over time—also used in Hender Scheme's inline collection. Hender Scheme's distinctive use of materials and design details are reflected down to the ",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2Fmerrell-x-hender-scheme-collaboration-release-FT.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/merrell-x-hender-scheme-collaboration-release",
+   "lang": "en",
+   "relatedBrands": []
+  },
+  {
+   "id": 3,
+   "title": "A Few Good Kids To Release Its Nike Air Force 1 ’01 “Gorge Green” Collab This Boxing Day",
+   "source": "Hypebeast",
+   "date": "2026-12-22",
+   "content": "Name: A Few Good Kids x Nike Air Force 1 ’01 “Gorge Green”Colorway: Gorge Green/University Gold-BlackSKU: JJ9852-300MSRP: $150 USDRelease Date: December 26Where to Buy: NikeA Few Good Kids, the Chinese streetwear label founded by Higher Brothers’ Ma Siwei and fellow rapper Zhang Chi's, is making its Nike debut on the Air Force 1 '01, adding its own spin to the early-2000s take on the court classic. Built on the archival ’01 silhouette, the sneaker adopts the rounder, stubbier toe box and chunkier proportions associated with early-2000s Forces.Coated in a “Gorge Green/University Gold-Black” colorway, the leather upper leans into AFGK’s signature green palette with all-over tonal leaf-and-stalk prints rendered in a slightly darker shade — described as maple leaves in initial coverage and linked to the climbing ivy along Chengdu’s highway overpasses under the collaboration’s “Rising, Togeth",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F21%2Fa-few-good-kids-nike-air-force-1-01-gorge-green-university-gold-black-jj9852-300-release-info.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/a-few-good-kids-nike-air-force-1-01-gorge-green-university-gold-black-jj9852-300-release-info",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 4,
    "title": "Converse 全新絲絨 All Star Kungfu Slip-On 鞋款登場：從老虎換成飛龍",
    "source": "Hypebeast 中文",
    "date": "2026-12-21",
@@ -41,7 +75,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 2,
+   "id": 5,
    "title": "Supreme x Dr. Martens 全新聯乘 1461 3-Eye 鞋款發佈",
    "source": "Hypebeast 中文",
    "date": "2026-12-21",
@@ -52,7 +86,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 3,
+   "id": 6,
    "title": "Nike Air Force 1 Low '01「Valentine's Day」滿佈心形糖果圖案",
    "source": "Hypebeast 中文",
    "date": "2026-12-21",
@@ -65,7 +99,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 4,
+   "id": 7,
    "title": "Nike 在 Air Force 1「Taupe/Black」上巧妙隱藏同色系迷彩",
    "source": "Hypebeast 中文",
    "date": "2026-12-21",
@@ -78,7 +112,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 5,
+   "id": 8,
    "title": "mita sneakers 與 Herringbone Footwear 為 KEEN UNEEK LOAFER WK 注入精緻格調",
    "source": "Hypebeast 中文",
    "date": "2026-12-21",
@@ -89,7 +123,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 6,
+   "id": 9,
    "title": "Nike 推出 2027 年情人節專屬 Dunk Low 全紅心形糖果設計",
    "source": "Hypebeast 中文",
    "date": "2026-12-21",
@@ -102,7 +136,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 7,
+   "id": 10,
    "title": "Nike 睽違 18 年重新帶回 Air Max 95「Green Mist」並換上 Big Bubble 配置",
    "source": "Hypebeast 中文",
    "date": "2026-12-21",
@@ -115,7 +149,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 8,
+   "id": 11,
    "title": "黑影與麂皮交織：New Balance 992 Made in USA 全新「Faded Poppy」配色",
    "source": "Hypebeast 中文",
    "date": "2026-12-21",
@@ -128,7 +162,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 9,
+   "id": 12,
    "title": "據報 Teyana Taylor x Air Jordan 16 全新聯乘鞋款將於 2027 年秋季登場",
    "source": "Hypebeast 中文",
    "date": "2026-12-21",
@@ -142,7 +176,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 10,
+   "id": 13,
    "title": "6PM 首度攜手 Nike 為聯乘鞋款注入絎縫奢華細節",
    "source": "Hypebeast 中文",
    "date": "2026-12-21",
@@ -155,7 +189,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 11,
+   "id": 14,
    "title": "Nike Air Force 1 Low「Valentine’s Day」捨棄粉色換上黑色漆皮",
    "source": "Hypebeast 中文",
    "date": "2026-12-21",
@@ -168,20 +202,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 12,
-   "title": "NOCTA 與 Nike 重新演繹 Air Max BW 最新「Dusty Cactus」配色",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-21",
-   "content": "摘要 繼「Black/White」配色的諜照流出後，NOCTA 與 Nike 曝光了 Air Max BW「Dusty Cactus」，作為預計於 2027 年登場的多款配色之一這款鞋型與 Grime 音樂及英國球鞋文化緊密相連，以雙色藍色皮革鞋身搭配鮮艷的橙色 Swoosh、後跟 NOCTA 標誌，以及銀色鞋墊這款球鞋預計將於 2027 年春季以男女通用尺碼推出，售價為 $150 美元，屆時可經由 NOCTA、Nike 及指定零售商發售 名稱：NOCTA x Nike Air Max BW「Dusty Cactus」配色：Dusty Cactus/Safety OrangeSKU：IW7854-300建議售價：$150 美元發售日期：2027 年春季發售點： NikeNOCTA 和 Nike 正透過 NOCTA x Nike Air Max BW「Dusty Cactus」進一步擴展雙方的合作關係。在透過 Drake 旗下的 NOCTA 支線推出一系列原創鞋款（最近期的包括 Hot Step Terra 和 Air Modmax）之後，是次聯乘將目光轉向了 Air Max 系列中較為經典的鞋型。繼早前曝光的「Black/White」配色圖片後，「Dusty Cactus」版本讓大家能一覽定於 2027 年推出的多款 Air Max BW 新作之一。Air Max BW 在英國廣受歡迎，與 Grime 音樂有著密切的關係，而 Drake 正好是這類型音樂的擁躉。這款鞋型亦曾出現在 Dizzee Rascal 的首張專輯《Boy in da Corner》封面上。皮革鞋面以兩種深淺不一的藍色為定調：較深沉的色調包覆鞋身下方的大部分區域，而較明亮的淺藍色則點綴於鞋頭、鞋舌和鞋帶上。鮮豔的橙色覆蓋了 Swoosh 標誌，帶來讓人聯想到 Miami Dolphins 配色的鮮明對比。至於聯乘細節方面，NOCTA 標誌出現在鞋跟後方以及銀色鞋墊上，其位置與「Black/White」版本上的設計如出一轍。NOCTA x Nike Air Max BW「Dusty Cactus」預計",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fnocta-nike-air-max-bw-dusty-cactus-iw7854-300-first-look-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/nocta-nike-air-max-bw-dusty-cactus-iw7854-300-first-look-release-info",
-   "lang": "zh",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 13,
+   "id": 15,
    "title": "Action Bronson’s New Balance 2811 “Brushwolf” Is an Exclusive Access Release",
    "source": "Hypebeast",
    "date": "2026-12-21",
@@ -194,7 +215,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 14,
+   "id": 16,
    "title": "Converse Swaps Tigers for Dragons on the Velvet All Star Kungfu Slip-On",
    "source": "Hypebeast",
    "date": "2026-12-21",
@@ -207,7 +228,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 15,
+   "id": 17,
    "title": "Supreme and Dr. Martens Rework the 1461 3-Eye Shoe With a Woven Leather Upper",
    "source": "Hypebeast",
    "date": "2026-12-21",
@@ -218,7 +239,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 16,
+   "id": 18,
    "title": "Candy Hearts Cover the Nike Air Force 1 Low '01 \"Valentine's Day\"",
    "source": "Hypebeast",
    "date": "2026-12-21",
@@ -231,7 +252,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 17,
+   "id": 19,
    "title": "Nike Hides Tonal Camo in Plain Sight on the Air Force 1 “Taupe/Black”",
    "source": "Hypebeast",
    "date": "2026-12-21",
@@ -244,7 +265,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 18,
+   "id": 20,
    "title": "mita sneakers and Herringbone Footwear Put a Refined Spin on KEEN’s UNEEK LOAFER WK",
    "source": "Hypebeast",
    "date": "2026-12-21",
@@ -255,7 +276,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 19,
+   "id": 21,
    "title": "Nike Covers the Dunk Low in All-Red Candy Hearts for Valentine's Day 2027",
    "source": "Hypebeast",
    "date": "2026-12-21",
@@ -268,7 +289,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 20,
+   "id": 22,
    "title": "Nike Revives the Air Max 95 \"Green Mist\" With Big Bubble Tooling After 18 Years",
    "source": "Hypebeast",
    "date": "2026-12-21",
@@ -281,7 +302,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 21,
+   "id": 23,
    "title": "Shadow and Suede Collide on the New Balance 992 Made in USA \"Faded Poppy\"",
    "source": "Hypebeast",
    "date": "2026-12-21",
@@ -294,7 +315,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 22,
+   "id": 24,
    "title": "Converse Launches Year of the Sheep Limited-Edition Collection",
    "source": "Hypebeast",
    "date": "2026-12-21",
@@ -304,34 +325,6 @@ window.SNEAKER_DATA = {
    "lang": "en",
    "relatedBrands": [
     "CONVERSE"
-   ]
-  },
-  {
-   "id": 23,
-   "title": "Teyana Taylor Reportedly Has an Air Jordan 16 Collab Arriving Fall 2027",
-   "source": "Hypebeast",
-   "date": "2026-12-21",
-   "content": "Summary Teyana Taylor is reportedly teaming up with Jordan Brand for an Air Jordan 16 following the success of 'One Battle After Another' and her \"Concrete Rose\" Air Jordan 3No images have surfaced yet, but Aviator Grey, Old Royal, and University Orange are listed for the rumored release with inspiration details still unknownThe collaboration is expected to arrive in Fall 2027 at Nike and select Jordan Brand accounts, retailing at $255 USD Name: Teyana Taylor x Air Jordan 16Colorway: Aviator Grey/Old Royal-University OrangeSKU: JU4622-001MSRP: $255 USDRelease Date: Fall 2027Where to Buy: NikeTeyana Taylor and Jordan Brand are reportedly prepping a collaborative Air Jordan 16 for Fall 2027. According to KicksFinder, the rumored collaboration follows the success of One Battle After Another and the recent release of Taylor’s \"Concrete Rose\" Air Jordan 3.No images of the pair have surfaced a",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F20%2Fteyana-taylor-air-jordan-16-aviator-grey-old-royal-university-orange-ju4622-001-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/teyana-taylor-air-jordan-16-aviator-grey-old-royal-university-orange-ju4622-001-release-info",
-   "lang": "en",
-   "relatedBrands": [
-    "JORDAN",
-    "NIKE",
-    "UGG"
-   ]
-  },
-  {
-   "id": 24,
-   "title": "Timberland and SEGA Announce Third Collaboration with Limited-Edition 35th Anniversary Items",
-   "source": "Hypebeast",
-   "date": "2026-12-21",
-   "content": "Timberland, the outdoor lifestyle brand born on the American East Coast, has announced its third collaboration with SEGA, a leading Japanese game maker. This time, as a special pack commemorating the 35th anniversary of the Sonic game series, the brand will launch its iconic 6-inch Premium Waterproof Boots and graphic T-shirts.For this collaboration, a limited-edition visual of Classic Sonic wearing Timberland's iconic yellow boots was created. Sonic and the yellow boots, which have appeared in previous collaborations between the two, are expressed in a new way to mark the 35th anniversary. The boots, limited to 150 pairs worldwide, are engraved with the Classic Sonic and logo drawn exclusively for this occasion. The shoelaces feature a blue reminiscent of Sonic, and a hangtag adorned with the limited-edition visual and logo is also included. The price is 39,600 yen.On the other hand, th",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2Ftimberland-sega-3rd-collabo-release-info-ft.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/timberland-sega-3rd-collabo-release-info",
-   "lang": "en",
-   "relatedBrands": [
-    "TIMBERLAND"
    ]
   },
   {
@@ -349,6 +342,71 @@ window.SNEAKER_DATA = {
   },
   {
    "id": 26,
+   "title": "New Balance’s Spring-Worthy Dad Shoe Is (Almost) in Full Bloom",
+   "source": "Highsnobiety",
+   "date": "2026-12-21",
+   "content": "New Balance's 992 \"Faded Poppy\" is a half black, half pastel orange take on the famous dad shoe.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/new-balance-992-faded-poppy/",
+   "lang": "en",
+   "relatedBrands": [
+    "NEW BALANCE"
+   ]
+  },
+  {
+   "id": 27,
+   "title": "Only Y-3 Can Make a Distorted adidas Shoe Look This Luxe",
+   "source": "Highsnobiety",
+   "date": "2026-12-21",
+   "content": "adidas Y-3 releases new Tokyo Warped sneakers in fresh colorways like black/off-white. Here's everything on the drop.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/adidas-y-3-tokyo-warped/",
+   "lang": "en",
+   "relatedBrands": [
+    "ADIDAS"
+   ]
+  },
+  {
+   "id": 28,
+   "title": "Nike Gave Its Thicc Running Shoe a BBL (Big Beautiful Logo)",
+   "source": "Highsnobiety",
+   "date": "2026-12-21",
+   "content": "Nike's Vomero Plus running shoe gets a \"Natural\" makeover complete with an oversized logo.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/nike-vomero-plus-natural/",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 29,
+   "title": "Nike's Brand-New Dad Shoe Is a Saucy Air Max Wannabe",
+   "source": "Highsnobiety",
+   "date": "2026-12-21",
+   "content": "Nike debuts the Triax Fire, a new stylishly chunky sneaker that resembles running models from the brand's past.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/nike-triax-fire/",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 30,
+   "title": "Nike’s Running-Coded Skate Shoe Is Fuzzy in All the Right Places",
+   "source": "Highsnobiety",
+   "date": "2026-12-21",
+   "content": "Nike SB releases a new PS8 \"Pear\" skate shoe, featuring bold hairy suede details. It's one of the best-looking problem-solvers yet.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/nike-sb-ps8-pear/",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 31,
    "title": "This Inaugural Jordan Pays Homage to Six Rings",
    "source": "Highsnobiety",
    "date": "2026-12-21",
@@ -361,7 +419,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 27,
+   "id": 32,
    "title": "Nike’s Original Sneaker Is Having a Material Moment",
    "source": "Highsnobiety",
    "date": "2026-12-21",
@@ -374,7 +432,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 28,
+   "id": 33,
    "title": "Dr. Martens Is Not Goatin' Around This Lunar New Year",
    "source": "Highsnobiety",
    "date": "2026-12-21",
@@ -385,82 +443,16 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 29,
-   "title": "Nike's Outdoorsy Mule Becomes an Ode to Oregonian Nature",
-   "source": "Highsnobiety",
-   "date": "2026-12-21",
-   "content": "The ACG Rufus takes on one of sneaker culture’s most meaningful storytelling canvases in the form of the Nike ACG Rufus Doernbecher Charlye Cosgrove.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/nike-acg-rufus-doernbecher-charlye-cosgrove/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 30,
-   "title": "The Fiery Air Max 1/97 Is Back & Even Bolder Than Before",
-   "source": "Highsnobiety",
-   "date": "2026-12-21",
-   "content": "The Nike Air Max 1/97 Doernbecher Owen Flint hands the runner over to a young designer with a story worth wearing.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/nike-air-max-1-97-doernbecher-owen-flint/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 31,
-   "title": "Vans’ Best-Looking Trail Sneaker Is a FTP Flex Now",
-   "source": "Highsnobiety",
-   "date": "2026-12-21",
-   "content": "FTP's next Vans collab is clean OTW Crosspath XC trail sneaker with reflective details, Cordura, & Vibram.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/ftp-vans-otw-crosspath-xc/",
-   "lang": "en",
-   "relatedBrands": [
-    "VANS"
-   ]
-  },
-  {
-   "id": 32,
-   "title": "Even in a Ballerina ‘Fit, This Flat adidas Shoe Stays True to Itself",
-   "source": "Highsnobiety",
-   "date": "2026-12-21",
-   "content": "The adidas Tokyo Ruche is a new scrunched satin ballet-style sneaker that keeps its laces. Here's everything on the drop.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/adidas-tokyo-ruche/",
-   "lang": "en",
-   "relatedBrands": [
-    "ADIDAS"
-   ]
-  },
-  {
-   "id": 33,
-   "title": "Nike’s Timberland-Coded Forces Are Ridiculously Clean",
-   "source": "Highsnobiety",
-   "date": "2026-12-21",
-   "content": "Nike's Air Force 1 Low appear with hiking boot-style details & a clean \"Black/Taupe\" colorway. It's like a Timberland boot in AF1 form.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/nike-air-force-1-low-black-taupe/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE",
-    "TIMBERLAND"
-   ]
-  },
-  {
    "id": 34,
-   "title": "Nike’s Signature Skate Shoe Has No Business Looking This Good",
-   "source": "Highsnobiety",
-   "date": "2026-12-21",
-   "content": "The Nike SB Nyjah 4 skate shoe returns in a clean \"Summit White\" colorway. Here's everything on the release.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/nike-sb-nyjah-4-summit-white/",
+   "title": "Friday Finds: MTA Air Max 95s, a $100 Satoshi Alternative and $500 New Balances",
+   "source": "Nice Kicks",
+   "date": "2026-12-18",
+   "content": "Holiday heat, Virgil reprints, a Three Amigos oddity and the fanciest grey 991 yet. The post Friday Finds: MTA Air Max 95s, a $100 Satoshi Alternative and $500 New Balances appeared first on Nice Kicks .",
+   "image": "https://www.nicekicks.com/files/2026/12/friday-finds-04-01-nike-basketball-christmas-pack.jpg",
+   "link": "https://www.nicekicks.com/friday-finds-mta-air-max-95s-a-100-satoshi-alternative-and-500-new-balances/",
    "lang": "en",
    "relatedBrands": [
-    "NIKE"
+    "NEW BALANCE"
    ]
   },
   {
@@ -539,32 +531,6 @@ window.SNEAKER_DATA = {
    "lang": "en",
    "relatedBrands": [
     "PUMA"
-   ]
-  },
-  {
-   "id": 41,
-   "title": "Friday Finds: Moonwalk Loafers, Goblin Goadomes and the Return of the Sneaker Wedge",
-   "source": "Nice Kicks",
-   "date": "2026-12-04",
-   "content": "Post-holiday steals, a sole-swapped Flyknit, a rookie in rare Jordans and the shoes MJ first moonwalked in. The post Friday Finds: Moonwalk Loafers, Goblin Goadomes and the Return of the Sneaker Wedge appeared first on Nice Kicks .",
-   "image": "https://www.nicekicks.com/files/2026/12/friday-finds-02-04-goadome-low-green-goblin.jpg",
-   "link": "https://www.nicekicks.com/friday-finds-moonwalk-loafers-goblin-goadomes-and-the-return-of-the-sneaker-wedge/",
-   "lang": "en",
-   "relatedBrands": [
-    "JORDAN"
-   ]
-  },
-  {
-   "id": 42,
-   "title": "Ducks of a Feather and Nike SB Celebrate Oregon’s Legendary Traditions",
-   "source": "Nice Kicks",
-   "date": "2026-12-03",
-   "content": "Ducks of a Feather is bringing Oregon Ducks pride to the skate scene with two limited-edition Nike SB Dunk colorways created in partnership with… The post Ducks of a Feather and Nike SB Celebrate Oregon’s Legendary Traditions appeared first on Nice Kicks .",
-   "image": "https://www.nicekicks.com/files/2026/11/DOAF-x-Nike-SB-Dunk-_-Flight-Club-x-GOAT-HERO-1-scaled.jpg",
-   "link": "https://www.nicekicks.com/ducks-of-a-feather-nike-sb-pack/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
    ]
   }
  ]
