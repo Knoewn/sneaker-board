@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22 23:27",
+ "updatedAt": "2026-12-23 12:15",
  "sources": {
   "releases": "Sole Retriever (JSON-LD)",
   "news": [
@@ -17,16 +17,31 @@
  "brands": [
   "ADIDAS",
   "ASICS",
+  "BIRKENSTOCK",
   "CONVERSE",
   "HOKA",
   "NEW BALANCE",
   "NIKE",
-  "PUMA"
+  "PUMA",
+  "UGG"
  ],
  "releases": [],
  "news": [
   {
    "id": 1,
+   "title": "YEEZY 超高筒靴款 AB-01 將於聖誕日正式登場",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-22",
+   "content": "摘要 YEEZY AB-01 將於 12 月 25 日太平洋時間上午 10 時 / 東部時間下午 1 時登場這款黑色靴款結合填充鞋領、圓頭設計與厚實鋸齒大底YEEZY 亦同步上架黑與啡色調的 BB-11 外套、YS-02 拖鞋以及 TC-02 大衣 YEEZY AB-01 的鞋帶由前掌一直延伸至膝蓋下方。根據 YEEZY 官方產品頁面 顯示，這雙全黑靴款將於太平洋時間 12 月 25 日上午 10 時（東岸時間下午 1 時）正式發售。在官方產品照片中，YEEZY 將這雙靴款配搭黑色貼身長褲作造型示範。從側面看，一道弧形縫線由鞋跟一路向上延伸至鞋帶位置，令高聳的靴身側幅保留近乎毫無綴飾的極簡視覺效果。而腳踝以下的輪廓比例則迎來變化。鞋帶朝圓渾的鞋頭方向逐漸收窄，帶有粗獷坑紋的厚實鞋底向上包覆靴款前端，加厚鞋領則巧妙地落在鞋舌頂部下方。AB-01 是 YEEZY 最新陣容 中僅有的兩款鞋履之一。與之形成強烈對比的另一鞋款，是扁平露趾設計的啡色 YS-02 拖鞋。此外，品牌亦同步上架了一件黑色 TC-02 長大衣，以及分別提供黑色與啡色選擇的 BB-11 外套。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fyeezy-ab-01-black-boot-christmas-release-date-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/yeezy-ab-01-black-boot-christmas-release-date",
+   "lang": "zh",
+   "relatedBrands": [
+    "ADIDAS"
+   ]
+  },
+  {
+   "id": 2,
    "title": "Drake 主理 NOCTA x Nike Air Modmax 最新「Volt」與「Black/Light Racer Blue」配色率先曝光",
    "source": "Hypebeast 中文",
    "date": "2026-12-22",
@@ -39,7 +54,7 @@
    ]
   },
   {
-   "id": 2,
+   "id": 3,
    "title": "Nike 24.7 恢復靴陣容新增「Baroque Brown/Seal Brown」版本",
    "source": "Hypebeast 中文",
    "date": "2026-12-22",
@@ -53,7 +68,7 @@
    ]
   },
   {
-   "id": 3,
+   "id": 4,
    "title": "HOKA 推出全新 Bondi 10 跑鞋將極致緩震性能再度昇華",
    "source": "Hypebeast 中文",
    "date": "2026-12-22",
@@ -66,7 +81,7 @@
    ]
   },
   {
-   "id": 4,
+   "id": 5,
    "title": "率先預覽 FIDAN NOVRUZOVA x adidas Originals「STAN SMITH LO PRO」鞋款",
    "source": "Hypebeast 中文",
    "date": "2026-12-22",
@@ -79,7 +94,7 @@
    ]
   },
   {
-   "id": 5,
+   "id": 6,
    "title": "A Few Good Kids x Nike Air Force 1 ’01 最新「Gorge Green」聯乘鞋款將於 Boxing Day 正式發售",
    "source": "Hypebeast 中文",
    "date": "2026-12-22",
@@ -92,7 +107,20 @@
    ]
   },
   {
-   "id": 6,
+   "id": 7,
+   "title": "YEEZY’s Towering AB-01 Boot Drops on Christmas Day",
+   "source": "Hypebeast",
+   "date": "2026-12-22",
+   "content": "Summary The YEEZY AB-01 launches December 25 at 10 a.m. PT / 1 p.m. ETThe black boot pairs a padded collar with a rounded toe and a thick lug soleYEEZY has also listed the BB-11 jacket in black and brown, the YS-02 slide and the TC-02 coat The laces on YEEZY’s AB-01 run from the forefoot to just below the knee. The black boot arrives December 25 at 10 a.m. PT / 1 p.m. ET, according to YEEZY.In YEEZY’s November lookbook for Season 01, a model wears black lace-up boots with a cropped bomber and slim trousers tucked into the shafts. The AB-01 product photos give a closer look at the curved seam that sweeps from the heel toward the laces, leaving the tall side panel almost completely bare.Below the ankle, the proportions change. The laces taper toward a bulbous toe, and the heavily treaded sole wraps up around the front of the boot. A padded collar sits just below the top of the tongue.The A",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F22%2Fyeezy-ab-01-black-boot-christmas-release-date-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/yeezy-ab-01-black-boot-christmas-release-date",
+   "lang": "en",
+   "relatedBrands": [
+    "ADIDAS"
+   ]
+  },
+  {
+   "id": 8,
    "title": "Drake’s NOCTA x Nike Air Modmax Surfaces in “Volt” and “Black/Light Racer Blue”",
    "source": "Hypebeast",
    "date": "2026-12-22",
@@ -105,7 +133,7 @@
    ]
   },
   {
-   "id": 7,
+   "id": 9,
    "title": "Nike Adds a “Baroque Brown/Seal Brown” Variant to its 24.7 Recovery Boot Lineup",
    "source": "Hypebeast",
    "date": "2026-12-22",
@@ -119,7 +147,7 @@
    ]
   },
   {
-   "id": 8,
+   "id": 10,
    "title": "HOKA Doubles Down on Maximalist Cushioning With the Bondi 10",
    "source": "Hypebeast",
    "date": "2026-12-22",
@@ -132,7 +160,7 @@
    ]
   },
   {
-   "id": 9,
+   "id": 11,
    "title": "Here's Your First Look at the FIDAN NOVRUZOVA x adidas Originals \"STAN SMITH LO PRO\"",
    "source": "Hypebeast",
    "date": "2026-12-22",
@@ -145,7 +173,7 @@
    ]
   },
   {
-   "id": 10,
+   "id": 12,
    "title": "MERRELL x Hender Scheme Unveil First Collaboration Shoe",
    "source": "Hypebeast",
    "date": "2026-12-22",
@@ -156,7 +184,7 @@
    "relatedBrands": []
   },
   {
-   "id": 11,
+   "id": 13,
    "title": "A Few Good Kids To Release Its Nike Air Force 1 ’01 “Gorge Green” Collab This Boxing Day",
    "source": "Hypebeast",
    "date": "2026-12-22",
@@ -169,7 +197,87 @@
    ]
   },
   {
-   "id": 12,
+   "id": 14,
+   "title": "PUMA and Another Cotton Lab Bring Back the Deviate Pure NITRO",
+   "source": "Nice Kicks",
+   "date": "2026-12-22",
+   "content": "Eight minutes. That’s how long PUMA says the Another Cotton Lab Deviate Pure NITRO lasted when it debuted around the Berlin Marathon in September,… The post PUMA and Another Cotton Lab Bring Back the Deviate Pure NITRO appeared first on Nice Kicks .",
+   "image": "https://www.nicekicks.com/files/2026/12/1-hero-puma-another-cotton-lab-deviate-pure-nitro-1.jpg",
+   "link": "https://www.nicekicks.com/puma-and-another-cotton-lab-bring-back-the-deviate-pure-nitro/",
+   "lang": "en",
+   "relatedBrands": [
+    "PUMA"
+   ]
+  },
+  {
+   "id": 15,
+   "title": "adidas’ “Birkenstock” Clog’s Having a Good Fuzzy Hair Day",
+   "source": "Highsnobiety",
+   "date": "2026-12-22",
+   "content": "adidas releases a fuzzy suede version of its Birkenstock-style Adimules. Here's everything on the \"Silver Green\" pair.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/adidas-adimule-silver-green/",
+   "lang": "en",
+   "relatedBrands": [
+    "ADIDAS",
+    "BIRKENSTOCK"
+   ]
+  },
+  {
+   "id": 16,
+   "title": "adidas’ Creamy Suede Mary Jane Is Still Cute, Extra Clean",
+   "source": "Highsnobiety",
+   "date": "2026-12-22",
+   "content": "The adidas Tokyo MJ \"Ivory\" marries a suede construction with a tonal cream colorway for a super-suave ballerina sneaker.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/adidas-tokyo-mj-ivory/",
+   "lang": "en",
+   "relatedBrands": [
+    "ADIDAS"
+   ]
+  },
+  {
+   "id": 17,
+   "title": "Nike's Newest Dunk-Style Skate Shoe Is a Beautiful Brown Banger",
+   "source": "Highsnobiety",
+   "date": "2026-12-22",
+   "content": "Nike SB releases a \"Baroque Brown\" version of its Code 58 sneaker. The results? The perfect brown skate shoe with no gimmicks.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/nike-sb-code-58-baroque-brown/",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 18,
+   "title": "Nike’s Military-Coded Air Max Is a High-Rank Flex",
+   "source": "Highsnobiety",
+   "date": "2026-12-22",
+   "content": "Nike's Air Max 90 Premium sneaker lands in \"Newsprint,\" which results in this satisfying rugged green spin.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/nike-air-max-90-newsprint/",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE",
+    "UGG"
+   ]
+  },
+  {
+   "id": 19,
+   "title": "Nike's OG Shoe Looks Even Better as an “Aged” Leather Sneaker",
+   "source": "Highsnobiety",
+   "date": "2026-12-22",
+   "content": "Nike's Moon Shoe \"Black/Linen\" is a vintage-style leather take that looks straight from the archives.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/nike-moon-shoe-black-linen/",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 20,
    "title": "ASICS’ GEL-SJ33 Has 33 Reasons to Move Differently",
    "source": "Highsnobiety",
    "date": "2026-12-22",
@@ -182,7 +290,7 @@
    ]
   },
   {
-   "id": 13,
+   "id": 21,
    "title": "adidas' GORE-TEX Hiking Sneaker Has Its Priorities Straight",
    "source": "Highsnobiety",
    "date": "2026-12-22",
@@ -195,59 +303,7 @@
    ]
   },
   {
-   "id": 14,
-   "title": "Only Y-3 Can Make a Distorted adidas Shoe Look This Luxe",
-   "source": "Highsnobiety",
-   "date": "2026-12-22",
-   "content": "adidas Y-3 releases new Tokyo Warped sneakers in fresh colorways like black/off-white. Here's everything on the drop.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/adidas-y-3-tokyo-warped/",
-   "lang": "en",
-   "relatedBrands": [
-    "ADIDAS"
-   ]
-  },
-  {
-   "id": 15,
-   "title": "Nike Gave Its Thicc Running Shoe a BBL (Big Beautiful Logo)",
-   "source": "Highsnobiety",
-   "date": "2026-12-22",
-   "content": "Nike's Vomero Plus running shoe gets a \"Natural\" makeover complete with an oversized logo.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/nike-vomero-plus-natural/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 16,
-   "title": "Nike's Brand-New Dad Shoe Is a Saucy Air Max Wannabe",
-   "source": "Highsnobiety",
-   "date": "2026-12-22",
-   "content": "Nike debuts the Triax Fire, a new stylishly chunky sneaker that resembles running models from the brand's past.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/nike-triax-fire/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 17,
-   "title": "Nike’s Running-Coded Skate Shoe Is Fuzzy in All the Right Places",
-   "source": "Highsnobiety",
-   "date": "2026-12-22",
-   "content": "Nike SB releases a new PS8 \"Pear\" skate shoe, featuring bold hairy suede details. It's one of the best-looking problem-solvers yet.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/nike-sb-ps8-pear/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 18,
+   "id": 22,
    "title": "Converse 全新絲絨 All Star Kungfu Slip-On 鞋款登場：從老虎換成飛龍",
    "source": "Hypebeast 中文",
    "date": "2026-12-21",
@@ -260,7 +316,7 @@
    ]
   },
   {
-   "id": 19,
+   "id": 23,
    "title": "Supreme x Dr. Martens 全新聯乘 1461 3-Eye 鞋款發佈",
    "source": "Hypebeast 中文",
    "date": "2026-12-21",
@@ -271,7 +327,7 @@
    "relatedBrands": []
   },
   {
-   "id": 20,
+   "id": 24,
    "title": "Nike Air Force 1 Low '01「Valentine's Day」滿佈心形糖果圖案",
    "source": "Hypebeast 中文",
    "date": "2026-12-21",
@@ -284,7 +340,7 @@
    ]
   },
   {
-   "id": 21,
+   "id": 25,
    "title": "Nike 在 Air Force 1「Taupe/Black」上巧妙隱藏同色系迷彩",
    "source": "Hypebeast 中文",
    "date": "2026-12-21",
@@ -297,7 +353,7 @@
    ]
   },
   {
-   "id": 22,
+   "id": 26,
    "title": "mita sneakers 與 Herringbone Footwear 為 KEEN UNEEK LOAFER WK 注入精緻格調",
    "source": "Hypebeast 中文",
    "date": "2026-12-21",
@@ -308,7 +364,7 @@
    "relatedBrands": []
   },
   {
-   "id": 23,
+   "id": 27,
    "title": "Nike 推出 2027 年情人節專屬 Dunk Low 全紅心形糖果設計",
    "source": "Hypebeast 中文",
    "date": "2026-12-21",
@@ -321,20 +377,7 @@
    ]
   },
   {
-   "id": 24,
-   "title": "Nike 睽違 18 年重新帶回 Air Max 95「Green Mist」並換上 Big Bubble 配置",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-21",
-   "content": "摘要 繼 2009 年與「Fresh Mint」一同首次亮相後，Nike 時隔 18 年再度重現 Air Max 95「Green Mist」鞋款保留了靈感源自「Neon」的灰色鞋側面板和黑色中底，並融入偏藍調的薄荷綠點綴與 Big Bubble 氣墊配置該鞋款將於 2027 年春季在指定 Nike Sportswear 零售商及 Nike.com 發售，售價為 $190 美元 鞋款名稱： Nike Air Max 95「Green Mist」配色： White/Black-Anthracite-Green Mist款式代碼： JU4622-001建議售價： $190 美元發布日期： 2027 年春季發售點： NikeNike 在睽違 18 年後重新帶回 Air Max 95「Green Mist」。此復刻鞋款最初於 2009 年與「Fresh Mint」版本一同發布，隨後「Fresh Mint」曾於 2019 年及 2026 年初兩度回歸。而在是次回歸消息傳出前不久，亦有報道指 Nike 將於 2027 年帶回 JD Sports 獨佔的 Air Max 95「Neptune」。在外觀上，從兩側的灰色調到黑色中底，「Green Mist」保留了許多最初讓「Neon」大受歡迎的細節。將兩者放在一起比較，「Fresh Mint」看起來偏綠，而「Green Mist」在鞋帶環、Swoosh 刺繡標誌及 Air 氣墊上的薄荷色調則偏藍。仍然保留着 2009 年版本的收藏家，將會立刻注意到 Air 氣墊尺寸上的最大升級。在此次復刻中，Nike 沿用了 2025 年為慶祝鞋款誕生 30 周年而帶回的 Big Bubble 配置。Nike Air Max 95「Green Mist」將於 2027 年春季回歸。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fnike-air-max-95-green-mist-hm4740-104-teaser-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/nike-air-max-95-green-mist-hm4740-104-teaser-release-info",
-   "lang": "zh",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 25,
+   "id": 28,
    "title": "Action Bronson’s New Balance 2811 “Brushwolf” Is an Exclusive Access Release",
    "source": "Hypebeast",
    "date": "2026-12-21",
@@ -347,7 +390,7 @@
    ]
   },
   {
-   "id": 26,
+   "id": 29,
    "title": "Converse Swaps Tigers for Dragons on the Velvet All Star Kungfu Slip-On",
    "source": "Hypebeast",
    "date": "2026-12-21",
@@ -360,7 +403,7 @@
    ]
   },
   {
-   "id": 27,
+   "id": 30,
    "title": "Supreme and Dr. Martens Rework the 1461 3-Eye Shoe With a Woven Leather Upper",
    "source": "Hypebeast",
    "date": "2026-12-21",
@@ -371,7 +414,7 @@
    "relatedBrands": []
   },
   {
-   "id": 28,
+   "id": 31,
    "title": "Candy Hearts Cover the Nike Air Force 1 Low '01 \"Valentine's Day\"",
    "source": "Hypebeast",
    "date": "2026-12-21",
@@ -384,7 +427,7 @@
    ]
   },
   {
-   "id": 29,
+   "id": 32,
    "title": "Nike Hides Tonal Camo in Plain Sight on the Air Force 1 “Taupe/Black”",
    "source": "Hypebeast",
    "date": "2026-12-21",
@@ -397,18 +440,7 @@
    ]
   },
   {
-   "id": 30,
-   "title": "mita sneakers and Herringbone Footwear Put a Refined Spin on KEEN’s UNEEK LOAFER WK",
-   "source": "Hypebeast",
-   "date": "2026-12-21",
-   "content": "Name: KEEN x mita sneakers x Herringbone Footwear UNEEK Loafer WKColorway: Black/Star WhiteSKU: 1034200MSRP: ¥28,600 JPY (approx. $177 USD)Release Date: January 2, 2027Where to Buy: mita, Herringbone FootwearKEEN, mita sneakers and Herringbone Footwear have joined forces on a special edition of the UNEEK LOAFER WK – KEEN's take on the classic penny loafer.Combining trail-ready utility with dressier aesthetic cues, the hybrid penny loafer reimagines the signature “two cords and one sole” upper structure of KEEN’s open-air UNEEK through traditional loafer styling. Arriving in a “Black/Star White\" monochromatic palette, the design wraps a black braided-cord construction around a loafer-style forefoot, upgrading the central vamp with ostrich-embossed leather for a pebbled, luxe finish that contrasts against the woven cord texture. Thicker-than-usual stitchwork frames the upper, lending a tac",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F21%2Fkeen-mita-sneakers-herringbone-footwear-uneek-loafer-wk-1034200-black-star-white-collaboration-release-info-0.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/keen-mita-sneakers-herringbone-footwear-uneek-loafer-wk-1034200-black-star-white-collaboration-release-info",
-   "lang": "en",
-   "relatedBrands": []
-  },
-  {
-   "id": 31,
+   "id": 33,
    "title": "Hartcopy Flips the Polka Dots on Its adidas Hyperboost Run",
    "source": "Nice Kicks",
    "date": "2026-12-21",
@@ -421,20 +453,7 @@
    ]
   },
   {
-   "id": 32,
-   "title": "New Balance’s Spring-Worthy Dad Shoe Is (Almost) in Full Bloom",
-   "source": "Highsnobiety",
-   "date": "2026-12-21",
-   "content": "New Balance's 992 \"Faded Poppy\" is a half black, half pastel orange take on the famous dad shoe.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/new-balance-992-faded-poppy/",
-   "lang": "en",
-   "relatedBrands": [
-    "NEW BALANCE"
-   ]
-  },
-  {
-   "id": 33,
+   "id": 34,
    "title": "Friday Finds: MTA Air Max 95s, a $100 Satoshi Alternative and $500 New Balances",
    "source": "Nice Kicks",
    "date": "2026-12-18",
@@ -447,7 +466,7 @@
    ]
   },
   {
-   "id": 34,
+   "id": 35,
    "title": "247 and PUMA Return With the Deviate NITRO Elite 4 and Deviate Pure NITRO",
    "source": "Nice Kicks",
    "date": "2026-12-17",
@@ -460,7 +479,7 @@
    ]
   },
   {
-   "id": 35,
+   "id": 36,
    "title": "The Best Nike Vomero Styles for Every Rotation",
    "source": "Nice Kicks",
    "date": "2026-12-17",
@@ -473,7 +492,7 @@
    ]
   },
   {
-   "id": 36,
+   "id": 37,
    "title": "Buyer’s Guide: The Best Nike Air Force 1s Available Right Now",
    "source": "Nice Kicks",
    "date": "2026-12-15",
@@ -486,7 +505,7 @@
    ]
   },
   {
-   "id": 37,
+   "id": 38,
    "title": "Holiday Shopping Made Easy With adidas and Amazon Prime",
    "source": "Nice Kicks",
    "date": "2026-12-09",
@@ -499,7 +518,7 @@
    ]
   },
   {
-   "id": 38,
+   "id": 39,
    "title": "Chi McBride Was One of Us",
    "source": "Nice Kicks",
    "date": "2026-12-09",
@@ -509,19 +528,6 @@
    "lang": "en",
    "relatedBrands": [
     "NIKE"
-   ]
-  },
-  {
-   "id": 39,
-   "title": "Why PUMA Stopped Adapting Marathon Shoes for HYROX",
-   "source": "Nice Kicks",
-   "date": "2026-12-04",
-   "content": "PUMA's VP of Innovation explains why the brand started from scratch, which station exposes every weakness in a shoe, and why the launch moved up from 2027. The post Why PUMA Stopped Adapting Marathon Shoes for HYROX appeared first on Nice Kicks .",
-   "image": "https://www.nicekicks.com/files/2026/11/puma-hybrid-rcn-hyrox-nitro-elite-camo-on-foot-1-scaled.jpg",
-   "link": "https://www.nicekicks.com/puma-hybrid-rcn-hyrox-romain-girard-interview/",
-   "lang": "en",
-   "relatedBrands": [
-    "PUMA"
    ]
   }
  ]
