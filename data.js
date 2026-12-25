@@ -1,5 +1,5 @@
 window.SNEAKER_DATA = {
- "updatedAt": "2026-12-24 23:17",
+ "updatedAt": "2026-12-25 12:01",
  "sources": {
   "releases": "Sole Retriever (JSON-LD)",
   "news": [
@@ -28,6 +28,54 @@ window.SNEAKER_DATA = {
  "news": [
   {
    "id": 1,
+   "title": "Timothée Chalamet 與 adidas 以 UltraBOOST 鞋底打造《Dune》專屬靴款",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-25",
+   "content": "Timothée Chalamet 度身訂製的 adidas Sand Walker 輪廓取材自 《Dune》 中 Fremen 蒸餾服所搭配的靴款。皮革鞋面下方搭載了 adidas UltraBOOST 標誌性的顆粒發泡鞋底。據 《GQ》 報導，Chalamet 與其造型師 Taylor McNeill 為 《Dune: Part Three》 宣傳活動，特別與 adidas 合作設計此靴款。寬大的皮革綁帶環繞腳踝，另一塊裁片則向下延伸至腳背，以取代外露鞋帶。圖中所示的黑色版本以 House Harkonnen 的工業母星 Giedi Prime 命名。綠色版本則呼應 Paul Atreides 成長之地 Caladan 的蓊鬱地貌。至於作為電影核心的沙漠星球 Arrakis，adidas 將駝色、啡色與亮銀色巧妙結合。Chalamet 先前曾參與 adidas「Backyard Legends」世界盃廣告企劃。品牌向 《GQ》 透露，這三款配色均為該演員專屬打造。目前尚未公布任何發售資訊。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fadidas-timothee-chalamet-dune-sand-walker-giedi-prime-00.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/timothee-chalamet-adidas-sand-walker-dune-part-three-custom-boots",
+   "lang": "zh",
+   "relatedBrands": [
+    "ADIDAS"
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Timothée Chalamet and adidas Built a 'Dune' Boot on an UltraBOOST Sole",
+   "source": "Hypebeast",
+   "date": "2026-12-25",
+   "content": "Summary Timothée Chalamet and stylist Taylor McNeill co-designed the Sand Walker with adidas for the Dune: Part Three press tour.The leather boot pairs a strap closure with an UltraBOOST sole.adidas made the boots exclusively for Chalamet, with no retail release announced. Timothée Chalamet’s custom adidas Sand Walker borrows its shape from the boots worn with Fremen stillsuits in Dune. Beneath the leather upper sits the distinctive pebbled foam sole of the adidas UltraBOOST.Chalamet and his stylist Taylor McNeill worked with adidas to design the boot for the Dune: Part Three press tour, according to GQ. A broad leather strap wraps across the ankle, while a second panel runs down the instep in place of exposed laces.The black pair pictured here takes its name from Giedi Prime, the industrial homeworld of House Harkonnen. The green version nods to the lush landscape of Caladan, where Paul",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F24%2Fadidas-timothee-chalamet-dune-sand-walker-giedi-prime-00.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/timothee-chalamet-adidas-sand-walker-dune-part-three-custom-boots",
+   "lang": "en",
+   "relatedBrands": [
+    "ADIDAS"
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Jaylen Brown 計劃與 ANTA 合作將 741 推向全球，同時保留全資擁有權",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-24",
+   "content": "Jaylen Brown 在 12 月 17 日重返 Philadelphia 76ers 陣容時，穿上了一雙黑色的 ANTA 運動鞋。一周後，雙方詳細說明了這次轉變對其自家鞋履品牌 741 Performance 的意義。Brown 將保留 741 的 100% 擁有權，同時利用 ANTA 的工廠及分銷網絡在全球銷售該品牌。據ESPN 的 Shams Charania報道，這項多年合作計劃亦讓 Brown 擔任 ANTA Basketball 的首席創新總監。House of Heat報道指出，雙方目前仍在商討最終細節。擁有權是 Brown 當初選擇獨立發展的原因。當他在 2024 年推出 741 時，公司表示他為了保留創作控制權，拒絕了超過 $5,000 萬美元的代言合約。上圖的黑色運動鞋正是他為 741 設計的首款簽名鞋款。根據Complex報道，Brown 與 ANTA 的目標是在 2027 年中推出首批合作產品。目前雙方尚未展示任何聯乘鞋款。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fjaylen-brown-741-anta-rover-archive-00.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/jaylen-brown-anta-741-performance-ownership-partnership",
+   "lang": "zh",
+   "relatedBrands": []
+  },
+  {
+   "id": 4,
+   "title": "Mountain Research 與 wander .etc 攜手推出全新「Wannabe Hiker」鞋款",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-24",
+   "content": "名稱： Mountain Research by A.M. x wander .etc Wannabe Hiker 鞋款配色： 啡色編號： MTR4536零售價： 41,800 日圓發售日期： 2026 年 12 月 25 日中午 12 時（日本標準時間）發售地點： 東京 .....Research GENERAL STORE 及 UNITED ARROWS & SONS在 Mountain Research 與 wander .etc 的首個合作企劃中，最引人注目的登山裝備或許是那款背囊。裡面塞滿了繩索與色彩鮮豔的包袱，體積幾乎與背著它的人一樣大。將視線移至雙腳，兩個品牌將其首度推出的鞋款命名為「Wannabe Hiker」。從上方俯視，這對低筒鞋款宛如傳統登山靴。銀色 D 型扣環沿著啡色鞋面排列，點綴著被稱為 kiltie 的流蘇飾片。從側面看，這家印尼品牌的標誌性弧形鞋底則成為焦點，一路延伸至鞋頭，賦予鞋款圓潤的輪廓。隨附的兩組鞋帶能改變流蘇的展露程度。紅色寬鞋帶幾乎覆蓋整個鞋舌，而藍色圓形鞋帶則會露出更多深色鞋面。兩款鞋帶均會包含在鞋盒內。此啡色版本為兩間東京門店獨家發售，提供 40 至 45 碼選擇。對於身在紐約準備搶購的買家而言，日本發售的當地中午時間，即為美東時間 12 月 24 日晚上 10 時。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fmountain-research-wander-etc-wannabe-hiker-00.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/mountain-research-wander-etc-wannabe-hiker-shoes-brown-mtr4536-release",
+   "lang": "zh",
+   "relatedBrands": []
+  },
+  {
+   "id": 5,
    "title": "PSG 將 Eiffel Tower 藏於 Nike Air Force 1 鞋舌標籤之中",
    "source": "Hypebeast 中文",
    "date": "2026-12-24",
@@ -40,7 +88,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 2,
+   "id": 6,
    "title": "Nike 為 Moon Shoe 換上全新「Reflective」反光面貌",
    "source": "Hypebeast 中文",
    "date": "2026-12-24",
@@ -53,7 +101,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 3,
+   "id": 7,
    "title": "穿上 SEGA 官方授權 Metal Sonic 高筒波鞋，超越街頭所有人",
    "source": "Hypebeast 中文",
    "date": "2026-12-24",
@@ -64,7 +112,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 4,
+   "id": 8,
    "title": "HOKA Speedgoat 7 GTX 全新「Asteroid/Galactic Grey」單色配置登場",
    "source": "Hypebeast 中文",
    "date": "2026-12-24",
@@ -77,7 +125,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 5,
+   "id": 9,
    "title": "某處正值「23:00 JST」：Jordan Brand 推出以東京為靈感的復古系列",
    "source": "Hypebeast 中文",
    "date": "2026-12-24",
@@ -91,7 +139,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 6,
+   "id": 10,
    "title": "Air Jordan 1 Mid SE 最新高級「Black Croc Swoosh」版本登場",
    "source": "Hypebeast 中文",
    "date": "2026-12-24",
@@ -105,7 +153,29 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 7,
+   "id": 11,
+   "title": "Jaylen Brown Plans To Take 741 Global With ANTA While Keeping Full Ownership",
+   "source": "Hypebeast",
+   "date": "2026-12-24",
+   "content": "Summary Jaylen Brown and ANTA have announced plans for a multiyear partnership.Brown would retain full ownership of 741 Performance and its intellectual property.The first collaborative products are expected in mid-2027. Jaylen Brown wore a pair of black ANTA sneakers when he returned to the Philadelphia 76ers lineup on December 17. A week later, the two sides have laid out what that switch means for his own footwear company, 741 Performance.Brown would keep 100% of 741 while tapping ANTA’s factories and distribution network to sell the brand globally. ESPN’s Shams Charania reports that the multiyear partnership also gives Brown a role as chief innovation officer of ANTA Basketball. House of Heat reports that the companies are still working out the final terms.Ownership was the reason Brown went independent in the first place. When he launched 741 in 2024, the company said he had passed ",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F24%2Fjaylen-brown-741-anta-rover-archive-00.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/jaylen-brown-anta-741-performance-ownership-partnership",
+   "lang": "en",
+   "relatedBrands": []
+  },
+  {
+   "id": 12,
+   "title": "Mountain Research and wander .etc Lace Up the “Wannabe Hiker”",
+   "source": "Hypebeast",
+   "date": "2026-12-24",
+   "content": "Summary Mountain Research by A.M. teamed up with Indonesia’s wander .etc for the first time.The shoe combines metal D-rings and a fringed tongue with a curved sneaker sole.Each pair comes with flat red laces and round blue ones. Name: Mountain Research by A.M. x wander .etc Wannabe Hiker ShoesColorway: BrownSKU: MTR4536Retail Price: ¥41,800 JPYRelease Date: December 25, 2026, 12 p.m. JSTWhere to Buy: .....Research GENERAL STORE and UNITED ARROWS & SONS in TokyoThe most convincing piece of hiking gear in Mountain Research and wander .etc’s first campaign together might be the backpack. Stuffed with rope and brightly colored bundles, it’s nearly as big as the person carrying it. Down at pavement level, the two brands are calling their debut shoe the “Wannabe Hiker.”From above, the low-cut pair looks like a traditional mountain boot. Silver D-rings run up the brown upper, framing a fringed ",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F24%2Fmountain-research-wander-etc-wannabe-hiker-00.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/mountain-research-wander-etc-wannabe-hiker-shoes-brown-mtr4536-release",
+   "lang": "en",
+   "relatedBrands": []
+  },
+  {
+   "id": 13,
    "title": "PSG Hides the Eiffel Tower in the Nike Air Force 1’s Tongue Label",
    "source": "Hypebeast",
    "date": "2026-12-24",
@@ -118,7 +188,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 8,
+   "id": 14,
    "title": "Nike Gives the Moon Shoe a Full “Reflective” Makeover",
    "source": "Hypebeast",
    "date": "2026-12-24",
@@ -131,7 +201,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 9,
+   "id": 15,
    "title": "Outrun Everyone on the Block With Sega’s Officially Licensed Metal Sonic High-Tops",
    "source": "Hypebeast",
    "date": "2026-12-24",
@@ -142,7 +212,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 10,
+   "id": 16,
    "title": "HOKA Outfits the Speedgoat 7 GTX in Monochromatic “Asteroid/Galactic Grey”",
    "source": "Hypebeast",
    "date": "2026-12-24",
@@ -156,7 +226,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 11,
+   "id": 17,
    "title": "It's \"23:00 JST\" Somewhere: Jordan Brand Rolls Out a Tokyo-Inspired Retro Pack",
    "source": "Hypebeast",
    "date": "2026-12-24",
@@ -170,7 +240,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 12,
+   "id": 18,
    "title": "The Air Jordan 1 Mid SE Gets a Premium \"Black Croc Swoosh\"",
    "source": "Hypebeast",
    "date": "2026-12-24",
@@ -184,7 +254,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 13,
+   "id": 19,
    "title": "Nike’s All-Purpose Gym Sneaker Is Pulling Its Weight",
    "source": "Highsnobiety",
    "date": "2026-12-24",
@@ -197,7 +267,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 14,
+   "id": 20,
    "title": "Luka Dončić 將 Jordan Luka 6 化繁為簡",
    "source": "Hypebeast 中文",
    "date": "2026-12-23",
@@ -211,7 +281,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 15,
+   "id": 21,
    "title": "Nike 為 Air Max Goadome Low 注入綠色鱷魚紋理",
    "source": "Hypebeast 中文",
    "date": "2026-12-23",
@@ -224,46 +294,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 16,
-   "title": "Nike 將 Air Max 95「Neon」帶到高爾夫球場",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-23",
-   "content": "名稱： Nike Air Max 95 Golf「Neon」配色： 黑色/無煙煤色/淺石墨色/霓虹黃色SKU： HV4696-005建議零售價： ₩269,000 KRW發售日期： 2026 年 12 月 23 日（南韓）發售點： Nike Korea從側面看，要分辨 Nike 全新 Air Max 95 Golf「Neon」與原版跑鞋，最簡單的方法就是觀察鞋頭下方。黑色中底之下露出了一排橡膠鋸齒。翻轉鞋身，變化更加明顯。前掌下方的霓虹黃色條紋上橫跨了兩排凸紋，鞋跟邊緣亦有更多橡膠包裹。這款無釘外底專為抓住草皮而設計，讓球手在揮桿時保持腳部穩定。在鞋面上，熟悉的裁片由炭灰色漸變至淺灰色，霓虹黃色點綴了鞋帶環、鞋跟 Swoosh 標誌以及可見式 Air 氣墊。Nike 在鞋面採用防水合成皮革，方便用家在打完一場球後抹去泥污。此鞋款於 Nike Korea 的定價為 ₩269,000 KRW。美國的發售日期則尚未確認。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fnike-air-max-95-golf-neon-hv4696-005-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/nike-air-max-95-golf-neon-hv4696-005-release-info",
-   "lang": "zh",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 17,
-   "title": "417 EDIFICE x adidas 最新聯乘系列展現豐富質感",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-23",
-   "content": "名稱： 417 EDIFICE x adidas Originals TOKYO「Brown」配色： Brown型號： 待定建議零售價： ¥14,300 JPY（約 $88 USD）發售日期： 現已發售購買點： Rakuten Fashion 417 EDIFICE 與 adidas Originals 攜手合作，為經典 TOKYO 鞋款帶來精緻的 2026 年秋冬演繹。這款運動鞋承襲了復古運動鞋履的傳統，保留其標誌性的運動基因，同時邁向更高級的格調。是次聯乘以俐落、低調的輪廓為核心，展現時尚雋永的感覺。流線型的鞋面採用豐富的紅啡色麂皮包裹，瞬間為鞋款注入季節的溫暖感。為加深視覺對比，設計在結構中加入了鱷魚紋壓花細節。這些充滿質感的重疊層次增添了微妙的立體感，又不會破壞極簡的外觀。最後的金色細節點綴為大地色調帶來低調的奢華感。各種元素相輔相成，將這款復古運動鞋轉化為適合寒冷天氣造型的獨特吸睛單品。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2F417-edifice-x-adidas-originals-tokyo-brown-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/417-edifice-x-adidas-originals-tokyo-brown-release-info",
-   "lang": "zh",
-   "relatedBrands": [
-    "ADIDAS"
-   ]
-  },
-  {
-   "id": 18,
-   "title": "Nike LeBron 24 最新「Year of the Goat」配色以紫紅漸變耀眼登場",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-23",
-   "content": "鞋款名稱：Nike LeBron 24「Year of the Goat」配色：Spiritual Purple/Saturn Gold-College Red-SailSKU：IX0391-500建議售價：$215 美元發售日期：12 月 31 日（中國）、2027 年 2 月 5 日（美國）發售點：NikeNike LeBron 24「Year of the Goat」將 LeBron James 最新簽名鞋款化作農曆新年的煙花盛宴。從官方圖片可見，此籃球鞋款以 Spiritual Purple、Saturn Gold、College Red 及 Sail 構成，將節日元素巧妙融入色彩、鞋帶孔與鞋舌設計之中。色彩是這雙 LeBron 24 訴說故事的主力，漸層設計由深紫色過渡至紅色，讓人聯想到煙花綻放一刻的夜空，為鞋款注入動感。Sail 則為原本飽和度極高的調色盤帶來較為柔和的米白點綴。金屬感細節將主題延伸至鞋帶系統，每個鞋帶孔均以金色圓環包邊。這些圓環沿著鞋眼排列，在深色調的背景下猶如一連串小型煙火爆發。這項巧妙運用功能區的設計，使鞋帶孔成為鞋款最具代表性的圖案細節之一。鞋舌上的「羊」字標誌，將生肖主題表露無遺。其位置讓標誌成為視覺焦點，同時不會與漸層色彩互相干擾。此鞋款亦隸屬於 Nike 2027 年更龐大的「Year of the Goat」系列，該系列結合了火羊與海浪、太陽等圖案元素。設定提醒，搶先在 Hypebeast Drops 掌握最新發售情報。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2FFTNike-LeBron-24-Year-of-the-Goat-IX0391-500-Release-Info.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/nike-lebron-24-year-of-the-goat-ix0391-500-release-info",
-   "lang": "zh",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 19,
+   "id": 22,
    "title": "Luka Dončić Strips the Jordan Luka 6 Back to Basics",
    "source": "Hypebeast",
    "date": "2026-12-23",
@@ -278,52 +309,13 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 20,
+   "id": 23,
    "title": "Nike Gives the Air Max Goadome Low a Green Croc Finish",
    "source": "Hypebeast",
    "date": "2026-12-23",
    "content": "Summary The Nike Air Max Goadome Low has surfaced in “Cosmic Bonsai”Dark green croc-embossed leather wraps the low-cut upper above a black lug soleSneaker Wars lists a possible January 4 release, but Nike has yet to confirm timing Name: Nike Air Max Goadome Low “Cosmic Bonsai”Colorway: Cosmic Bonsai/Cosmic Bonsai/BlackSKU: IV4517-300Release Date: TBCWhere to Buy: NikeNike has traded the bright yellow of its “Vivid Sulfur” Air Max Goadome Low for a deep green. On the new “Cosmic Bonsai” pair, the green leather looks almost black until the light catches the raised edges of the scales.The embossed pattern runs from the toe box to the heel, stopping just short of the smooth green collar. Round green laces run through holes punched straight into the leather, leaving a tiny metallic Swoosh near the heel as the only flash of hardware. The sole still gives away the Goadome’s roots as a boot. A r",
    "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F23%2Fnike-air-max-goadome-low-cosmic-bonsai-iv4517-300-000.jpg?w=800&cbr=1&q=90&fit=max",
    "link": "https://hypebeast.com/2026/12/nike-air-max-goadome-low-cosmic-bonsai-iv4517-300-release-info",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 21,
-   "title": "Nike Takes the Air Max 95 “Neon” to the Golf Course",
-   "source": "Hypebeast",
-   "date": "2026-12-23",
-   "content": "Name: Nike Air Max 95 Golf “Neon”Colorway: Black/Anthracite/Light Graphite/Neon YellowSKU: HV4696-005MSRP: ₩269,000 KRWRelease Date: December 23, 2026 (South Korea)Where to Buy: Nike KoreaFrom the side, the easiest way to tell Nike’s new Air Max 95 Golf “Neon” from the original runner is to look just below the toe. A row of rubber teeth peeks out from beneath the black midsole.Flip the shoe over and the change is more pronounced. Two rows of lugs run across a neon yellow strip under the forefoot, with more rubber wrapping the edges of the heel. The spikeless tread is designed to grip the turf and keep the foot steady through a swing.Up top, the familiar panels fade from charcoal to light gray, with neon yellow picking out the lace loops, heel Swoosh and visible Air units. Nike uses water-resistant synthetic leather on the upper so mud wipes off after a round.Nike Korea lists the pair at ",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F23%2Fnike-air-max-95-golf-neon-hv4696-005-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/nike-air-max-95-golf-neon-hv4696-005-release-info",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 22,
-   "title": "417 EDIFICE’s Latest adidas Collaboration Is All About Texture",
-   "source": "Hypebeast",
-   "date": "2026-12-23",
-   "content": "Name: 417 EDIFICE x adidas Originals TOKYO \"Brown\"Colorway: BrownSKU: TBCMSRP: ¥14,300 JPY (approx. $88 USD)Release Date: Available NowWhere to Buy: Rakuten Fashion417 EDIFICE has teamed up with adidas Originals for a refined Fall/Winter 2026 take on the archival TOKYO silhouette. Rooted in the legacy of classic vintage sports footwear, the sneaker keeps its defining athletic DNA while stepping into a more elevated space.The collaboration centers on a sharp, low-profile shape that feels sleek and timeless. Wrapping the streamlined upper is a rich, reddish-brown suede that immediately gives the pair seasonal warmth. To deepen the visual contrast, the design introduces crocodile-embossed accents across the construction. These textured overlays add subtle dimension without overwhelming the minimalist profile.Finishing touches of gold detailing bring a quiet sense of luxury to the earthy pal",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F23%2F417-edifice-x-adidas-originals-tokyo-brown-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/417-edifice-x-adidas-originals-tokyo-brown-release-info",
-   "lang": "en",
-   "relatedBrands": [
-    "ADIDAS"
-   ]
-  },
-  {
-   "id": 23,
-   "title": "The Nike LeBron 24 \"Year of the Goat\" Explodes in Purple and Red",
-   "source": "Hypebeast",
-   "date": "2026-12-23",
-   "content": "Name: Nike LeBron 24 “Year of the Goat”Colorway: Spiritual Purple/Saturn Gold-College Red-SailSKU: IX0391-500MSRP: $215 USDRelease Date: December 31 (China), February 5, 2027 (US)Where to Buy: NikeThe Nike LeBron 24 \"Year of the Goat\" turns LeBron James' latest signature shoe into a fireworks display for Lunar New Year. Official images show the basketball model in Spiritual Purple, Saturn Gold, College Red and Sail, with its festive references built into the color, eyelets and tongue.Color does most of the storytelling on the LeBron 24, starting with a gradient that shifts from deep purple into red. The transition evokes a night sky at the moment a firework goes off, giving the pair its sense of movement. Sail brings a softer, off-white note to an otherwise saturated palette.Metallic-inspired accents carry the theme into the lacing system, where each opening is outlined by a gold ring. R",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F23%2FFTNike-LeBron-24-Year-of-the-Goat-IX0391-500-Release-Info.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/nike-lebron-24-year-of-the-goat-ix0391-500-release-info",
    "lang": "en",
    "relatedBrands": [
     "NIKE"
@@ -342,17 +334,6 @@ window.SNEAKER_DATA = {
   },
   {
    "id": 25,
-   "title": "Your Wishlist Just Got a Winter Sale Extension (You're Welcome)",
-   "source": "Highsnobiety",
-   "date": "2026-12-23",
-   "content": "GOAT’s Winter Sale 2026 brings together sneakers, apparel, accessories, and collectibles, with select styles marked down by up to 50%.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/goat-winter-sales/",
-   "lang": "en",
-   "relatedBrands": []
-  },
-  {
-   "id": 26,
    "title": "PUMA and Another Cotton Lab Bring Back the Deviate Pure NITRO",
    "source": "Nice Kicks",
    "date": "2026-12-22",
@@ -365,7 +346,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 27,
+   "id": 26,
    "title": "Hartcopy Flips the Polka Dots on Its adidas Hyperboost Run",
    "source": "Nice Kicks",
    "date": "2026-12-21",
@@ -378,7 +359,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 28,
+   "id": 27,
    "title": "Friday Finds: MTA Air Max 95s, a $100 Satoshi Alternative and $500 New Balances",
    "source": "Nice Kicks",
    "date": "2026-12-18",
@@ -391,7 +372,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 29,
+   "id": 28,
    "title": "247 and PUMA Return With the Deviate NITRO Elite 4 and Deviate Pure NITRO",
    "source": "Nice Kicks",
    "date": "2026-12-17",
@@ -404,7 +385,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 30,
+   "id": 29,
    "title": "The Best Nike Vomero Styles for Every Rotation",
    "source": "Nice Kicks",
    "date": "2026-12-17",
@@ -417,7 +398,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 31,
+   "id": 30,
    "title": "Buyer’s Guide: The Best Nike Air Force 1s Available Right Now",
    "source": "Nice Kicks",
    "date": "2026-12-15",
@@ -430,7 +411,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 32,
+   "id": 31,
    "title": "Holiday Shopping Made Easy With adidas and Amazon Prime",
    "source": "Nice Kicks",
    "date": "2026-12-09",
