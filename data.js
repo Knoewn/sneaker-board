@@ -1,5 +1,5 @@
 window.SNEAKER_DATA = {
- "updatedAt": "2026-12-25 23:22",
+ "updatedAt": "2026-12-26 11:59",
  "sources": {
   "releases": "Sole Retriever (JSON-LD)",
   "news": [
@@ -27,6 +27,19 @@ window.SNEAKER_DATA = {
  "news": [
   {
    "id": 1,
+   "title": "Bottega Veneta Snuggle 腳踝靴展現反摺 Intrecciato 編織細節",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-26",
+   "content": "名稱：Bottega Veneta Snuggle Ankle Boots配色：Light Cocoa/Bark/Bark, Obsidian Blue/Black/Black型號： A00J5RV7JE11687, A00J5RV7JE12481建議零售價：$1,500 美元發售日期：現已發售發售渠道：Bottega VenetaBottega Veneta 全新推出的 Snuggle 腳踝靴名副其實，將羽毛填充物融入尼龍與麂皮製成的絎縫鞋面中。此全新款式於意大利製造，澎湃的鞋身造型搭配上 Intrecciato 皮革反摺領口。絎縫設計定調了整體的風格，為羽毛填充物帶來視覺上的緩衝效果。麂皮為光滑的尼龍材質增添了柔軟的絨面質感，讓這雙靴款不僅僅像是為雙腳穿上羽絨服。鞋領處正是展現品牌特色的地方，反摺設計讓 Intrecciato 編織皮革完美呈現。數十年來，這款編織設計一直是 Bottega Veneta 的標誌，讓靴子無需顯眼的標誌也能宣告其出身。舒適感一直延伸至鞋內，科技布料內裡搭配符合人體工學形狀的緩震鞋墊。Vibram 提供的橡膠外底，以更堅固的基礎支撐起這份柔軟。兩款配色賦予靴款不同風格。Light Cocoa/Bark/Bark 採用溫暖樸實的啡色系，而 Obsidian Blue/Black/Black 則散發更深沉、冷峻的氣息。設定提醒，搶先了解 Hypebeast Drops 即將推出的最新商品。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2FBottega-Veneta-Snuggle-Ankle-Boots-light-cocoa-obsidian-blue-A00J5RV7JE11687-A00J5RV7JE12481-Release-Info.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/bottega-veneta-snuggle-ankle-boots-light-cocoa-obsidian-blue-a00j5rv7je11687-a00j5rv7je12481-release-info",
+   "lang": "zh",
+   "relatedBrands": [
+    "UGG"
+   ]
+  },
+  {
+   "id": 2,
    "title": "INNERRAUM 為 Nike Air Force 1 Low 披上黑色裝甲",
    "source": "Hypebeast 中文",
    "date": "2026-12-25",
@@ -39,7 +52,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 2,
+   "id": 3,
    "title": "帶有 Frank Ocean 旗下品牌 Homer 標誌之迷彩 Prada America’s Cup 曝光",
    "source": "Hypebeast 中文",
    "date": "2026-12-25",
@@ -52,7 +65,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 3,
+   "id": 4,
    "title": "告別終身合約：探討 Kevin Durant 與 Nike 突然解約後的未來動向",
    "source": "Hypebeast 中文",
    "date": "2026-12-25",
@@ -67,7 +80,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 4,
+   "id": 5,
    "title": "Nike 為 Air Max Plus 大量注入「Challenge Red」配色",
    "source": "Hypebeast 中文",
    "date": "2026-12-25",
@@ -80,7 +93,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 5,
+   "id": 6,
    "title": "NOCTA 與 Nike 擴充鞋款陣容，推出 Air Modmax「Volt」配色",
    "source": "Hypebeast 中文",
    "date": "2026-12-25",
@@ -93,7 +106,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 6,
+   "id": 7,
    "title": "消息稱 Nike 將於 2027 年秋季推出 Victor Wembanyama 簽名鞋款 Wemby 1 Totality",
    "source": "Hypebeast 中文",
    "date": "2026-12-25",
@@ -106,7 +119,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 7,
+   "id": 8,
    "title": "Timothée Chalamet 與 adidas 以 UltraBOOST 鞋底打造《Dune》專屬靴款",
    "source": "Hypebeast 中文",
    "date": "2026-12-25",
@@ -119,7 +132,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 8,
+   "id": 9,
    "title": "INNERRAUM Wraps the Nike Air Force 1 Low in Black Armor",
    "source": "Hypebeast",
    "date": "2026-12-25",
@@ -132,7 +145,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 9,
+   "id": 10,
    "title": "A Camo Prada America’s Cup With Frank Ocean’s Homer Branding Surfaces",
    "source": "Hypebeast",
    "date": "2026-12-25",
@@ -145,7 +158,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 10,
+   "id": 11,
    "title": "The Breakup of a Lifetime: What’s Next for Kevin Durant After His Sudden Nike Split?",
    "source": "Hypebeast",
    "date": "2026-12-25",
@@ -160,7 +173,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 11,
+   "id": 12,
    "title": "Nike Goes Heavy on \"Challenge Red\" for the Air Max Plus",
    "source": "Hypebeast",
    "date": "2026-12-25",
@@ -173,7 +186,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 12,
+   "id": 13,
    "title": "NOCTA and Nike Expand Their Footwear Lineup With the Air Modmax \"Volt\"",
    "source": "Hypebeast",
    "date": "2026-12-25",
@@ -187,7 +200,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 13,
+   "id": 14,
    "title": "Nike Reportedly Sets Fall 2027 Debut for Victor Wembanyama's Wemby 1 Totality",
    "source": "Hypebeast",
    "date": "2026-12-25",
@@ -200,7 +213,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 14,
+   "id": 15,
    "title": "Timothée Chalamet and adidas Built a 'Dune' Boot on an UltraBOOST Sole",
    "source": "Hypebeast",
    "date": "2026-12-25",
@@ -213,7 +226,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 15,
+   "id": 16,
    "title": "Caitlin Clark's Nike Shoe Is on the Nice List This Year",
    "source": "Highsnobiety",
    "date": "2026-12-25",
@@ -226,7 +239,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 16,
+   "id": 17,
    "title": "Jaylen Brown 計劃與 ANTA 合作將 741 推向全球，同時保留全資擁有權",
    "source": "Hypebeast 中文",
    "date": "2026-12-24",
@@ -237,7 +250,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 17,
+   "id": 18,
    "title": "Mountain Research 與 wander .etc 攜手推出全新「Wannabe Hiker」鞋款",
    "source": "Hypebeast 中文",
    "date": "2026-12-24",
@@ -248,7 +261,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 18,
+   "id": 19,
    "title": "PSG 將 Eiffel Tower 藏於 Nike Air Force 1 鞋舌標籤之中",
    "source": "Hypebeast 中文",
    "date": "2026-12-24",
@@ -261,7 +274,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 19,
+   "id": 20,
    "title": "Nike 為 Moon Shoe 換上全新「Reflective」反光面貌",
    "source": "Hypebeast 中文",
    "date": "2026-12-24",
@@ -272,17 +285,6 @@ window.SNEAKER_DATA = {
    "relatedBrands": [
     "NIKE"
    ]
-  },
-  {
-   "id": 20,
-   "title": "穿上 SEGA 官方授權 Metal Sonic 高筒波鞋，超越街頭所有人",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-24",
-   "content": "名稱：Sonic the Hedgehog: Metal Sonic Sneakers配色：黑／藍／紅／白SKU：待定建議零售價：$74.99 美元發售日期：現已發售購買點：SEGA ShopSonic the Hedgehog 數十年來奠定了遊戲文化，而他最強勁的對手終於迎來矚目時刻。由 SEGA 官方授權，Metal Sonic Sneakers 將這位經典機械人無所畏懼、勢不可擋的態度注入大膽的高筒輪廓之中。設計以 100% 聚酯纖維帆布鞋面為核心，並綴有致敬這位金屬宿敵的生動圖案。人造皮革鞋頭為整體輪廓增添銳利氣息，而潔白的鞋帶則貫穿綁帶前幅，營造出經典波鞋美學。機能細節讓鞋款隨時準備好迎接各種動態。EVA 橡膠外底從遊戲之夜到日常奔波均能提供可靠的抓地力。內籠方面，加厚鞋領與可拆卸鞋墊確保每一步都帶來持久舒適感。Metal Sonic Sneakers 提供男裝 5 至 13 號及女裝 6.5 至 14.5 號等廣泛尺寸，適合收藏家與日常穿搭者。 View this post on InstagramA post shared by SEGA Shop (@thesegashop) Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fsonic-the-hedgehog-metal-sonic-sneakers-release-info-0000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/sonic-the-hedgehog-metal-sonic-sneakers-release-info",
-   "lang": "zh",
-   "relatedBrands": []
   },
   {
    "id": 21,
@@ -334,17 +336,6 @@ window.SNEAKER_DATA = {
   },
   {
    "id": 25,
-   "title": "Outrun Everyone on the Block With Sega’s Officially Licensed Metal Sonic High-Tops",
-   "source": "Hypebeast",
-   "date": "2026-12-24",
-   "content": "Name: Sonic the Hedgehog: Metal Sonic SneakersColorway: Black/Blue/Red/WhiteSKU: TBCMSRP: $75 USDRelease Date: Available NowWhere to Buy: SEGA ShopSonic the Hedgehog has defined gaming culture for decades, yet his sharpest rival finally claims the spotlight. Officially licensed by SEGA, the Metal Sonic Sneakers channel the cheeky, unstoppable attitude of the iconic robot into a bold high-top silhouette.The design centers on a 100% polyester canvas upper finished with vivid artwork celebrating the metallic nemesis. A faux leather toe cap sharpens the profile with extra edge, while crisp white laces tie the lace-up front together for a classic sneaker aesthetic.Performance details keep the shoe ready for constant motion. An EVA rubber outsole delivers reliable footing from game night to the daily grind. Inside, a padded collar and a removable insole ensure lasting comfort with every step.R",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F24%2Fsonic-the-hedgehog-metal-sonic-sneakers-release-info-0000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/sonic-the-hedgehog-metal-sonic-sneakers-release-info",
-   "lang": "en",
-   "relatedBrands": []
-  },
-  {
-   "id": 26,
    "title": "Stepping Out: What NBA Stars Wore in Their Sneaker Free Agency Debut",
    "source": "Nice Kicks",
    "date": "2026-12-23",
@@ -355,7 +346,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 27,
+   "id": 26,
    "title": "PUMA and Another Cotton Lab Bring Back the Deviate Pure NITRO",
    "source": "Nice Kicks",
    "date": "2026-12-22",
@@ -368,7 +359,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 28,
+   "id": 27,
    "title": "Hartcopy Flips the Polka Dots on Its adidas Hyperboost Run",
    "source": "Nice Kicks",
    "date": "2026-12-21",
@@ -381,7 +372,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 29,
+   "id": 28,
    "title": "Friday Finds: MTA Air Max 95s, a $100 Satoshi Alternative and $500 New Balances",
    "source": "Nice Kicks",
    "date": "2026-12-18",
@@ -394,7 +385,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 30,
+   "id": 29,
    "title": "247 and PUMA Return With the Deviate NITRO Elite 4 and Deviate Pure NITRO",
    "source": "Nice Kicks",
    "date": "2026-12-17",
@@ -407,7 +398,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 31,
+   "id": 30,
    "title": "The Best Nike Vomero Styles for Every Rotation",
    "source": "Nice Kicks",
    "date": "2026-12-17",
@@ -420,7 +411,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 32,
+   "id": 31,
    "title": "Buyer’s Guide: The Best Nike Air Force 1s Available Right Now",
    "source": "Nice Kicks",
    "date": "2026-12-15",
@@ -433,7 +424,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 33,
+   "id": 32,
    "title": "Holiday Shopping Made Easy With adidas and Amazon Prime",
    "source": "Nice Kicks",
    "date": "2026-12-09",
