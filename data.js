@@ -1,5 +1,5 @@
 window.SNEAKER_DATA = {
- "updatedAt": "2026-12-26 11:59",
+ "updatedAt": "2026-12-26 22:35",
  "sources": {
   "releases": "Sole Retriever (JSON-LD)",
   "news": [
@@ -16,6 +16,9 @@ window.SNEAKER_DATA = {
  ],
  "brands": [
   "ADIDAS",
+  "CONVERSE",
+  "JORDAN",
+  "MIZUNO",
   "NEW BALANCE",
   "NIKE",
   "PRADA",
@@ -27,6 +30,36 @@ window.SNEAKER_DATA = {
  "news": [
   {
    "id": 1,
+   "title": "2026 年 5 間日本波鞋店舖實際暢銷鞋款盤點",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-26",
+   "content": "今年日本波鞋市場的兩極化，僅憑幾吋橡膠便能區分。在 BILLY'S ENT，一雙低筒剪裁足以媲美正裝鞋的麂皮 adidas Stan Smith 成為熱賣之選。轉到 atmos pink，最暢銷的波鞋則是一雙採用三層疊加厚底的 Air Jordan 1。這些店舖是向FASHIONSNAP透露 2026 年銷售表現的 5 間零售商之一。由於每間店舖皆針對其自家客群進行報告，因此這些結果比起反映全日本銷量最高的波鞋，更能讓我們了解不同客群的消費足跡。對 atmos pink 而言，女裝 Air Jordan 1 Triple Stack 的吸引力正正在於市面上難以找到同等高度的鞋款。追求增高效果的顧客往往一看見便決定入手。該鞋款的厚底從鞋跟到鞋頭保持平坦，使其比外觀看起來更易於行走。BILLY’S ENT 則將其 Stan Smith Lo Pro 的成功歸功於截然不同的特質：修長輪廓與麂皮鞋面使其能輕鬆融入原本需要搭配皮鞋的造型之中。在 atmos 男裝方面，Nike Air Max 95 Big Bubble Premium「Comet」拔得頭籌。該店表示，這款 90 年代元祖配色同時吸引了資深收藏家，以及剛認識此鞋型的年輕一代。在 mita sneakers，店舖專屬的MAGIC STICK x Mizuno Wave Prophecy LS保持了年中以來的領先地位，該鞋款將針織鞋面與 Mizuno 的鏤空大底結合。而 ABC-MART GRAND STAGE 的女裝暢銷冠軍則是 New Balance U880R，這是一雙汲取 2000 年代風格靈感的網眼與麂皮跑鞋。被問及未來的流行趨勢時，BILLY’S ENT 和 ABC-MART GRAND STAGE 皆點名 Stan Smith 將成為 2027 年的焦點。atmos pink 團隊則看好厚底鞋款將繼續風靡下一年。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fjapan-sneaker-shop-bestsellers-2026-00.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/japan-best-selling-sneakers-2026-atmos-mita-billys-air-max-95",
+   "lang": "zh",
+   "relatedBrands": [
+    "ADIDAS",
+    "JORDAN",
+    "MIZUNO",
+    "NEW BALANCE",
+    "NIKE"
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Nike 推出 Air Foamposite One 全新粉紅「Realtree Camo」配色",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-26",
+   "content": "名稱：Nike Air Foamposite One「Realtree Camo」配色：粉紅西柚／黑SKU：JF4136-600建議售價：$250 美元發售日期：2027 年 3 月 12 日入手渠道：NikeNike 透過 Air Foamposite One 最新「Realtree Camo」配色，將其最具標誌性的籃球鞋款帶入叢林深處。即將登場的新作更為這款模製鞋型創下先河，捨棄傳統的綠色與啡色狩獵色調，換上搶眼的粉紅迷彩設計。整個模製 Foamposite 鞋面被粉紅西柚色的 Realtree 迷彩圖案包覆，靠近鞋跟處更巧妙融入小巧的 Realtree 標誌。為了平衡大膽的印花，鞋舌、鞋帶、鞋領內襯及布質鞋帶孔均採用純黑色調。小巧的 Swoosh 標誌與 Penny Hardaway 標誌性的 1 Cent 徽章點綴了額外的粉紅元素。下方則以黑色外底和外露的碳纖維板，為這個鮮明、高對比的造型完美作結。Nike Air Foamposite One「Realtree Camo」預計將於 2027 年 3 月 12 日透過 Nike 及指定零售商發售。敬請設定提醒，並在 Hypebeast Drops 搶先掌握最新發布資訊。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fnike-air-foamposite-one-pink-realtree-camo-jf4136-600-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/nike-air-foamposite-one-pink-grapefruit-realtree-camo-jf4136-600-release-info",
+   "lang": "zh",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 3,
    "title": "Bottega Veneta Snuggle 腳踝靴展現反摺 Intrecciato 編織細節",
    "source": "Hypebeast 中文",
    "date": "2026-12-26",
@@ -39,7 +72,65 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 2,
+   "id": 4,
+   "title": "What Actually Sold at Five Japanese Sneaker Shops in 2026",
+   "source": "Hypebeast",
+   "date": "2026-12-26",
+   "content": "Summary Nike’s Air Max 95 “Comet” topped men’s sales at atmos, while the Air Jordan 1 Triple Stack led at atmos pinkmita sneakers named its own three-way collaboration with MAGIC STICK and Mizuno as its bestsellerBoth BILLY’S ENT and ABC-MART GRAND STAGE are watching the adidas Stan Smith for 2027 The two sides of Japan’s sneaker market were separated by a few inches of rubber this year. At BILLY’S ENT, a suede adidas Stan Smith cut low enough to pass for a dress shoe was a hit. Over at atmos pink, the best-selling sneaker was an Air Jordan 1 with a triple-stacked platform.The shops were among five retailers that spoke to FASHIONSNAP about what sold in 2026. Each reported on its own customers, so the results tell us more about who shops where than which sneaker sold the most pairs across Japan.For atmos pink, the appeal of the women’s Air Jordan 1 Triple Stack was precisely how hard it w",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F26%2Fjapan-sneaker-shop-bestsellers-2026-00.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/japan-best-selling-sneakers-2026-atmos-mita-billys-air-max-95",
+   "lang": "en",
+   "relatedBrands": [
+    "ADIDAS",
+    "JORDAN",
+    "MIZUNO",
+    "NEW BALANCE",
+    "NIKE",
+    "UGG"
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Nike Unveils the SHAI 002 With a Work Boot-Inspired Toe",
+   "source": "Hypebeast",
+   "date": "2026-12-26",
+   "content": "Summary Nike has confirmed a March 12, 2027 global release for the SHAI 002The molded upper takes its shape from work boots, while the lacing system borrows from soccer cleatsCushlon foam sits underfoot with an Air Zoom unit in the forefoot Name: Nike SHAI 002Release Date: March 12, 2027Where to Buy: Nike and select retailersUpdate (December 26, 2026): Shai Gilgeous-Alexander wanted his next basketball shoe to have what he calls “a steel-toe finish.” For the Nike SHAI 002, the Oklahoma City Thunder guard borrowed the rounded toe of a work boot and carried that shape through a one-piece molded upper.On the orange pair pictured above, ridges sweep back from the forefoot and wrap around the heel, where a dark red logo sits just above the outsole. The laces draw on a different kind of boot. An internal ghillie system modeled on the soccer cleats Gilgeous-Alexander wore growing up pulls the u",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F09%2F18%2Fnike-shai-002-march-2027-00.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/9/nike-shai-002-expected-to-release-in-february-2027-reports",
+   "lang": "en",
+   "relatedBrands": [
+    "CONVERSE",
+    "NIKE"
+   ]
+  },
+  {
+   "id": 6,
+   "title": "Nike Wraps the Air Foamposite One in Pink \"Realtree Camo\"",
+   "source": "Hypebeast",
+   "date": "2026-12-26",
+   "content": "Name: Nike Air Foamposite One “Realtree Camo”Colorway: Pink Grapefruit/BlackSKU: JF4136-600MSRP: $250 USDRelease Date: March 12, 2027Where to Buy: NikeNike is taking one of its most recognizable basketball silhouettes deep into the woods with the Air Foamposite One \"Realtree Camo.\" Marking a first for the molded model, the upcoming drop trades traditional green and brown hunting hues for an eye-catching pink camouflage finish.The entire molded Foamposite upper is wrapped in a Pink Grapefruit Realtree camo graphic, complete with a small Realtree logo worked into the design near the heel. To keep the bold print grounded, the tongue, laces, collar lining, and fabric eyelets arrive in stark black.Additional hits of pink punctuate the small Swooshes and Penny Hardaway's signature 1 Cent emblem. Down below, a black outsole and exposed carbon fiber plate round out the sharp, high-contrast look.",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F26%2Fnike-air-foamposite-one-pink-realtree-camo-jf4136-600-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/nike-air-foamposite-one-pink-grapefruit-realtree-camo-jf4136-600-release-info",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 7,
+   "title": "This Vomero Is Wearing a New CORDURA Winter Coat",
+   "source": "Highsnobiety",
+   "date": "2026-12-26",
+   "content": "Marking the silhouette’s first CORDURA® build, the Nike Zoom Vomero 5 CORDURA® brings the year to an emphatic close.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/nike-zoom-vomero-5-cordura/",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 8,
    "title": "INNERRAUM 為 Nike Air Force 1 Low 披上黑色裝甲",
    "source": "Hypebeast 中文",
    "date": "2026-12-25",
@@ -52,7 +143,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 3,
+   "id": 9,
    "title": "帶有 Frank Ocean 旗下品牌 Homer 標誌之迷彩 Prada America’s Cup 曝光",
    "source": "Hypebeast 中文",
    "date": "2026-12-25",
@@ -65,7 +156,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 4,
+   "id": 10,
    "title": "告別終身合約：探討 Kevin Durant 與 Nike 突然解約後的未來動向",
    "source": "Hypebeast 中文",
    "date": "2026-12-25",
@@ -80,7 +171,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 5,
+   "id": 11,
    "title": "Nike 為 Air Max Plus 大量注入「Challenge Red」配色",
    "source": "Hypebeast 中文",
    "date": "2026-12-25",
@@ -93,7 +184,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 6,
+   "id": 12,
    "title": "NOCTA 與 Nike 擴充鞋款陣容，推出 Air Modmax「Volt」配色",
    "source": "Hypebeast 中文",
    "date": "2026-12-25",
@@ -106,7 +197,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 7,
+   "id": 13,
    "title": "消息稱 Nike 將於 2027 年秋季推出 Victor Wembanyama 簽名鞋款 Wemby 1 Totality",
    "source": "Hypebeast 中文",
    "date": "2026-12-25",
@@ -119,7 +210,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 8,
+   "id": 14,
    "title": "Timothée Chalamet 與 adidas 以 UltraBOOST 鞋底打造《Dune》專屬靴款",
    "source": "Hypebeast 中文",
    "date": "2026-12-25",
@@ -132,7 +223,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 9,
+   "id": 15,
    "title": "INNERRAUM Wraps the Nike Air Force 1 Low in Black Armor",
    "source": "Hypebeast",
    "date": "2026-12-25",
@@ -145,7 +236,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 10,
+   "id": 16,
    "title": "A Camo Prada America’s Cup With Frank Ocean’s Homer Branding Surfaces",
    "source": "Hypebeast",
    "date": "2026-12-25",
@@ -158,7 +249,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 11,
+   "id": 17,
    "title": "The Breakup of a Lifetime: What’s Next for Kevin Durant After His Sudden Nike Split?",
    "source": "Hypebeast",
    "date": "2026-12-25",
@@ -173,7 +264,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 12,
+   "id": 18,
    "title": "Nike Goes Heavy on \"Challenge Red\" for the Air Max Plus",
    "source": "Hypebeast",
    "date": "2026-12-25",
@@ -186,7 +277,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 13,
+   "id": 19,
    "title": "NOCTA and Nike Expand Their Footwear Lineup With the Air Modmax \"Volt\"",
    "source": "Hypebeast",
    "date": "2026-12-25",
@@ -200,7 +291,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 14,
+   "id": 20,
    "title": "Nike Reportedly Sets Fall 2027 Debut for Victor Wembanyama's Wemby 1 Totality",
    "source": "Hypebeast",
    "date": "2026-12-25",
@@ -213,7 +304,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 15,
+   "id": 21,
    "title": "Timothée Chalamet and adidas Built a 'Dune' Boot on an UltraBOOST Sole",
    "source": "Hypebeast",
    "date": "2026-12-25",
@@ -226,7 +317,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 16,
+   "id": 22,
    "title": "Caitlin Clark's Nike Shoe Is on the Nice List This Year",
    "source": "Highsnobiety",
    "date": "2026-12-25",
@@ -239,7 +330,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 17,
+   "id": 23,
    "title": "Jaylen Brown 計劃與 ANTA 合作將 741 推向全球，同時保留全資擁有權",
    "source": "Hypebeast 中文",
    "date": "2026-12-24",
@@ -250,7 +341,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 18,
+   "id": 24,
    "title": "Mountain Research 與 wander .etc 攜手推出全新「Wannabe Hiker」鞋款",
    "source": "Hypebeast 中文",
    "date": "2026-12-24",
@@ -261,33 +352,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 19,
-   "title": "PSG 將 Eiffel Tower 藏於 Nike Air Force 1 鞋舌標籤之中",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-24",
-   "content": "摘要 Paris Saint-Germain 最新 Nike Air Force 1 Low「Midnight Navy」配色率先亮相鞋款設計將艾菲爾鐵塔元素融入鞋舌標籤、鞋帶扣配件及鞋墊之中據傳將於 1 月 27 日發售，惟 Nike 官方尚未公布發售日期與售價 名稱： Paris Saint-Germain x Nike Air Force 1 Low「Midnight Navy」配色： Midnight Navy/Iron Grey/Metallic SilverSKU： JA7533-400建議零售價： $125 美元（傳聞）發售日期： 2027 年 1 月 27 日（傳聞）Paris Saint-Germain 巧妙地將 Paris 地標融入 Nike Air Force 1 Low 的字樣中。在最新曝光的「Midnight Navy」配色鞋舌上，一座微型的 Eiffel Tower 取代了「Air Force 1」中的字母「A」。從側面看，球會的元素較難被察覺。同色系的 Swoosh 標誌幾乎與深藍色鞋面融為一體，灰色內襯下方設有紅色鞋帶孔。金屬鞋帶扣上刻有第二座鐵塔，而鞋墊則印有這座標誌性建築的連續圖案。最明顯的致敬設計位於背面。兩側鞋跟均飾有圓形的 Paris 隊徽，下方則以紅色刺繡呈現「AIR」字樣。據 Sneaker Market 報導，此鞋款將於 2027 年 1 月 27 日發售，定價為 $125 美元。Nike 與 PSG 尚未公開確認這些詳情。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fpsg-nike-air-force-1-low-midnight-navy-ja7533-400-00.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/psg-nike-air-force-1-low-midnight-navy-ja7533-400-first-look",
-   "lang": "zh",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 20,
-   "title": "Nike 為 Moon Shoe 換上全新「Reflective」反光面貌",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-24",
-   "content": "名稱： Nike Moon Shoe「Reflective」配色： Metallic Silver/Grey Fog/Challenge Red/Metallic SilverSKU： IX4828-001建議零售價： 有待公布發售日期： 2027 年發售點： NikeNike 今番為旗下最早期設計之一的 Moon Shoe 注入未來感，帶來全新「Reflective」反光版本。此鞋款誕生於 1970 年代初期，是 Nike 首款獨立製作的運動鞋。它從未公開發售，而是作為 Nike 在隨後幾年打造 Waffle 鞋款的原型。後來 Nike 透過與 Jacquemus 的數次聯乘企劃將其重新帶回大眾視野，自此 Moon Shoe 便成為了 Swoosh 常規陣容的一員。最新版本保留了修長低調的賽車鞋身輪廓，以及其最具辨識度的細節——底部網格狀的方形防滑凸粒，而鞋面則採用帶有灰色調的「Metallic Silver」皮革製成，並塗上反光塗層。在日光下，銀色鞋面散發出柔和的拉絲光澤。而在閃光燈的照射下，整個鞋面會發出明亮的冰白色光芒，突顯出透氣鞋頭、同色系 Swoosh 標誌以及清晰分明的裁片縫線。紅色點綴為整體色調增添層次感。外底採用「Grey Fog」配色，而「Challenge Red」則點綴於鞋帶、鞋舌標籤和鞋墊上。鮮紅色的鞋帶在金屬感鞋面的襯托下顯得格外醒目，鞋舌標籤印有復古風格的 Nike 草書標誌與 Swoosh 圖案，與鞋墊上印有的紅色草書「nike」字樣互相呼應。在後跟處，拉環向外微翹形成獨特輪廓，而半透明的混濁鞋底則向上延伸包覆至鞋頭與後跟。敬請設定提醒，並密切留意 Hypebeast Drops 掌握最新發售情報。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fnike-moon-shoe-reflective-ix4828-001-metallic-silver-grey-fog-challenge-red-metallic-silver-official-images-release-info-0.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/nike-moon-shoe-reflective-ix4828-001-metallic-silver-grey-fog-challenge-red-metallic-silver-official-images-release-info",
-   "lang": "zh",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 21,
+   "id": 25,
    "title": "Jaylen Brown Plans To Take 741 Global With ANTA While Keeping Full Ownership",
    "source": "Hypebeast",
    "date": "2026-12-24",
@@ -298,44 +363,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 22,
-   "title": "Mountain Research and wander .etc Lace Up the “Wannabe Hiker”",
-   "source": "Hypebeast",
-   "date": "2026-12-24",
-   "content": "Summary Mountain Research by A.M. teamed up with Indonesia’s wander .etc for the first time.The shoe combines metal D-rings and a fringed tongue with a curved sneaker sole.Each pair comes with flat red laces and round blue ones. Name: Mountain Research by A.M. x wander .etc Wannabe Hiker ShoesColorway: BrownSKU: MTR4536Retail Price: ¥41,800 JPYRelease Date: December 25, 2026, 12 p.m. JSTWhere to Buy: .....Research GENERAL STORE and UNITED ARROWS & SONS in TokyoThe most convincing piece of hiking gear in Mountain Research and wander .etc’s first campaign together might be the backpack. Stuffed with rope and brightly colored bundles, it’s nearly as big as the person carrying it. Down at pavement level, the two brands are calling their debut shoe the “Wannabe Hiker.”From above, the low-cut pair looks like a traditional mountain boot. Silver D-rings run up the brown upper, framing a fringed ",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F24%2Fmountain-research-wander-etc-wannabe-hiker-00.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/mountain-research-wander-etc-wannabe-hiker-shoes-brown-mtr4536-release",
-   "lang": "en",
-   "relatedBrands": []
-  },
-  {
-   "id": 23,
-   "title": "PSG Hides the Eiffel Tower in the Nike Air Force 1’s Tongue Label",
-   "source": "Hypebeast",
-   "date": "2026-12-24",
-   "content": "Summary Paris Saint-Germain’s latest Nike Air Force 1 Low has surfaced in “Midnight Navy”The design works the Eiffel Tower into the tongue label, lace hardware and insolesA January 27 release has been reported, but Nike has not announced a date or price Name: Paris Saint-Germain x Nike Air Force 1 Low “Midnight Navy”Colorway: Midnight Navy/Iron Grey/Metallic SilverSKU: JA7533-400MSRP: $125 USD (reported)Release Date: January 27, 2027 (reported)Paris Saint-Germain has slipped a Paris landmark into the lettering on Nike’s Air Force 1 Low. On the tongue of the newly surfaced “Midnight Navy” pair, a tiny Eiffel Tower stands in for the “A” in “Air Force 1.”From the side, the club’s influence is harder to spot. A tonal Swoosh nearly disappears against the deep blue upper, with a red eyelet just below the grey lining. A second tower sits on the metallic lace plate, while the insoles carry a rep",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F24%2Fpsg-nike-air-force-1-low-midnight-navy-ja7533-400-00.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/psg-nike-air-force-1-low-midnight-navy-ja7533-400-first-look",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 24,
-   "title": "Nike Gives the Moon Shoe a Full “Reflective” Makeover",
-   "source": "Hypebeast",
-   "date": "2026-12-24",
-   "content": "Name: Nike Moon Shoe “Reflective”Colorway: Metallic Silver/Grey Fog/Challenge Red/Metallic SilverSKU: IX4828-001MSRP: TBCRelease Date: 2027Where to Buy: NikeNike is giving one of its earliest designs a futuristic finish with the Moon Shoe in a \"Reflective\" treatment. The silhouette was first created in the early '70s as Nike's first independently made sneaker. It never got a retail release and served as a prototype for the waffle shoes Nike built over the next few years. Nike later revived it through several Jacquemus collaborations and since then, the Moon shoe has been added to the Swoosh's mainline roster.The latest iteration keeps the slim, low-profile racing shape and its most recognizable feature, a grid of square, cleat-like studs underneath, while covering the upper in a grayish, \"Metallic Silver\" leather with a reflective coat. In daylight, the silver has a soft, brushed-like sh",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F24%2Fnike-moon-shoe-reflective-ix4828-001-metallic-silver-grey-fog-challenge-red-metallic-silver-official-images-release-info-0.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/nike-moon-shoe-reflective-ix4828-001-metallic-silver-grey-fog-challenge-red-metallic-silver-official-images-release-info",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 25,
+   "id": 26,
    "title": "Stepping Out: What NBA Stars Wore in Their Sneaker Free Agency Debut",
    "source": "Nice Kicks",
    "date": "2026-12-23",
@@ -346,7 +374,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 26,
+   "id": 27,
    "title": "PUMA and Another Cotton Lab Bring Back the Deviate Pure NITRO",
    "source": "Nice Kicks",
    "date": "2026-12-22",
@@ -359,7 +387,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 27,
+   "id": 28,
    "title": "Hartcopy Flips the Polka Dots on Its adidas Hyperboost Run",
    "source": "Nice Kicks",
    "date": "2026-12-21",
@@ -372,7 +400,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 28,
+   "id": 29,
    "title": "Friday Finds: MTA Air Max 95s, a $100 Satoshi Alternative and $500 New Balances",
    "source": "Nice Kicks",
    "date": "2026-12-18",
@@ -385,7 +413,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 29,
+   "id": 30,
    "title": "247 and PUMA Return With the Deviate NITRO Elite 4 and Deviate Pure NITRO",
    "source": "Nice Kicks",
    "date": "2026-12-17",
@@ -398,7 +426,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 30,
+   "id": 31,
    "title": "The Best Nike Vomero Styles for Every Rotation",
    "source": "Nice Kicks",
    "date": "2026-12-17",
@@ -411,7 +439,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 31,
+   "id": 32,
    "title": "Buyer’s Guide: The Best Nike Air Force 1s Available Right Now",
    "source": "Nice Kicks",
    "date": "2026-12-15",
@@ -424,7 +452,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 32,
+   "id": 33,
    "title": "Holiday Shopping Made Easy With adidas and Amazon Prime",
    "source": "Nice Kicks",
    "date": "2026-12-09",
