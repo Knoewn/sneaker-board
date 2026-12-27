@@ -1,5 +1,5 @@
 window.SNEAKER_DATA = {
- "updatedAt": "2026-12-26 22:35",
+ "updatedAt": "2026-12-27 11:42",
  "sources": {
   "releases": "Sole Retriever (JSON-LD)",
   "news": [
@@ -30,6 +30,19 @@ window.SNEAKER_DATA = {
  "news": [
   {
    "id": 1,
+   "title": "The Nike Dunk Low Retro \"Deep Royal Blue/Ceramic\" Was Made To Be Worn Out",
+   "source": "Hypebeast",
+   "date": "2026-12-27",
+   "content": "Name: Nike Dunk Low “Deep Royal Blue/Ceramic”Colorway: Deep Royal Blue/Ceramic/Candle/Deep Royal BlueSKU: IR3564-400MSRP: $130 USDRelease Date: TBCThe Nike Dunk Low Retro is set to arrive in \"Deep Royal Blue/Ceramic,\" a men's colorway that puts texture on equal footing with color. Suede and genuine leather come together across the upper, setting a deep blue against Ceramic and an off-white Sail.Mixing suede and leather gives the low-top two surfaces that will age in their own way. Suede brings a softer, brushed texture, while leather adds a smoother finish and more structure. Both are meant to loosen up with regular wear, so the pair should look more lived-in and vintage the longer it stays in rotation.Familiar Nike Dunk details handle the comfort side of the design. Padding around the low-cut collar cushions the ankle, and perforations at the toe add ventilation to the forefoot. Underfo",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F23%2FNike-Dunk-Low-Deep-Royal-Blue-Ceramic-IR3564-400-Official-Images-0.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/nike-dunk-low-deep-royal-blue-ceramic-ir3564-400-official-images",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 2,
    "title": "2026 年 5 間日本波鞋店舖實際暢銷鞋款盤點",
    "source": "Hypebeast 中文",
    "date": "2026-12-26",
@@ -46,7 +59,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 2,
+   "id": 3,
    "title": "Nike 推出 Air Foamposite One 全新粉紅「Realtree Camo」配色",
    "source": "Hypebeast 中文",
    "date": "2026-12-26",
@@ -59,7 +72,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 3,
+   "id": 4,
    "title": "Bottega Veneta Snuggle 腳踝靴展現反摺 Intrecciato 編織細節",
    "source": "Hypebeast 中文",
    "date": "2026-12-26",
@@ -72,7 +85,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 4,
+   "id": 5,
    "title": "What Actually Sold at Five Japanese Sneaker Shops in 2026",
    "source": "Hypebeast",
    "date": "2026-12-26",
@@ -90,7 +103,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 5,
+   "id": 6,
    "title": "Nike Unveils the SHAI 002 With a Work Boot-Inspired Toe",
    "source": "Hypebeast",
    "date": "2026-12-26",
@@ -104,7 +117,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 6,
+   "id": 7,
    "title": "Nike Wraps the Air Foamposite One in Pink \"Realtree Camo\"",
    "source": "Hypebeast",
    "date": "2026-12-26",
@@ -117,7 +130,85 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 7,
+   "id": 8,
+   "title": "New Balance's Soft Brown Dad Shoe Is the Latest Flimby Masterpiece",
+   "source": "Highsnobiety",
+   "date": "2026-12-26",
+   "content": "New Balance's 991v1 Made in UK sneaker marries soft suede with a \"Petrified Oak\" colorway for a handsome brown dad shoe.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/new-balance-991v1-petrified-oak/",
+   "lang": "en",
+   "relatedBrands": [
+    "NEW BALANCE"
+   ]
+  },
+  {
+   "id": 9,
+   "title": "The Isabel Marant-ification of the adidas Samba",
+   "source": "Highsnobiety",
+   "date": "2026-12-26",
+   "content": "The adidas Samba Wedge sees the classic soccer model transformed into a high-top sneaker-wedge. It went Isabel Marant mode.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/adidas-samba-wedge/",
+   "lang": "en",
+   "relatedBrands": [
+    "ADIDAS"
+   ]
+  },
+  {
+   "id": 10,
+   "title": "Nike’s Classy Air Max Loafer Is Extra Suave Now",
+   "source": "Highsnobiety",
+   "date": "2026-12-26",
+   "content": "Nike's Air Max Phenomena loafer appears in a new \"Triple Black\" colorway alongside new velvety look for 2027.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/nike-air-max-phenomena-triple-black/",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 11,
+   "title": "Nike’s Slim Retro Sneaker Has Gone “Miu Miu” (Again)",
+   "source": "Highsnobiety",
+   "date": "2026-12-26",
+   "content": "Nike has dropped a new Miu Miu-flavored Sprint Sister sneaker in \"Light Smoke Grey.\" Here's everything on the release.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/nike-sprint-sister-light-smoke-grey/",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 12,
+   "title": "Nike’s Furry Air Max Is a Different Breed",
+   "source": "Highsnobiety",
+   "date": "2026-12-26",
+   "content": "Nike releases an all-black Air Max 95 sneaker dripped in black pony hair & other animal-like textures. It's a different kind of beast.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/nike-air-max-95-black-pony-hair/",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 13,
+   "title": "This Cruella-Coded 95 Hits the Spot",
+   "source": "Highsnobiety",
+   "date": "2026-12-26",
+   "content": "Looks like animal prints aren’t going anywhere, as the Nike Air Max 95 WMNS Black Dalmatian is the moodier anchor of a two-pair Spring 2027 drop.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/nike-air-max-95-black-dalmatian/",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 14,
    "title": "This Vomero Is Wearing a New CORDURA Winter Coat",
    "source": "Highsnobiety",
    "date": "2026-12-26",
@@ -130,7 +221,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 8,
+   "id": 15,
    "title": "INNERRAUM 為 Nike Air Force 1 Low 披上黑色裝甲",
    "source": "Hypebeast 中文",
    "date": "2026-12-25",
@@ -143,7 +234,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 9,
+   "id": 16,
    "title": "帶有 Frank Ocean 旗下品牌 Homer 標誌之迷彩 Prada America’s Cup 曝光",
    "source": "Hypebeast 中文",
    "date": "2026-12-25",
@@ -156,7 +247,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 10,
+   "id": 17,
    "title": "告別終身合約：探討 Kevin Durant 與 Nike 突然解約後的未來動向",
    "source": "Hypebeast 中文",
    "date": "2026-12-25",
@@ -171,7 +262,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 11,
+   "id": 18,
    "title": "Nike 為 Air Max Plus 大量注入「Challenge Red」配色",
    "source": "Hypebeast 中文",
    "date": "2026-12-25",
@@ -184,7 +275,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 12,
+   "id": 19,
    "title": "NOCTA 與 Nike 擴充鞋款陣容，推出 Air Modmax「Volt」配色",
    "source": "Hypebeast 中文",
    "date": "2026-12-25",
@@ -197,7 +288,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 13,
+   "id": 20,
    "title": "消息稱 Nike 將於 2027 年秋季推出 Victor Wembanyama 簽名鞋款 Wemby 1 Totality",
    "source": "Hypebeast 中文",
    "date": "2026-12-25",
@@ -210,7 +301,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 14,
+   "id": 21,
    "title": "Timothée Chalamet 與 adidas 以 UltraBOOST 鞋底打造《Dune》專屬靴款",
    "source": "Hypebeast 中文",
    "date": "2026-12-25",
@@ -223,7 +314,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 15,
+   "id": 22,
    "title": "INNERRAUM Wraps the Nike Air Force 1 Low in Black Armor",
    "source": "Hypebeast",
    "date": "2026-12-25",
@@ -236,7 +327,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 16,
+   "id": 23,
    "title": "A Camo Prada America’s Cup With Frank Ocean’s Homer Branding Surfaces",
    "source": "Hypebeast",
    "date": "2026-12-25",
@@ -249,7 +340,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 17,
+   "id": 24,
    "title": "The Breakup of a Lifetime: What’s Next for Kevin Durant After His Sudden Nike Split?",
    "source": "Hypebeast",
    "date": "2026-12-25",
@@ -264,7 +355,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 18,
+   "id": 25,
    "title": "Nike Goes Heavy on \"Challenge Red\" for the Air Max Plus",
    "source": "Hypebeast",
    "date": "2026-12-25",
@@ -277,7 +368,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 19,
+   "id": 26,
    "title": "NOCTA and Nike Expand Their Footwear Lineup With the Air Modmax \"Volt\"",
    "source": "Hypebeast",
    "date": "2026-12-25",
@@ -291,7 +382,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 20,
+   "id": 27,
    "title": "Nike Reportedly Sets Fall 2027 Debut for Victor Wembanyama's Wemby 1 Totality",
    "source": "Hypebeast",
    "date": "2026-12-25",
@@ -304,7 +395,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 21,
+   "id": 28,
    "title": "Timothée Chalamet and adidas Built a 'Dune' Boot on an UltraBOOST Sole",
    "source": "Hypebeast",
    "date": "2026-12-25",
@@ -317,20 +408,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 22,
-   "title": "Caitlin Clark's Nike Shoe Is on the Nice List This Year",
-   "source": "Highsnobiety",
-   "date": "2026-12-25",
-   "content": "The Nike Caitlin 1 Christmas brings a major highlight to Nike Basketball’s seasonal lineup.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/nike-caitlin-1-christmas/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 23,
+   "id": 29,
    "title": "Jaylen Brown 計劃與 ANTA 合作將 741 推向全球，同時保留全資擁有權",
    "source": "Hypebeast 中文",
    "date": "2026-12-24",
@@ -341,7 +419,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 24,
+   "id": 30,
    "title": "Mountain Research 與 wander .etc 攜手推出全新「Wannabe Hiker」鞋款",
    "source": "Hypebeast 中文",
    "date": "2026-12-24",
@@ -352,18 +430,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 25,
-   "title": "Jaylen Brown Plans To Take 741 Global With ANTA While Keeping Full Ownership",
-   "source": "Hypebeast",
-   "date": "2026-12-24",
-   "content": "Summary Jaylen Brown and ANTA have announced plans for a multiyear partnership.Brown would retain full ownership of 741 Performance and its intellectual property.The first collaborative products are expected in mid-2027. Jaylen Brown wore a pair of black ANTA sneakers when he returned to the Philadelphia 76ers lineup on December 17. A week later, the two sides have laid out what that switch means for his own footwear company, 741 Performance.Brown would keep 100% of 741 while tapping ANTA’s factories and distribution network to sell the brand globally. ESPN’s Shams Charania reports that the multiyear partnership also gives Brown a role as chief innovation officer of ANTA Basketball. House of Heat reports that the companies are still working out the final terms.Ownership was the reason Brown went independent in the first place. When he launched 741 in 2024, the company said he had passed ",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F24%2Fjaylen-brown-741-anta-rover-archive-00.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/jaylen-brown-anta-741-performance-ownership-partnership",
-   "lang": "en",
-   "relatedBrands": []
-  },
-  {
-   "id": 26,
+   "id": 31,
    "title": "Stepping Out: What NBA Stars Wore in Their Sneaker Free Agency Debut",
    "source": "Nice Kicks",
    "date": "2026-12-23",
@@ -374,7 +441,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 27,
+   "id": 32,
    "title": "PUMA and Another Cotton Lab Bring Back the Deviate Pure NITRO",
    "source": "Nice Kicks",
    "date": "2026-12-22",
@@ -387,7 +454,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 28,
+   "id": 33,
    "title": "Hartcopy Flips the Polka Dots on Its adidas Hyperboost Run",
    "source": "Nice Kicks",
    "date": "2026-12-21",
@@ -400,7 +467,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 29,
+   "id": 34,
    "title": "Friday Finds: MTA Air Max 95s, a $100 Satoshi Alternative and $500 New Balances",
    "source": "Nice Kicks",
    "date": "2026-12-18",
@@ -413,7 +480,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 30,
+   "id": 35,
    "title": "247 and PUMA Return With the Deviate NITRO Elite 4 and Deviate Pure NITRO",
    "source": "Nice Kicks",
    "date": "2026-12-17",
@@ -426,7 +493,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 31,
+   "id": 36,
    "title": "The Best Nike Vomero Styles for Every Rotation",
    "source": "Nice Kicks",
    "date": "2026-12-17",
@@ -439,7 +506,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 32,
+   "id": 37,
    "title": "Buyer’s Guide: The Best Nike Air Force 1s Available Right Now",
    "source": "Nice Kicks",
    "date": "2026-12-15",
@@ -452,7 +519,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 33,
+   "id": 38,
    "title": "Holiday Shopping Made Easy With adidas and Amazon Prime",
    "source": "Nice Kicks",
    "date": "2026-12-09",
