@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27 22:58",
+ "updatedAt": "2026-12-28 12:05",
  "sources": {
   "releases": "Sole Retriever (JSON-LD)",
   "news": [
@@ -16,6 +16,7 @@
  ],
  "brands": [
   "ADIDAS",
+  "ASICS",
   "CONVERSE",
   "JORDAN",
   "MIZUNO",
@@ -30,6 +31,32 @@
  "news": [
   {
    "id": 1,
+   "title": "近賞 Nike Air Flightposite 3 最新「Black/Royal Blue」配色",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-27",
+   "content": "摘要 最新圖片展示了 Nike Air Flightposite 3 的原廠黑藍配色兩條藍色綁帶包覆著鞋身獨特的面泡結構據傳該鞋款將於 2027 年 3 月 5 日發售，定價為 $240 美元 名稱：Nike Air Flightposite 3配色：Black/Metallic Silver/Royal Blue/AllureSKU：IO9202-001建議售價：$240 美元（傳聞）發布日期：2027 年 3 月 5 日（傳聞）發售點：有待確認當 Nike Air Flightposite 3 即將回歸的消息在 2 月傳出時，具體配色依然懸而未決。如今釋出的最新產品圖片，讓我們得以近賞其中一款元祖配色「Black/Royal Blue」。Eric Avar 於 2001 年為 Nike 的 Alpha Project 操刀設計了第三代 Flightposite。這雙鞋最具標誌性的設計從側面看一目了然：黑色模製鞋面兩側飾有兩個半透明的凹凸組件。從上方俯視，圍繞這些組件的藍色框架同時充當了橫跨前腳掌與腳踝的搭帶。藍色元素一直向下延伸至外底，勾勒出銀色 Swoosh 標誌的輪廓。鞋跟處則有一條金屬銀色飾條由鞋底幾乎一直延伸至鞋領。據 Sneaker Market 報導，此鞋款將於 2027 年 3 月 5 日發售，定價為 $240 美元。Nike 官方目前尚未確認具體日期或售價。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fnike-flightposite-3-io9202-001-00.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/nike-air-flightposite-3-black-royal-blue-io9202-001-release-info",
+   "lang": "zh",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Kiko Kostadinov 宣布暫停長達 10 年的 ASICS 合作企劃",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-27",
+   "content": "摘要 Kiko Kostadinov 在 Instagram 上宣布暫停與 ASICS 的合作項目雙方的合作關係可追溯至其 2018 春夏時裝展上演繹的 GEL-BURZ 1Kostadinov 並未說明這次暫停對 ASICS NOVALIS 意味著甚麼 Kiko Kostadinov 將暫別 ASICS。「十年的 ASICS 企劃，」這位設計師於 12 月 27 日在 Instagram 上寫道：「這是一趟奇妙的旅程，看到我們的鞋履觸及世界這麼多地方真的充滿樂趣。現在是時候暫停一下了。」Kostadinov 感謝 ASICS 開發團隊將其創意轉化成實體鞋款。其中最早期面世的 GEL-BURZ 1 於他的 2018 春夏時裝展上首度亮相。到了 2020 年，其工作室開始協助構思更廣泛的 ASICS SportStyle 系列，而開端之作便是 GEL-KAYANO 14。單在今年秋季，雙方的合作便打造出兩款風格截然不同的跑鞋設計。Laura Fanning 與 Deanna Fanning 為上圖的 LYASA FF II 加入分趾設計及布洛克鞋的細節。在 11 月，該工作室與品牌聯手打造的中性系列 ASICS NOVALIS，便將鮮紅色的 GEL-TEREMOA II 鞋面搭配海軍藍色鞋底。Kostadinov 未有交代這次暫停會維持多久，也沒有提及會否涵蓋至 NOVALIS 系列。View Kiko Kostadinov’s post on Instagram Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fkiko-kostadinov-asics-pause-lyasa-ff-ii-00.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/kiko-kostadinov-asics-partnership-pause-announcement",
+   "lang": "zh",
+   "relatedBrands": [
+    "ASICS"
+   ]
+  },
+  {
+   "id": 3,
    "title": "Nike 為 2027 年情人節 Air Max 90 隱藏細小愛心細節",
    "source": "Hypebeast 中文",
    "date": "2026-12-27",
@@ -42,7 +69,7 @@
    ]
   },
   {
-   "id": 2,
+   "id": 4,
    "title": "Nike Dunk Low Retro 全新「Deep Royal Blue/Ceramic」配色旨在越穿越有味道",
    "source": "Hypebeast 中文",
    "date": "2026-12-27",
@@ -55,7 +82,33 @@
    ]
   },
   {
-   "id": 3,
+   "id": 5,
+   "title": "A Closer Look at the Nike Air Flightposite 3 in “Black/Royal Blue”",
+   "source": "Hypebeast",
+   "date": "2026-12-27",
+   "content": "Summary New images show the Nike Air Flightposite 3 in its original black and royal blue colorwayTwo blue straps frame the shoe’s distinctive dimpled podsA March 5, 2027 release is reported at $240 USD Name: Nike Air Flightposite 3Colorway: Black/Metallic Silver/Royal Blue/AllureSKU: IO9202-001MSRP: $240 USD (reported)Release Date: March 5, 2027 (reported)Where to Buy: TBCWhen word of a Nike Air Flightposite 3 comeback surfaced in February, the colorways were still up in the air. New product images now offer a close look at one of the originals, “Black/Royal Blue.”Eric Avar designed the third Flightposite for Nike’s Alpha Project in 2001. Its most recognizable feature is easiest to spot in profile. Two translucent, dimpled pods bulge out of the molded black upper on either side of the shoe. Seen from above, the blue frames around those pods double as straps across the forefoot and ankle.",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F27%2Fnike-flightposite-3-io9202-001-00.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/nike-air-flightposite-3-black-royal-blue-io9202-001-release-info",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 6,
+   "title": "Kiko Kostadinov Puts His ASICS Projects on Pause After a Decade",
+   "source": "Hypebeast",
+   "date": "2026-12-27",
+   "content": "Summary Kiko Kostadinov announced a pause in his ASICS projects on InstagramThe partnership dates back to the GEL-BURZ 1 on his Spring/Summer 2018 runwayKostadinov didn’t say what the break means for ASICS NOVALIS Kiko Kostadinov is taking a break from ASICS. “A decade of Asics projects,” the designer wrote on Instagram on December 27. “What a journey and so much fun seeing our shoes reaching so many parts of the world. Now is time for a pause.”Kostadinov thanked the ASICS development team that turned his ideas into shoes. One of the earliest, the GEL-BURZ 1, made its debut on his Spring/Summer 2018 runway. By 2020, his studio was helping shape the wider ASICS SportStyle range, starting with the GEL-KAYANO 14.This fall alone, the partnership produced two very different takes on a running shoe. Laura and Deanna Fanning gave the LYASA FF II, pictured above, a split toe and the detailing of",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F27%2Fkiko-kostadinov-asics-pause-lyasa-ff-ii-00.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/kiko-kostadinov-asics-partnership-pause-announcement",
+   "lang": "en",
+   "relatedBrands": [
+    "ASICS"
+   ]
+  },
+  {
+   "id": 7,
    "title": "Nike Hides Tiny Hearts in the Air Max 90 for Valentine's Day 2027",
    "source": "Hypebeast",
    "date": "2026-12-27",
@@ -68,7 +121,7 @@
    ]
   },
   {
-   "id": 4,
+   "id": 8,
    "title": "The Nike Dunk Low Retro \"Deep Royal Blue/Ceramic\" Was Made To Be Worn Out",
    "source": "Hypebeast",
    "date": "2026-12-27",
@@ -81,7 +134,73 @@
    ]
   },
   {
-   "id": 5,
+   "id": 9,
+   "title": "New Balance’s Beefiest Dad Shoe Got a Nice Glow-Up",
+   "source": "Highsnobiety",
+   "date": "2026-12-27",
+   "content": "New Balance's 9060P is an updated version of the chunky dad shoe featuring a redesigned upper. Here's everything on the debut.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/new-balance-9060p-sneakers/",
+   "lang": "en",
+   "relatedBrands": [
+    "NEW BALANCE"
+   ]
+  },
+  {
+   "id": 10,
+   "title": "This Is adidas’ Most Ornate Loafer Yet",
+   "source": "Highsnobiety",
+   "date": "2026-12-27",
+   "content": "adidas' Handball Spezial Loafer gets an elaborate makeover, featuring patterned leather uppers.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/adidas-handball-spezial-loafer-cargo-brown/",
+   "lang": "en",
+   "relatedBrands": [
+    "ADIDAS"
+   ]
+  },
+  {
+   "id": 11,
+   "title": "Nike Turns Air Jordans Into Incredibly Artful CNY Sneakers",
+   "source": "Highsnobiety",
+   "date": "2026-12-27",
+   "content": "The Air Jordan 1 Low sneaker transforms into a beautiful brown \"Chinese New Year\" sneaker with luxe nods to the holiday.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/jordan-1-low-chinese-new-year/",
+   "lang": "en",
+   "relatedBrands": [
+    "JORDAN",
+    "NIKE"
+   ]
+  },
+  {
+   "id": 12,
+   "title": "Nike’s Lovely Retro Sneaker Went from OG to Goat",
+   "source": "Highsnobiety",
+   "date": "2026-12-27",
+   "content": "Nike's OG Moon Shoe joins the \"Year of the Goat\" lineup dressed in a cool gradient design.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/nike-moon-shoe-lunar-new-year/",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 13,
+   "title": "In “Photon Dust,” Nike’s ACG Hiking Shoe Is Absurdly Clean",
+   "source": "Highsnobiety",
+   "date": "2026-12-27",
+   "content": "Nike's ACG Zegama Hike sneaker-boot returns in a new crispy-clean colorway called \"Photon Dust.\" Here's everything on the release.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/nike-acg-zegama-hike-photon-dust-shoes/",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 14,
    "title": "Nike's Ultimate Normcore Dad Runner Looks Exquisite In Mineral Tones",
    "source": "Highsnobiety",
    "date": "2026-12-27",
@@ -94,7 +213,7 @@
    ]
   },
   {
-   "id": 6,
+   "id": 15,
    "title": "2026 年 5 間日本波鞋店舖實際暢銷鞋款盤點",
    "source": "Hypebeast 中文",
    "date": "2026-12-26",
@@ -111,7 +230,7 @@
    ]
   },
   {
-   "id": 7,
+   "id": 16,
    "title": "Nike 推出 Air Foamposite One 全新粉紅「Realtree Camo」配色",
    "source": "Hypebeast 中文",
    "date": "2026-12-26",
@@ -124,7 +243,7 @@
    ]
   },
   {
-   "id": 8,
+   "id": 17,
    "title": "Bottega Veneta Snuggle 腳踝靴展現反摺 Intrecciato 編織細節",
    "source": "Hypebeast 中文",
    "date": "2026-12-26",
@@ -137,7 +256,7 @@
    ]
   },
   {
-   "id": 9,
+   "id": 18,
    "title": "What Actually Sold at Five Japanese Sneaker Shops in 2026",
    "source": "Hypebeast",
    "date": "2026-12-26",
@@ -155,7 +274,7 @@
    ]
   },
   {
-   "id": 10,
+   "id": 19,
    "title": "Nike Unveils the SHAI 002 With a Work Boot-Inspired Toe",
    "source": "Hypebeast",
    "date": "2026-12-26",
@@ -169,7 +288,7 @@
    ]
   },
   {
-   "id": 11,
+   "id": 20,
    "title": "Nike Wraps the Air Foamposite One in Pink \"Realtree Camo\"",
    "source": "Hypebeast",
    "date": "2026-12-26",
@@ -182,7 +301,7 @@
    ]
   },
   {
-   "id": 12,
+   "id": 21,
    "title": "New Balance's Soft Brown Dad Shoe Is the Latest Flimby Masterpiece",
    "source": "Highsnobiety",
    "date": "2026-12-26",
@@ -195,59 +314,7 @@
    ]
   },
   {
-   "id": 13,
-   "title": "The Isabel Marant-ification of the adidas Samba",
-   "source": "Highsnobiety",
-   "date": "2026-12-26",
-   "content": "The adidas Samba Wedge sees the classic soccer model transformed into a high-top sneaker-wedge. It went Isabel Marant mode.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/adidas-samba-wedge/",
-   "lang": "en",
-   "relatedBrands": [
-    "ADIDAS"
-   ]
-  },
-  {
-   "id": 14,
-   "title": "Nike’s Classy Air Max Loafer Is Extra Suave Now",
-   "source": "Highsnobiety",
-   "date": "2026-12-26",
-   "content": "Nike's Air Max Phenomena loafer appears in a new \"Triple Black\" colorway alongside new velvety look for 2027.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/nike-air-max-phenomena-triple-black/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 15,
-   "title": "Nike’s Slim Retro Sneaker Has Gone “Miu Miu” (Again)",
-   "source": "Highsnobiety",
-   "date": "2026-12-26",
-   "content": "Nike has dropped a new Miu Miu-flavored Sprint Sister sneaker in \"Light Smoke Grey.\" Here's everything on the release.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/nike-sprint-sister-light-smoke-grey/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 16,
-   "title": "Nike’s Furry Air Max Is a Different Breed",
-   "source": "Highsnobiety",
-   "date": "2026-12-26",
-   "content": "Nike releases an all-black Air Max 95 sneaker dripped in black pony hair & other animal-like textures. It's a different kind of beast.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/nike-air-max-95-black-pony-hair/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 17,
+   "id": 22,
    "title": "INNERRAUM 為 Nike Air Force 1 Low 披上黑色裝甲",
    "source": "Hypebeast 中文",
    "date": "2026-12-25",
@@ -260,7 +327,7 @@
    ]
   },
   {
-   "id": 18,
+   "id": 23,
    "title": "帶有 Frank Ocean 旗下品牌 Homer 標誌之迷彩 Prada America’s Cup 曝光",
    "source": "Hypebeast 中文",
    "date": "2026-12-25",
@@ -273,7 +340,7 @@
    ]
   },
   {
-   "id": 19,
+   "id": 24,
    "title": "告別終身合約：探討 Kevin Durant 與 Nike 突然解約後的未來動向",
    "source": "Hypebeast 中文",
    "date": "2026-12-25",
@@ -288,7 +355,7 @@
    ]
   },
   {
-   "id": 20,
+   "id": 25,
    "title": "Nike 為 Air Max Plus 大量注入「Challenge Red」配色",
    "source": "Hypebeast 中文",
    "date": "2026-12-25",
@@ -301,7 +368,7 @@
    ]
   },
   {
-   "id": 21,
+   "id": 26,
    "title": "NOCTA 與 Nike 擴充鞋款陣容，推出 Air Modmax「Volt」配色",
    "source": "Hypebeast 中文",
    "date": "2026-12-25",
@@ -314,33 +381,7 @@
    ]
   },
   {
-   "id": 22,
-   "title": "消息稱 Nike 將於 2027 年秋季推出 Victor Wembanyama 簽名鞋款 Wemby 1 Totality",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-25",
-   "content": "摘要 Nike 將於 2027 年秋季推出 Victor Wembanyama 的首款簽名鞋企劃 Nike Wemby 1 Totality售價為 $180 美元，該鞋款將率先推出「Black/Light Curry」及「Black/Metallic Silver」兩種配色「Totality」這一命名打破了近年簽名鞋款的命名慣例，似乎預示著其注入前瞻科技的鞋身結構 Nike 正準備推出 Nike Wemby 1 Totality，即 Victor Wembanyama的首對簽名鞋款，預計於 2027 年秋季登場。此鞋款將於他經歷 4 個職業賽季後亮相——屆時這位法國球星在展現防守統治力之餘，更有望於 2026-27 賽季迎來得分大爆發——預計發布時間落在 7 月初至 9 月底之間。Nike Wemby 1 Totality 的命名打破了以往如 Ja 4、Book 3 和 SHAI 002 等簽名鞋款的慣例。雖然 Nike 旗下已擁有一個名為「Totality」的訓練裝備系列，但這個名字很可能反映了鞋款的科技性能，呼應 Swoosh 簽名鞋款的技術突破，例如 Ja 4 的 JA-Plate、Caitlin 1 的「Opticast」以及 LeBron 24 的「KingKnit」鞋面。這雙鞋款將推出「Black/Light Curry」與「Black/Metallic Silver」兩種配色，定價為 $180 美元——價格低於 LeBron、Kobe 及 GT 系列鞋款，但高於同廠球星 Caitlin Clark 和 Shai Gilgeous-Alexander 的鞋款。 它在定價上引領 Nike 新一代簽名鞋款邁向科技先行的路線，並奠基於他先前的 GT Cut 3 和 4 PE 版本、與 Victor Victor 聯乘的 Air Force 1，以及他在 2024 年巴黎奧運上所展示的 AI 驅動 Air 鞋款技術。Nike Wemby 1 Totality 將於 2027 年秋季（即 7 月初至 9 月底之間）發售，定價為 $180 美元，帶來「Black/Lig",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fnike-sets-fall-2027-debut-victor-wembanyamas-wemby-1-totality-reports-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/nike-sets-fall-2027-debut-victor-wembanyamas-wemby-1-totality-reports",
-   "lang": "zh",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 23,
-   "title": "Timothée Chalamet 與 adidas 以 UltraBOOST 鞋底打造《Dune》專屬靴款",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-25",
-   "content": "Timothée Chalamet 度身訂製的 adidas Sand Walker 輪廓取材自 《Dune》 中 Fremen 蒸餾服所搭配的靴款。皮革鞋面下方搭載了 adidas UltraBOOST 標誌性的顆粒發泡鞋底。據 《GQ》 報導，Chalamet 與其造型師 Taylor McNeill 為 《Dune: Part Three》 宣傳活動，特別與 adidas 合作設計此靴款。寬大的皮革綁帶環繞腳踝，另一塊裁片則向下延伸至腳背，以取代外露鞋帶。圖中所示的黑色版本以 House Harkonnen 的工業母星 Giedi Prime 命名。綠色版本則呼應 Paul Atreides 成長之地 Caladan 的蓊鬱地貌。至於作為電影核心的沙漠星球 Arrakis，adidas 將駝色、啡色與亮銀色巧妙結合。Chalamet 先前曾參與 adidas「Backyard Legends」世界盃廣告企劃。品牌向 《GQ》 透露，這三款配色均為該演員專屬打造。目前尚未公布任何發售資訊。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fadidas-timothee-chalamet-dune-sand-walker-giedi-prime-00.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/timothee-chalamet-adidas-sand-walker-dune-part-three-custom-boots",
-   "lang": "zh",
-   "relatedBrands": [
-    "ADIDAS"
-   ]
-  },
-  {
-   "id": 24,
+   "id": 27,
    "title": "INNERRAUM Wraps the Nike Air Force 1 Low in Black Armor",
    "source": "Hypebeast",
    "date": "2026-12-25",
@@ -353,7 +394,7 @@
    ]
   },
   {
-   "id": 25,
+   "id": 28,
    "title": "A Camo Prada America’s Cup With Frank Ocean’s Homer Branding Surfaces",
    "source": "Hypebeast",
    "date": "2026-12-25",
@@ -366,7 +407,7 @@
    ]
   },
   {
-   "id": 26,
+   "id": 29,
    "title": "The Breakup of a Lifetime: What’s Next for Kevin Durant After His Sudden Nike Split?",
    "source": "Hypebeast",
    "date": "2026-12-25",
@@ -381,7 +422,7 @@
    ]
   },
   {
-   "id": 27,
+   "id": 30,
    "title": "Nike Goes Heavy on \"Challenge Red\" for the Air Max Plus",
    "source": "Hypebeast",
    "date": "2026-12-25",
@@ -394,34 +435,7 @@
    ]
   },
   {
-   "id": 28,
-   "title": "NOCTA and Nike Expand Their Footwear Lineup With the Air Modmax \"Volt\"",
-   "source": "Hypebeast",
-   "date": "2026-12-25",
-   "content": "Summary Drake and Nike are adding a brand-new Air Modmax silhouette to the growing NOCTA footwear rangeCovered in Volt aside from a small silver area at the toe, the design pairs VaporMax and Liquid Max outsole cups with a wavy padded upperSneaker Market reports a spring 2027 release and a $180 USD adult price for the NOCTA x Nike Air Modmax “Volt” (IQ6711-700). The report does not give a confirmed release day. Name: NOCTA x Nike Air Modmax \"Volt\"Colorway: Volt/Metallic Silver-AmarilloSKU: IQ6711-700Reported Adult Price: $180 USDReported Release: Spring 2027 (Sneaker Market)NOCTA and Nike are continuing to grow their collaborative footwear lineup with the addition of the NOCTA x Nike Air Modmax \"Volt\". Having already released several iterations of the Hot Step alongside the Glide, Drake and the Swoosh now introduce yet another brand-new model dressed in a vibrant Volt colorway.As its nam",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F23%2Fnocta-nike-air-modmax-volt-iq6711-700-first-look-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/nocta-nike-air-modmax-volt-iq6711-700-first-look-release-info",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE",
-    "UGG"
-   ]
-  },
-  {
-   "id": 29,
-   "title": "Nike Reportedly Sets Fall 2027 Debut for Victor Wembanyama's Wemby 1 Totality",
-   "source": "Hypebeast",
-   "date": "2026-12-25",
-   "content": "Summary Nike is launching Victor Wembanyama's inaugural signature shoe, the Nike Wemby 1 Totality, in Fall 2027Priced at $180 USD, the silhouette debuts in \"Black/Light Curry\" and \"Black/Metallic Silver\" colorwaysThe \"Totality\" moniker breaks from recent signature naming conventions and likely signals a tech-forward build Nike is preparing to launch the Nike Wemby 1 Totality, Victor Wembanyama's inaugural signature shoe, in Fall 2027. Arriving after four pro seasons—as the Frenchman pairs his defensive presence with a major 2026-27 scoring leap—the model lands between the start of July and the end of September.The Nike Wemby 1 Totality title breaks from signature naming conventions like the Ja 4, Book 3, and SHAI 002. Although Nike already runs a \"Totality\" workout gear franchise, the name likely reflects technical capabilities, following Swoosh signature breakthroughs like the Ja 4's JA",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F23%2Fnike-sets-fall-2027-debut-victor-wembanyamas-wemby-1-totality-reports-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/nike-sets-fall-2027-debut-victor-wembanyamas-wemby-1-totality-reports",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 30,
+   "id": 31,
    "title": "Stepping Out: What NBA Stars Wore in Their Sneaker Free Agency Debut",
    "source": "Nice Kicks",
    "date": "2026-12-23",
@@ -432,7 +446,7 @@
    "relatedBrands": []
   },
   {
-   "id": 31,
+   "id": 32,
    "title": "PUMA and Another Cotton Lab Bring Back the Deviate Pure NITRO",
    "source": "Nice Kicks",
    "date": "2026-12-22",
@@ -445,7 +459,7 @@
    ]
   },
   {
-   "id": 32,
+   "id": 33,
    "title": "Hartcopy Flips the Polka Dots on Its adidas Hyperboost Run",
    "source": "Nice Kicks",
    "date": "2026-12-21",
@@ -458,7 +472,7 @@
    ]
   },
   {
-   "id": 33,
+   "id": 34,
    "title": "Friday Finds: MTA Air Max 95s, a $100 Satoshi Alternative and $500 New Balances",
    "source": "Nice Kicks",
    "date": "2026-12-18",
@@ -471,7 +485,7 @@
    ]
   },
   {
-   "id": 34,
+   "id": 35,
    "title": "247 and PUMA Return With the Deviate NITRO Elite 4 and Deviate Pure NITRO",
    "source": "Nice Kicks",
    "date": "2026-12-17",
@@ -484,7 +498,7 @@
    ]
   },
   {
-   "id": 35,
+   "id": 36,
    "title": "The Best Nike Vomero Styles for Every Rotation",
    "source": "Nice Kicks",
    "date": "2026-12-17",
@@ -497,7 +511,7 @@
    ]
   },
   {
-   "id": 36,
+   "id": 37,
    "title": "Buyer’s Guide: The Best Nike Air Force 1s Available Right Now",
    "source": "Nice Kicks",
    "date": "2026-12-15",
@@ -510,7 +524,7 @@
    ]
   },
   {
-   "id": 37,
+   "id": 38,
    "title": "Holiday Shopping Made Easy With adidas and Amazon Prime",
    "source": "Nice Kicks",
    "date": "2026-12-09",
