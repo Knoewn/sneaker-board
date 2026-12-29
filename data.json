@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29 02:22",
+ "updatedAt": "2026-12-29 13:26",
  "sources": {
   "releases": "Sole Retriever (JSON-LD)",
   "news": [
@@ -18,8 +18,8 @@
   "ADIDAS",
   "ASICS",
   "CONVERSE",
+  "HOKA",
   "JORDAN",
-  "MIZUNO",
   "NEW BALANCE",
   "NIKE",
   "PUMA",
@@ -31,6 +31,19 @@
  "news": [
   {
    "id": 1,
+   "title": "Kevin Durant 為 Nike KD 19 注入牛仔靴縫線設計",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-28",
+   "content": "摘要 Kevin Durant 在 Houston 出戰 Thunder 時穿上一雙全新黑橙配色的 Nike KD 19這款「Texas」配色融入牛仔靴風格的縫線設計，目前尚未確認發售日期 12 月 27 日，Kevin Durant 在 Houston 上場時，穿著一雙縫線設計宛如出自西部靴店的 Nike KD 19。這位火箭隊前鋒在對陣 Oklahoma City Thunder 時穿上了這款黑色與橙色配色。最顯眼的位置在鞋跟。兩排縫線沿著鞋側延伸而下，然後向上捲曲成尖角。同樣的圖案貫穿鞋頭，而橙色點綴則勾勒出鞋舌上的 KD 標誌以及前方的迷你 Swoosh。對 Durant 而言，橙色呼應了他 2006-07 賽季效力 Texas Longhorns 的時光。Sneaker News 已將這款配色命名為「Texas」，儘管 Nike 尚未宣布發售消息。自 Nike 結束他的終身合約後，Durant 繼續穿著他的簽名系列作賽。在對陣 Thunder 的四天前，他在 Philadelphia 穿上聖誕版 KD 19，隨後在鞋上簽名並贈予兩名年輕球迷。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fkevin-durant-nike-kd-19-texas-00.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/kevin-durant-nike-kd-19-texas-black-orange-cowboy-boot-stitching",
+   "lang": "zh",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 2,
    "title": "Air Jordan ’72 SP：兩側設計宛如截然不同的波鞋",
    "source": "Hypebeast 中文",
    "date": "2026-12-28",
@@ -43,7 +56,7 @@
    ]
   },
   {
-   "id": 2,
+   "id": 3,
    "title": "Jarrett Allen 穿上 Converse Chuck Taylor 交出「雙雙」成績",
    "source": "Hypebeast 中文",
    "date": "2026-12-28",
@@ -56,7 +69,7 @@
    ]
   },
   {
-   "id": 3,
+   "id": 4,
    "title": "Nike Dunk Low 最新「Animal Print」配色展現狂野動物紋理",
    "source": "Hypebeast 中文",
    "date": "2026-12-28",
@@ -69,7 +82,7 @@
    ]
   },
   {
-   "id": 4,
+   "id": 5,
    "title": "BEAUTY&YOUTH x PUMA 攜手重塑「SUEDE CLASSIC」復古聯乘鞋款",
    "source": "Hypebeast 中文",
    "date": "2026-12-28",
@@ -82,7 +95,7 @@
    ]
   },
   {
-   "id": 5,
+   "id": 6,
    "title": "Liberty Walk、atmos 及 adidas Originals 攜手打造全新 Superstar 82",
    "source": "Hypebeast 中文",
    "date": "2026-12-28",
@@ -95,7 +108,7 @@
    ]
   },
   {
-   "id": 6,
+   "id": 7,
    "title": "ADAM ET ROPÉ 即將推出獨家柔和黃色 Salomon XT-6 GTX 聯乘鞋款",
    "source": "Hypebeast 中文",
    "date": "2026-12-28",
@@ -108,7 +121,7 @@
    ]
   },
   {
-   "id": 7,
+   "id": 8,
    "title": "Air Jordan 1 Low OG 最新「Chinese New Year」配色將 Swoosh 融入皮革祥雲圖案",
    "source": "Hypebeast 中文",
    "date": "2026-12-28",
@@ -122,7 +135,7 @@
    ]
   },
   {
-   "id": 8,
+   "id": 9,
    "title": "Nike Zoom Vomero 5 最新「Pink Spell」配色連中底也不放過",
    "source": "Hypebeast 中文",
    "date": "2026-12-28",
@@ -135,7 +148,7 @@
    ]
   },
   {
-   "id": 9,
+   "id": 10,
    "title": "Mattias Gollin 為 Vans Authentic 注入星閃奢華改造",
    "source": "Hypebeast 中文",
    "date": "2026-12-28",
@@ -148,7 +161,7 @@
    ]
   },
   {
-   "id": 10,
+   "id": 11,
    "title": "Nike Mind 001 推出全新高對比度「Racer Blue/Volt」配色",
    "source": "Hypebeast 中文",
    "date": "2026-12-28",
@@ -161,7 +174,7 @@
    ]
   },
   {
-   "id": 11,
+   "id": 12,
    "title": "ASICS 推出全新極簡配色 GEL-KAYANO 14「Linen/Stone」",
    "source": "Hypebeast 中文",
    "date": "2026-12-28",
@@ -174,7 +187,20 @@
    ]
   },
   {
-   "id": 12,
+   "id": 13,
+   "title": "Kevin Durant Brings Cowboy Boot Stitching to the Nike KD 19",
+   "source": "Hypebeast",
+   "date": "2026-12-28",
+   "content": "Summary Kevin Durant wore a new black and orange Nike KD 19 against the Thunder in HoustonThe “Texas” colorway features cowboy boot-style stitching and has no confirmed release date Kevin Durant took the floor in Houston on December 27 in a pair of Nike KD 19s with stitching straight out of a Western boot shop. The Rockets forward wore the black and burnt orange colorway against the Oklahoma City Thunder.The easiest place to see it is the heel. Two rows of thread sweep down the side of the shoe, then curl back up into a sharp point. The same pattern runs across the toe, while orange hits pick out the KD logo on the tongue and the small Swoosh up front.For Durant, burnt orange goes back to his 2006-07 season with the Texas Longhorns. Sneaker News has dubbed the colorway “Texas,” though Nike hasn’t announced a retail release.Durant has continued to play in his signature line since Nike end",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F28%2Fkevin-durant-nike-kd-19-texas-00.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/kevin-durant-nike-kd-19-texas-black-orange-cowboy-boot-stitching",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 14,
    "title": "The Air Jordan ’72 SP Looks Like Two Different Sneakers From Each Side",
    "source": "Hypebeast",
    "date": "2026-12-28",
@@ -187,7 +213,7 @@
    ]
   },
   {
-   "id": 13,
+   "id": 15,
    "title": "Jarrett Allen Put Up a Double-Double in Converse Chuck Taylors",
    "source": "Hypebeast",
    "date": "2026-12-28",
@@ -200,7 +226,7 @@
    ]
   },
   {
-   "id": 14,
+   "id": 16,
    "title": "Nike Goes Full Safari on the Dunk Low \"Animal Print\"",
    "source": "Hypebeast",
    "date": "2026-12-28",
@@ -213,7 +239,7 @@
    ]
   },
   {
-   "id": 15,
+   "id": 17,
    "title": "BEAUTY&YOUTH x PUMA Turn Back the Clock With the \"SUEDE CLASSIC\"",
    "source": "Hypebeast",
    "date": "2026-12-28",
@@ -226,7 +252,7 @@
    ]
   },
   {
-   "id": 16,
+   "id": 18,
    "title": "Liberty Walk, atmos and adidas Originals Build a Show-Ready Superstar 82",
    "source": "Hypebeast",
    "date": "2026-12-28",
@@ -239,7 +265,7 @@
    ]
   },
   {
-   "id": 17,
+   "id": 19,
    "title": "ADAM ET ROPÉ To Release an Exclusive Muted Yellow Salomon XT-6 GTX",
    "source": "Hypebeast",
    "date": "2026-12-28",
@@ -253,7 +279,7 @@
    ]
   },
   {
-   "id": 18,
+   "id": 20,
    "title": "The Air Jordan 1 Low OG \"Chinese New Year\" Wraps Its Swoosh in Leather Clouds",
    "source": "Hypebeast",
    "date": "2026-12-28",
@@ -267,7 +293,7 @@
    ]
   },
   {
-   "id": 19,
+   "id": 21,
    "title": "The Nike Zoom Vomero 5 \"Pink Spell\" Doesn't Even Spare the Midsole",
    "source": "Hypebeast",
    "date": "2026-12-28",
@@ -280,7 +306,7 @@
    ]
   },
   {
-   "id": 20,
+   "id": 22,
    "title": "Mattias Gollin Gives the Vans Authentic a Star-Studded Luxury Makeover",
    "source": "Hypebeast",
    "date": "2026-12-28",
@@ -293,7 +319,7 @@
    ]
   },
   {
-   "id": 21,
+   "id": 23,
    "title": "Nike Turns Up the Contrast on the Mind 001 \"Racer Blue/Volt\"",
    "source": "Hypebeast",
    "date": "2026-12-28",
@@ -306,7 +332,7 @@
    ]
   },
   {
-   "id": 22,
+   "id": 24,
    "title": "ASICS Strips Back the GEL-KAYANO 14 in \"Linen/Stone\"",
    "source": "Hypebeast",
    "date": "2026-12-28",
@@ -319,20 +345,73 @@
    ]
   },
   {
-   "id": 23,
-   "title": "Mizuno and BEAMS Unveil the Collaborative MORELIA LS BEAMS",
-   "source": "Hypebeast",
+   "id": 25,
+   "title": "Converse’s Greasiest Chuck Taylors Belong in the 'Mad Max' Universe",
+   "source": "Highsnobiety",
    "date": "2026-12-28",
-   "content": "Mizuno and BEAMS, celebrating its 50th anniversary in 2026, are teaming up to release a new collaborative model: the MORELIA LS BEAMS.The release reimagines Mizuno’s classic MORELIA LS. Drawing inspiration from the futsal shoes of the 2010s, the silhouette has been thoughtfully reconstructed to complement a modern lifestyle.Rooted in the concept of \"Dress-up Football,\" the collaboration updates the classic silhouette and inventive upper of the MORELIA LS through a fashion-forward lens. By seamlessly blending the functional beauty cultivated on the pitch with a sophisticated, casual dress style, the two brands have infused a traditional football boot with an entirely new attitude.Standout details borrow heavily from the essence of traditional dress shoes. A refined design reminiscent of a wingtip is paired with a decorative kiltie tongue that adds a bold touch to the upper. Asymmetric fab",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2Fmizuno-x-beams-morelia-ls-beams-FT.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/mizuno-x-beams-morelia-ls-beams",
+   "content": "Converse debuts a Distressed Leather Chuck 70 sneaker which looks like it survived the apocalypse in the most luxe way.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/converse-chuck-70-distressed-leather/",
    "lang": "en",
    "relatedBrands": [
-    "MIZUNO"
+    "CONVERSE"
    ]
   },
   {
-   "id": 24,
+   "id": 26,
+   "title": "adidas’ Blue Leather Sneaker Is as Luxe as It Is Spezial",
+   "source": "Highsnobiety",
+   "date": "2026-12-28",
+   "content": "adidas drops a nice vintage-ish blue leather Handball Spezial sneaker. Here's everything on the luxe release.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/adidas-handball-spezial-leather/",
+   "lang": "en",
+   "relatedBrands": [
+    "ADIDAS"
+   ]
+  },
+  {
+   "id": 27,
+   "title": "Shai’s Signature Nike Hoops Shoe Is as Saucy as the Original",
+   "source": "Highsnobiety",
+   "date": "2026-12-28",
+   "content": "Nike reveals Shai Gilgeous-Alexander's signature shoe, the Shai 002. It's just as clean as his first sneaker.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/nike-shai-002/",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 28,
+   "title": "Nike’s All-New Thicc Sneaker Is Like a Swoosh Balenci-HOKA Runner",
+   "source": "Highsnobiety",
+   "date": "2026-12-28",
+   "content": "Nike's Flow Neva is a brand-new HOKA-coded sneaker developed by the Greater China team. Here's everything on the exclusive release.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/nike-flow-neva-sneakers/",
+   "lang": "en",
+   "relatedBrands": [
+    "HOKA",
+    "NIKE"
+   ]
+  },
+  {
+   "id": 29,
+   "title": "Nike’s Winter-Worthy Air Max Has a Wild Side",
+   "source": "Highsnobiety",
+   "date": "2026-12-28",
+   "content": "Nike's Air Max 95 Big Bubble \"Fauna Brown\" sneaker is the latest wild & winter-ready sneaker wrapped in fur & reptilian textures.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/nike-air-max-95-fauna-brown-pony-hair/",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 30,
    "title": "This Fiery Caitlin 1 Is a Love Letter to Kansas",
    "source": "Highsnobiety",
    "date": "2026-12-28",
@@ -345,7 +424,7 @@
    ]
   },
   {
-   "id": 25,
+   "id": 31,
    "title": "Fugazi Put Your Full Winter Rotation in One Shoe",
    "source": "Highsnobiety",
    "date": "2026-12-28",
@@ -358,86 +437,20 @@
    ]
   },
   {
-   "id": 26,
-   "title": "New Balance’s Beefiest Dad Shoe Got a Nice Glow-Up",
-   "source": "Highsnobiety",
-   "date": "2026-12-28",
-   "content": "New Balance's 9060P is an updated version of the chunky dad shoe featuring a redesigned upper. Here's everything on the debut.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/new-balance-9060p-sneakers/",
-   "lang": "en",
-   "relatedBrands": [
-    "NEW BALANCE"
-   ]
-  },
-  {
-   "id": 27,
-   "title": "This Is adidas’ Most Ornate Loafer Yet",
-   "source": "Highsnobiety",
-   "date": "2026-12-28",
-   "content": "adidas' Handball Spezial Loafer gets an elaborate makeover, featuring patterned leather uppers.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/adidas-handball-spezial-loafer-cargo-brown/",
-   "lang": "en",
-   "relatedBrands": [
-    "ADIDAS"
-   ]
-  },
-  {
-   "id": 28,
-   "title": "Nike Turns Air Jordans Into Incredibly Artful CNY Sneakers",
-   "source": "Highsnobiety",
-   "date": "2026-12-28",
-   "content": "The Air Jordan 1 Low sneaker transforms into a beautiful brown \"Chinese New Year\" sneaker with luxe nods to the holiday.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/jordan-1-low-chinese-new-year/",
-   "lang": "en",
-   "relatedBrands": [
-    "JORDAN",
-    "NIKE"
-   ]
-  },
-  {
-   "id": 29,
-   "title": "Nike’s Lovely Retro Sneaker Went from OG to Goat",
-   "source": "Highsnobiety",
-   "date": "2026-12-28",
-   "content": "Nike's OG Moon Shoe joins the \"Year of the Goat\" lineup dressed in a cool gradient design.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/nike-moon-shoe-lunar-new-year/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 30,
-   "title": "In “Photon Dust,” Nike’s ACG Hiking Shoe Is Absurdly Clean",
-   "source": "Highsnobiety",
-   "date": "2026-12-28",
-   "content": "Nike's ACG Zegama Hike sneaker-boot returns in a new crispy-clean colorway called \"Photon Dust.\" Here's everything on the release.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/nike-acg-zegama-hike-photon-dust-shoes/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 31,
-   "title": "近賞 Nike Air Flightposite 3 最新「Black/Royal Blue」配色",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-27",
-   "content": "摘要 最新圖片展示了 Nike Air Flightposite 3 的原廠黑藍配色兩條藍色綁帶包覆著鞋身獨特的面泡結構據傳該鞋款將於 2027 年 3 月 5 日發售，定價為 $240 美元 名稱：Nike Air Flightposite 3配色：Black/Metallic Silver/Royal Blue/AllureSKU：IO9202-001建議售價：$240 美元（傳聞）發布日期：2027 年 3 月 5 日（傳聞）發售點：有待確認當 Nike Air Flightposite 3 即將回歸的消息在 2 月傳出時，具體配色依然懸而未決。如今釋出的最新產品圖片，讓我們得以近賞其中一款元祖配色「Black/Royal Blue」。Eric Avar 於 2001 年為 Nike 的 Alpha Project 操刀設計了第三代 Flightposite。這雙鞋最具標誌性的設計從側面看一目了然：黑色模製鞋面兩側飾有兩個半透明的凹凸組件。從上方俯視，圍繞這些組件的藍色框架同時充當了橫跨前腳掌與腳踝的搭帶。藍色元素一直向下延伸至外底，勾勒出銀色 Swoosh 標誌的輪廓。鞋跟處則有一條金屬銀色飾條由鞋底幾乎一直延伸至鞋領。據 Sneaker Market 報導，此鞋款將於 2027 年 3 月 5 日發售，定價為 $240 美元。Nike 官方目前尚未確認具體日期或售價。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fnike-air-flightposite-3-black-royal-blue-io9202-001-release-info-0.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/nike-air-flightposite-3-black-royal-blue-io9202-001-release-info",
-   "lang": "zh",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
    "id": 32,
+   "title": "Nike’s Doernbecher Freestyle 2026 Collection Continues a Legacy of Giving Back",
+   "source": "Nice Kicks",
+   "date": "2026-12-27",
+   "content": "Few sneaker collaborations carry the same meaning as Nike’s Doernbecher Freestyle program. What began in 2004 as a partnership between Nike and OHSU Doernbecher… The post Nike’s Doernbecher Freestyle 2026 Collection Continues a Legacy of Giving Back appeared first on Nice Kicks .",
+   "image": "https://www.nicekicks.com/files/2026/10/imgi_1_nike-db-freestyle-xxii-group-scaled.jpeg",
+   "link": "https://www.nicekicks.com/nike-2026-doernbecher-freestyle-collection/",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 33,
    "title": "Stepping Out: What NBA Stars Wore in Their Sneaker Free Agency Debut",
    "source": "Nice Kicks",
    "date": "2026-12-23",
@@ -448,7 +461,7 @@
    "relatedBrands": []
   },
   {
-   "id": 33,
+   "id": 34,
    "title": "PUMA and Another Cotton Lab Bring Back the Deviate Pure NITRO",
    "source": "Nice Kicks",
    "date": "2026-12-22",
@@ -461,7 +474,7 @@
    ]
   },
   {
-   "id": 34,
+   "id": 35,
    "title": "Hartcopy Flips the Polka Dots on Its adidas Hyperboost Run",
    "source": "Nice Kicks",
    "date": "2026-12-21",
@@ -474,7 +487,7 @@
    ]
   },
   {
-   "id": 35,
+   "id": 36,
    "title": "Friday Finds: MTA Air Max 95s, a $100 Satoshi Alternative and $500 New Balances",
    "source": "Nice Kicks",
    "date": "2026-12-18",
@@ -487,7 +500,7 @@
    ]
   },
   {
-   "id": 36,
+   "id": 37,
    "title": "247 and PUMA Return With the Deviate NITRO Elite 4 and Deviate Pure NITRO",
    "source": "Nice Kicks",
    "date": "2026-12-17",
@@ -500,7 +513,7 @@
    ]
   },
   {
-   "id": 37,
+   "id": 38,
    "title": "The Best Nike Vomero Styles for Every Rotation",
    "source": "Nice Kicks",
    "date": "2026-12-17",
@@ -513,7 +526,7 @@
    ]
   },
   {
-   "id": 38,
+   "id": 39,
    "title": "Buyer’s Guide: The Best Nike Air Force 1s Available Right Now",
    "source": "Nice Kicks",
    "date": "2026-12-15",
@@ -523,19 +536,6 @@
    "lang": "en",
    "relatedBrands": [
     "NIKE"
-   ]
-  },
-  {
-   "id": 39,
-   "title": "Holiday Shopping Made Easy With adidas and Amazon Prime",
-   "source": "Nice Kicks",
-   "date": "2026-12-09",
-   "content": "With the holiday season in full swing, finding the right gift for the sneakerhead, athlete, or streetwear enthusiast in your life doesn’t have to… The post Holiday Shopping Made Easy With adidas and Amazon Prime appeared first on Nice Kicks .",
-   "image": "https://www.nicekicks.com/files/2026/12/IMG_4453-e1796768231219.png",
-   "link": "https://www.nicekicks.com/adidas-amazon-prime-holiday-shopping/",
-   "lang": "en",
-   "relatedBrands": [
-    "ADIDAS"
    ]
   }
  ]
