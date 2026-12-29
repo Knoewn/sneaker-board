@@ -1,5 +1,5 @@
 window.SNEAKER_DATA = {
- "updatedAt": "2026-12-29 13:26",
+ "updatedAt": "2026-12-30 00:07",
  "sources": {
   "releases": "Sole Retriever (JSON-LD)",
   "news": [
@@ -16,21 +16,208 @@ window.SNEAKER_DATA = {
  ],
  "brands": [
   "ADIDAS",
-  "ASICS",
   "CONVERSE",
   "HOKA",
   "JORDAN",
   "NEW BALANCE",
   "NIKE",
   "PUMA",
-  "SALOMON",
-  "UGG",
-  "VANS"
+  "UGG"
  ],
  "releases": [],
  "news": [
   {
    "id": 1,
+   "title": "Onitsuka Tiger 為 MEXICO 66 打造羊年專屬絨毛設計",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-29",
+   "content": "鞋款： Onitsuka Tiger MEXICO 66 New Year 2027 Special Edition配色： 白／紅SKU： 待定建議售價： $1,420 HKD（約 $181 USD）發售日期： 現已發售發售點： Onitsuka Tiger為慶祝 2027 年，Onitsuka Tiger 為其旗艦鞋款 MEXICO 66 帶來充滿觸感的重新演繹。此特別版突破了標準的經典飾面，展現出羊年的俏皮特質。該日本品牌運用意想不到的表面材質對比，為這款熟悉的輪廓注入新意，同時保留其傳統根基。材質對比成為了設計的核心。純白鞋面採用靈感源自山羊皮的紋理飾面，為更大膽的元素提供精緻的背景。Onitsuka Tiger 經典虎爪紋和鞋跟處融入深紅色長絨毛，模仿羊毛的柔軟質感。白色刺繡在毛絨後跟標籤上格外醒目，為這款經典跑鞋增添層次感與個性。這些充滿巧思的細節亦延伸至鞋內。深紅色鞋墊飾有以彎曲羊角為靈感的原創印花圖案。搭配紅色外底點綴，此鞋款在展現節日氣息的同時，亦不失日常穿搭的實用性。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fonitsuka-tiger-mexico-66-new-year-2027-special-edition-info-0000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/onitsuka-tiger-mexico-66-new-year-2027-special-edition-release-info",
+   "lang": "zh",
+   "relatedBrands": []
+  },
+  {
+   "id": 2,
+   "title": "Air Jordan OG 最新「Valentine’s Day」綻放「University Red」浪漫氣息",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-29",
+   "content": "名稱：Air Jordan OG「Valentine’s Day」配色：University Red/Black貨號：JA6745-600建議零售價：$165 美元發售日期：2027 年發售點：NikeJordan Brand 為慶祝 2027 年情人節，特別為極具歷史意義的女裝鞋款 Air Jordan OG 注入浪漫氣息。今回鞋款以「University Red/Black」配色亮相，捨棄了俗套的粉紅色調與心形圖案，改以華麗的布料訴說浪漫故事。鞋面採用皮革與提花布料結合而成，深邃的「University Red」上點綴著同色系的玫瑰、樹葉與小花，近看細節豐富，遠觀則融為濃郁的深紅色調。類似 Air Jordan 13 的流線型波浪裁片從前足一路延伸至腳踝與鞋踭，俐落的黑色滾邊與低調的紅色縫線，讓雕塑般的線條在滿佈圖案的鞋面上依然清晰可見。黑色鞋帶與花卉編織鞋舌互相呼應，配合柔軟的黑色鞋領與內襯，完美勾勒出深紅色的編織細節。鞋舌頂部與鞋踭中央皆繡有黑色 Jumpman 標誌，靜靜地融入圖案之中，而紅色鞋墊上亦印有對比鮮明的黑色 Jumpman 標誌。敬請設定好提醒，並緊貼 Hypebeast Drops 掌握最新發售情報。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fair-jordan-og-valentines-day-university-red-black-ja6745-600-official-images-release-info-0.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/air-jordan-og-valentines-day-university-red-black-ja6745-600-official-images-release-info",
+   "lang": "zh",
+   "relatedBrands": [
+    "JORDAN",
+    "NIKE"
+   ]
+  },
+  {
+   "id": 3,
+   "title": "JAH JAH 重新演繹 adidas Harden Vol. 11",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-29",
+   "content": "鞋款： JAH JAH x adidas Harden Vol. 11配色： Core Black/Team Collegiate Red-Yellow型號： LB9018建議零售價： $160 美元發售日期： 2027 年 1 月 1 日發售地點： adidasJAH JAH x adidas Harden Vol. 11 是 James Harden 最新簽名籃球鞋的首批聯乘版本之一。是次合作將泛非主義圖案帶到球場上，為這款鞋履帶來了大膽的視覺重塑。隨著 adidas Basketball 不斷擴大其創意合作夥伴陣容，JAH JAH 亦踏上籃球場，重新演繹 Harden 的最新鞋款。這家總部設於巴黎的創意工作室以官方「Core Black/Team Collegiate Red-Yellow」配色為基礎，將綠、黃、橙及紅色的流動漸變色彩注入鞋款的模製合成鞋籠之中。暖色調的覆蓋層與深色基礎形成強烈對比，突顯出運動鞋流暢的幾何形狀，同時沒有改變其核心結構。JAH JAH 的聯乘標誌印在鞋舌外側、鞋舌拉環及鞋墊上，令整體設計更趨完善而不會顯得擁擠。JAH JAH x adidas Harden Vol. 11 將於 2027 年 1 月 1 日發售。敬請設定提醒，並在 Hypebeast Drops 搶先掌握最新發售資訊。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fjah-jah-studio-adidas-harden-vol-11-lb9018-collaboration-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/jah-jah-studio-adidas-harden-vol-11-lb9018-collaboration-release-info",
+   "lang": "zh",
+   "relatedBrands": [
+    "ADIDAS"
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Nude Project 與 Sebago 為 Ranger 鞋款點綴櫻桃細節",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-29",
+   "content": "名稱：Nude Project x Sebago Campsides Ranger配色：粉色/酒紅/啡色SKU：待定建議零售價：待定發售日期：現已發售購買渠道：Nude Project繼 2025 年首度合作大獲成功後，Nude Project 與 Sebago 再次攜手展開鞋履企劃的第二章。這個巴塞隆拿街頭品牌再次重新演繹 Sebago Campsides 系列標誌性的 Ranger 輪廓，為這款美國傳統經典注入隨性態度。最新版本以溫暖的三色麂皮為這雙粗獷的莫卡辛鞋注入新鮮感。柔軟的粉紅色覆蓋鞋面與鞋跟提環，深酒紅色則包覆鞋領與鞋眼片。濃郁的啡色麂皮包覆下半部以穩固鞋面，並搭載厚實的淺啡色凸紋外底。俐落的白色對比縫線勾勒出鞋頭輪廓，配以斑點啡色鞋帶、銀色鞋眼及低調的 Nude Project 側面編織標籤。深色鞋墊上印有雙方品牌標誌，而標誌性的櫻桃造型吊飾則為 Nude Project 的創意世界增添了一絲玩味點綴。為慶祝是次發布，雙方打造了以復古平面廣告為靈感的企劃。這場視覺敘事以一張復古海報為核心，將永恆造型與詼諧標語「你的父親在 1987 年穿著，你的心上人在 2027 年穿著」完美結合。這句略帶戲謔的標語突顯了 Ranger 鞋款的持久魅力，展現出這款經典輪廓如何輕鬆跨越世代與風格。 View this post on InstagramA post shared by NUDE PROJECT (@nudeproject) Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fnude-project-x-sebago-capsides-ranger-collab-release-info-0000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/nude-project-sebago-capsides-ranger-collaboration-release-info",
+   "lang": "zh",
+   "relatedBrands": []
+  },
+  {
+   "id": 5,
+   "title": "Havaianas x P. Andrade「Top Cut」為經典人字拖注入分趾設計",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-29",
+   "content": "摘要 Havaianas x P. Andrade 攜手推出分趾設計的「Top Cut」人字拖。鞋款曾於 Paris Fashion Week 率先亮相，致敬日本傳統草履的根源，並帶來黑色與復古沙色兩種選擇。此系列將於 2027 年 1 月在全球限量發售。 Havaianas 與 P. Andrade 正式推出首個聯乘企劃，以全新 Havaianas x P. Andrade「Top Cut」人字拖為焦點。此合作鞋款率先於巴黎男裝週的 P. Andrade 2027 春夏系列時裝展上亮相，為這款日常必備的巴西經典鞋履帶來嶄新的分趾設計。作為兩個巴西品牌之間的創意交流，「Top Cut」在前方加入分趾開口設計，直接向最初啟發 Havaianas「Tradi」的日本草履涼鞋致敬。在 P. Andrade 創辦人兼創意總監 Pedro Andrade 與 Paula Kim 的帶領下，這款輪廓打破傳統人字拖的比例，呈現出更為俐落且適合走上時裝展天橋的造型。是次發售帶來黑色與復古米色兩種低調配色。米色版本沒有選擇純白色，而是刻意呈現出略帶穿舊感的色調，為深受大眾喜愛的經典白色 Havaianas 注入全新氣象。Havaianas x P. Andrade「Top Cut」將於 2027 年 1 月在世界各地指定 Havaianas 門市限量發售。 View this post on Instagram A post shared by Havaianas Europe (@havaianaseurope) Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fhavaianas-p-andrade-top-cut-tabi-fip-flop-collaboration-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/havaianas-p-andrade-top-cut-tabi-fip-flop-collaboration-release-info",
+   "lang": "zh",
+   "relatedBrands": []
+  },
+  {
+   "id": 6,
+   "title": "New Balance 率先慶祝羊年 推出 10 款鞋履別注系列",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-29",
+   "content": "名稱：New Balance「LUNAR NEW YEAR 2027」系列建議零售價：$90 至 $180 美元發售日期：2027 年 1 月 1 日發售點：atmosNew Balance 推出「LUNAR NEW YEAR 2027」別注系列以迎接羊年。系列靈感源自此生肖的溫和本性、創造力及游牧遷徙特質，將實用的傳統服飾與現代運動裝完美融合。此 10 款鞋履陣容並未大量採用具節日氣息的紅色，反而偏好取自該動物自然棲息地的大地色調。深紅色的鞋舌標籤縫線與特別訂製的利是封鞋墊，巧妙地點綴出節日氣氛。在鞋款與服飾上，柔軟的長絨毛面料與源自絎縫工藝的刺繡互相輝映。兩款全黑鞋型領銜鞋履陣容：標準版 1890 以及受莫卡辛鞋（moccasin）啟發的 1890A。204L 則汲取 2000 年代跑步鞋庫的靈感，帶來單一紅色麂皮配色，以及灰色與海軍藍麂皮款式。最後登場的還有啡色與灰色麂皮版本的 574 和 880R，以及黑白配色的皮革 MT10 款式。此系列定價介乎 $90 至 $180 美元之間，將於 2027 年 1 月 1 日登陸日本，在指定 atmos 門店及 atmos 官方網站獨家發售。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fnew-balance-lunar-new-year-2027-collection-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/new-balance-lunar-new-year-2027-collection-release-info",
+   "lang": "zh",
+   "relatedBrands": [
+    "NEW BALANCE"
+   ]
+  },
+  {
+   "id": 7,
+   "title": "Onitsuka Tiger Gives the MEXICO 66 a Woolly Makeover for Year of the Goat",
+   "source": "Hypebeast",
+   "date": "2026-12-29",
+   "content": "Name: Onitsuka Tiger MEXICO 66 New Year 2027 Special EditionColorway: White/RedSKU: TBCMSRP: $1,420 HKD (approx. $181 USD)Release Date: Available NowWhere to Buy: Onitsuka TigerOnitsuka Tiger celebrates New Year 2027 with a tactile reinterpretation of its flagship MEXICO 66. Moving beyond standard archival finishes, this special edition channels the playful character of the Year of the Goat. The Japanese label leans into unexpected surface contrast, updating the familiar silhouette without sacrificing its heritage roots.Material contrast anchors the design. A crisp white upper features a textured finish inspired by goatskin, setting a refined backdrop for bolder elements. Across the Onitsuka Tiger Stripes and heel, deep red plush pile mimics the soft loft of sheep's wool. White embroidery pops against the fuzzy back tab, adding depth and character to the classic runner.That thoughtful de",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F29%2Fonitsuka-tiger-mexico-66-new-year-2027-special-edition-info-0000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/onitsuka-tiger-mexico-66-new-year-2027-special-edition-release-info",
+   "lang": "en",
+   "relatedBrands": []
+  },
+  {
+   "id": 8,
+   "title": "The Air Jordan OG “Valentine’s Day” Blooms in “University Red”",
+   "source": "Hypebeast",
+   "date": "2026-12-29",
+   "content": "Name: Air Jordan OG “Valentine’s Day”Colorway: University Red/BlackSKU: JA6745-600MSRP: $165 USDRelease Date: 2027Where to Buy: NikeJordan Brand is celebrating Valentine's Day 2027 with a romantic take on one of its most historically significant women's models: the Air Jordan OG.For this iteration, the sneaker arrives in a “University Red/Black” colorway that trades predictable pink accents and heart graphics for ornate textile storytelling. Crafted from a combination of leather and woven jacquard fabric, the upper is draped in deep \"University Red\" featuring tonal roses, leaves and small blossoms that read richly up close while coalescing into a dense crimson finish from afar.Sweeping, Air Jordan 13–adjacent wavy panels wrap dynamically from the forefoot up around the ankle and heel, delineated by crisp black piping and subtle tonal red stitching that keep the sculptural lines legible b",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F29%2Fair-jordan-og-valentines-day-university-red-black-ja6745-600-official-images-release-info-0.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/air-jordan-og-valentines-day-university-red-black-ja6745-600-official-images-release-info",
+   "lang": "en",
+   "relatedBrands": [
+    "JORDAN",
+    "NIKE"
+   ]
+  },
+  {
+   "id": 9,
+   "title": "JAH JAH Takes On the adidas Harden Vol. 11",
+   "source": "Hypebeast",
+   "date": "2026-12-29",
+   "content": "Name: JAH JAH x adidas Harden Vol. 11Colorway: Core Black/Team Collegiate Red-YellowSKU: LB9018MSRP: $160 USDRelease Date: January 1, 2027Where to Buy: adidasThe JAH JAH x adidas Harden Vol. 11 marks one of the very first collaborative takes on James Harden's newest signature basketball shoe. Bringing Pan-African motifs to the court, the partnership delivers a bold visual rework of the silhouette.As adidas Basketball deepens its roster of creative partners, JAH JAH steps onto the hardwood to reinterpret Harden's latest model. Dressed in an official \"Core Black/Team Collegiate Red-Yellow\" colorway, the Paris-based creative studio drenches the shoe's molded synthetic cage in a flowing gradient of green, yellow, orange, and red.The warm-toned overlay cuts sharply against the dark foundation, drawing attention to the sneaker's sweeping geometry without altering its core build. Co-branded JAH",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F29%2Fjah-jah-studio-adidas-harden-vol-11-lb9018-collaboration-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/jah-jah-studio-adidas-harden-vol-11-lb9018-collaboration-release-info",
+   "lang": "en",
+   "relatedBrands": [
+    "ADIDAS"
+   ]
+  },
+  {
+   "id": 10,
+   "title": "Nude Project and Sebago Sweeten the Ranger With a Cherry on Top",
+   "source": "Hypebeast",
+   "date": "2026-12-29",
+   "content": "Name: Nude Project x Sebago Campsides RangerColorway: Pink/Burgundy/BrownSKU: TBCMSRP: TBCRelease Date: Available NowWhere to Buy: Nude ProjectFollowing their successful 2025 debut, Nude Project and Sebago reunite for a second chapter in their footwear partnership. The Barcelona streetwear label once again reimagines Sebago’s signature Ranger silhouette from the Campsides line, bringing its spontaneous attitude to the American heritage classic.This latest edition refreshes the rugged moccasin in a warm, tri-tone suede palette. Soft pink covers the vamp and heel tab, while deep burgundy wraps the collar and eyestay panels. Grounding the upper, rich brown suede lines the lower quarter and sits atop a chunky tan lugged outsole. Crisp white contrast stitching outlines the toe, complemented by speckled brown laces, silver eyelets, and a subtle woven Nude Project side tag. Dual branding stamps",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F29%2Fnude-project-x-sebago-capsides-ranger-collab-release-info-0000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/nude-project-sebago-capsides-ranger-collaboration-release-info",
+   "lang": "en",
+   "relatedBrands": [
+    "UGG"
+   ]
+  },
+  {
+   "id": 11,
+   "title": "New Balance Celebrates the Year of the Goat Early With a 10-Sneaker Capsule",
+   "source": "Hypebeast",
+   "date": "2026-12-29",
+   "content": "Name: New Balance \"LUNAR NEW YEAR 2027\" CollectionMSRP: $90 - $180 USDRelease Date: January 1, 2027Where to Buy: atmosNew Balance honors the Year of the Goat with its \"LUNAR NEW YEAR 2027\" capsule collection. Inspired by the zodiac sign's gentle nature, creativity, and nomadic migrations, the range merges practical heritage dress with contemporary sportswear.Rather than leaning heavily on festive red, the 10-pair lineup favors earth tones drawn from the animal's natural habitat. Subtle holiday nods appear through crimson tongue-tag stitching and custom red-envelope insoles. Across footwear and garments, plush long-pile fabrics pair with quilting-inspired embroidery.Two all-black silhouettes headline the footwear roster: the standard 1890 and the moccasin-influenced 1890A. Channeling 2000s running archives, the 204L arrives in a lone red suede colorway alongside a grey and navy suede pair",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F28%2Fnew-balance-lunar-new-year-2027-collection-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/new-balance-lunar-new-year-2027-collection-release-info",
+   "lang": "en",
+   "relatedBrands": [
+    "NEW BALANCE"
+   ]
+  },
+  {
+   "id": 12,
+   "title": "Converse’s Greasiest Chuck Taylors Belong in the 'Mad Max' Universe",
+   "source": "Highsnobiety",
+   "date": "2026-12-29",
+   "content": "Converse debuts a Distressed Leather Chuck 70 sneaker which looks like it survived the apocalypse in the most luxe way.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/converse-chuck-70-distressed-leather/",
+   "lang": "en",
+   "relatedBrands": [
+    "CONVERSE"
+   ]
+  },
+  {
+   "id": 13,
+   "title": "adidas’ Blue Leather Sneaker Is as Luxe as It Is Spezial",
+   "source": "Highsnobiety",
+   "date": "2026-12-29",
+   "content": "adidas drops a nice vintage-ish blue leather Handball Spezial sneaker. Here's everything on the luxe release.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/adidas-handball-spezial-leather/",
+   "lang": "en",
+   "relatedBrands": [
+    "ADIDAS"
+   ]
+  },
+  {
+   "id": 14,
+   "title": "Nike’s All-New Thicc Sneaker Is Like a Swoosh Balenci-HOKA Runner",
+   "source": "Highsnobiety",
+   "date": "2026-12-29",
+   "content": "Nike's Flow Neva is a brand-new HOKA-coded sneaker developed by the Greater China team. Here's everything on the exclusive release.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/nike-flow-neva-sneakers/",
+   "lang": "en",
+   "relatedBrands": [
+    "HOKA",
+    "NIKE"
+   ]
+  },
+  {
+   "id": 15,
+   "title": "Nike’s Winter-Worthy Air Max Has a Wild Side",
+   "source": "Highsnobiety",
+   "date": "2026-12-29",
+   "content": "Nike's Air Max 95 Big Bubble \"Fauna Brown\" sneaker is the latest wild & winter-ready sneaker wrapped in fur & reptilian textures.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/nike-air-max-95-fauna-brown-pony-hair/",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 16,
    "title": "Kevin Durant 為 Nike KD 19 注入牛仔靴縫線設計",
    "source": "Hypebeast 中文",
    "date": "2026-12-28",
@@ -43,12 +230,12 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 2,
+   "id": 17,
    "title": "Air Jordan ’72 SP：兩側設計宛如截然不同的波鞋",
    "source": "Hypebeast 中文",
    "date": "2026-12-28",
    "content": "摘要 Air Jordan ’72 SP 以修長鞋面搭配中縫設計與撞色側面裁片據悉「Legion Green」、「Gum Yellow」及「Black」配色的定價均為 $145 美元，預計將於 1 月 15 日登場 名稱：Air Jordan ’72 SP配色：Legion Green、Gum Yellow 及 BlackSKU：分別為 IX1587-300、IX1587-900 及 IX1587-001建議售價：每對售價 $145 美元（傳聞）發售日期：2027 年 1 月 15 日（傳聞）購買點：有待確定俯視這對「Legion Green」配色的 Air Jordan ’72 SP，鞋頭中央的縫線解釋了為何鞋身兩側看起來如此不同。鞋的一側覆以橄欖綠皮革，另一側則採用酒紅色設計。兩種顏色在鞋眼處互換位置，而海軍藍鞋帶則縱橫於沙色鞋舌之上。Jordan Brand 特意在鞋身兩側省去 Swoosh 標誌。鞋跟處有一個飾以圓圈的小型 23 字樣，而 Wings 標誌則隱藏於鞋墊上。「Gum Yellow」配色同樣以縫線將沙色與海軍藍一分為二。至於黑色版本，則透過對比色縫線突顯這道分界線。據 Sneaker Market 報道，這三款配色將於 2027 年 1 月 15 日上架，每對售價為 $145 美元。Jordan Brand 目前尚未確認發售日期或價格。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fair-jordan-72-sp-legion-green-00.jpg?w=800&cbr=1&q=90&fit=max",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fair-jordan-72-sp-legion-green-01.jpg?w=800&cbr=1&q=90&fit=max",
    "link": "https://hypebeast.com/zh/2026/12/air-jordan-72-sp-legion-green-gum-yellow-black-ix1587-release-info",
    "lang": "zh",
    "relatedBrands": [
@@ -56,7 +243,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 3,
+   "id": 18,
    "title": "Jarrett Allen 穿上 Converse Chuck Taylor 交出「雙雙」成績",
    "source": "Hypebeast 中文",
    "date": "2026-12-28",
@@ -69,7 +256,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 4,
+   "id": 19,
    "title": "Nike Dunk Low 最新「Animal Print」配色展現狂野動物紋理",
    "source": "Hypebeast 中文",
    "date": "2026-12-28",
@@ -82,7 +269,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 5,
+   "id": 20,
    "title": "BEAUTY&YOUTH x PUMA 攜手重塑「SUEDE CLASSIC」復古聯乘鞋款",
    "source": "Hypebeast 中文",
    "date": "2026-12-28",
@@ -95,7 +282,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 6,
+   "id": 21,
    "title": "Liberty Walk、atmos 及 adidas Originals 攜手打造全新 Superstar 82",
    "source": "Hypebeast 中文",
    "date": "2026-12-28",
@@ -108,86 +295,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 7,
-   "title": "ADAM ET ROPÉ 即將推出獨家柔和黃色 Salomon XT-6 GTX 聯乘鞋款",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-28",
-   "content": "鞋款：Salomon for ADAM ET ROPÉ XT-6 GTX配色：Thyme/Weathered Pine/Arctic Water型號：GKA17460建議零售價：¥31,900 JPY（約 $ USD）發售日期：2027 年 2 月發售點：ADAM ET ROPÉSalomon 與日本零售品牌 ADAM ET ROPÉ 攜手合作，為 XT-6 GTX 帶來獨家版本。此鞋款將戶外山系輪廓融入都市生活，加入適合城市環境的防水功能、ePE 薄膜、防塵網眼結構，以及適合長時間穿著的穩定緩震設計。XT-6 的經典配置依然保留：Quicklace 鞋帶系統可完美收納於鞋舌的專屬口袋中，標誌性的鋸齒狀 SensiFit 覆面緊密包裹中足，而帶有紅色 Contagrip 標誌的橡膠凸紋大底則提供出色的抓地力。此外，飾有「ACS」字樣的立體底盤為腳跟帶來支撐，防護橡膠鞋頭則能有效保護足部。換上「Thyme/Weathered Pine/Arctic Water」配色的鞋身以柔和的青黃色為基調，並輔以藍綠色點綴與灰海藍色覆面。較深的橄欖綠色飾帶貫穿中底，而近乎黑色的外底則為鞋款奠定基礎。品牌標誌延續鞋款的機能風格：鞋跟覆面上印有顯眼的「SALOMON」字樣、內側飾有「XT-6 GORE-TEX」標誌、兩側及鞋頭皆設有 GORE-TEX 標籤，鞋舌則配有編織「SALOMON」飾帶。此外，鞋領附近點綴著一個黃色小鞋孔，為整體帶來一抹含蓄的明亮色彩。此獨家配色目前可透過 ADAM ET ROPÉ 進行預購，並將於 2027 年 2 月正式發售。敬請設定提醒，並在 Hypebeast Drops 搶先掌握最新發售情報。 View this post on Instagram A post shared by ADAM ET ROPÉ | アダム エ ロペ (@adametrope) Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fftsalomon-for-adam-et-rope-xt-6-gore-tex-thyme-weathered-pine-arctic-gka17460-water-release-info.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/salomon-for-adam-et-rope-xt-6-gore-tex-thyme-weathered-pine-arctic-gka17460-water-release-info",
-   "lang": "zh",
-   "relatedBrands": [
-    "SALOMON"
-   ]
-  },
-  {
-   "id": 8,
-   "title": "Air Jordan 1 Low OG 最新「Chinese New Year」配色將 Swoosh 融入皮革祥雲圖案",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-28",
-   "content": "名稱： Air Jordan 1 Low OG「Chinese New Year」配色： Tar/Palomino-Metallic Gold Tar/Palomino-Metallic Gold商品編號： JF1951-020建議零售價： 175 美元發售日期： 2 月 6 日發售點： NikeJordan Brand 延續一年一度的農曆新年系列，推出 Air Jordan 1 Low OG「Chinese New Year」以慶祝羊年。這款低筒鞋履打破以往節日系列常見的鮮紅色與亮金色調，改以豐富的「Tar/Palomino-Metallic Gold」配色呈現，透過同色系材質的對比營造出層次感。設計以象徵繁榮與好運的傳統圖案——祥雲為核心。溫暖的中啡色 Palomino 面板點綴於鞋頭與中足部分，並帶有精緻的裝飾性鏤空圖案。深色皮革以漩渦狀的形態蜿蜒於鞋腰並環繞著 Swoosh，祥雲圖案巧妙地排列在標誌上下，使其與雲紋融為一體。立體的對比色縫線勾勒出每朵祥雲的輪廓，為鞋面賦予猶如手工刺繡般的質感。鞋款兩側飾有同色系的深灰啡色麂皮 Swoosh，配搭深色編織鞋舌標籤，而深色麂皮鞋跟標籤上則醒目地鑲嵌了充滿立體感、呈金屬金色的 Air Jordan Wings 標誌。鞋底部分，啞光深啡色的 Tar 中底平衡了層次豐富的鞋面設計，下方搭載略淺的暖啡色橡膠外底，並飾有經典的放射狀與人字型防滑紋理。敬請設定提醒，並密切留意 Hypebeast Drops 掌握最新發售資訊。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fair-jordan-1-low-og-chinese-new-year-tar-palomino-metallic-gold-tar-palomino-metallic-gold-jf1951-020-official-images-release-info-0.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/air-jordan-1-low-og-chinese-new-year-tar-palomino-metallic-gold-tar-palomino-metallic-gold-jf1951-020-official-images-release-info",
-   "lang": "zh",
-   "relatedBrands": [
-    "JORDAN",
-    "NIKE"
-   ]
-  },
-  {
-   "id": 9,
-   "title": "Nike Zoom Vomero 5 最新「Pink Spell」配色連中底也不放過",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-28",
-   "content": "鞋款：Nike Zoom Vomero 5「Pink Spell」配色：Pink Spell/Black-White-Chrome型號： IR4327-600建議售價：$170 美元發售日期： 2027 年春季發售點：NikeNike Zoom Vomero 5 最新「Pink Spell」配色從鞋帶到中底皆貫徹單一色彩。此女裝鞋款預計於 2027 年春季登場，並透過鍍鉻細節與黑色大底來平衡其飽和的視覺效果。「Pink Spell」之所以帶來強烈視覺衝擊，全因整雙鞋幾乎無一處留白。鞋面底層、覆面、鞋帶以及後跟區域均採用相同色調，令這雙 Nike 鞋款的豐富層次化作連續的色塊。這種同色系的處理手法，將人們的視線轉移到鞋身輪廓與各個裁片的堆疊方式上。中底是此配色打破常規之處。將粉紅色從鞋面延伸至下方，消除了鞋身上下半部之間的視覺界線，這在該鞋型中實屬少見的設計。鞋面多處點綴的鍍鉻細節打破了純粉色的設定，為整體色調增添了冷冽的金屬質感。在鞋底部分，黑色大底為整雙鞋帶來了最強烈的對比，在鮮豔奪目的色彩下方劃出一道堅定的界線。這次發售為 Vomero 5 近期的復甦之勢增添了更為大膽的選擇；在此之前，該鞋款曾推出過銀色、淺色中性色調以及其他粉紅色的版本。敬請設定提醒，並在 Hypebeast Drops 上搶先掌握最新發售情報。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2FNike-Zoom-Vomero-5-Pink-Spell-IR4327-600-Release-Info.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/nike-zoom-vomero-5-pink-spell-ir4327-600-release-info",
-   "lang": "zh",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 10,
-   "title": "Mattias Gollin 為 Vans Authentic 注入星閃奢華改造",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-28",
-   "content": "名稱：Vans「AUTENTICHE」by MATTIASGOLLIN 系列建議零售價：€620 - €1,000 歐元（約 $664 - $1,070 美元）發售日期：現已發售購買點：Mattias Gollin破格設計師 Mattias Gollin 以引人注目的 Vans 聯乘企劃為 2026 秋冬季度作結。全新「Bianca」與「Nera」系列為這家美國經典鞋履品牌的標誌性 Authentic 鞋型注入奢華變奏，將日常的帆布鞋昇華至高級時尚的層次。此系列帶來兩種截然不同的風格，分別提供黑色與米白色調。每雙鞋款均飾有星形圖案鞋面，並由人手精心鑲嵌珍珠及水鑽飾釘。為了締造最強烈的視覺效果，「Stellissima」版本將閃亮飾件覆蓋整個鞋身。至於「Vissute」版本則採用較為內斂的手法，將閃爍細節集中於特定部分，同時在整體加入充滿髒污感的仿舊處理，營造出歷經歲月的復古美學。鞋舌與鞋墊上低調地點綴著 Mattias Gollin 標誌，在不破壞繁複設計的前提下增添了細緻美感。鞋款產量極其稀少，每雙均附有獨立編號，以彰顯其獨特地位。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fvans-autentiche-by-mattiasgollin-pack-release-info-0000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/vans-autentiche-by-mattiasgollin-collab-release-info",
-   "lang": "zh",
-   "relatedBrands": [
-    "VANS"
-   ]
-  },
-  {
-   "id": 11,
-   "title": "Nike Mind 001 推出全新高對比度「Racer Blue/Volt」配色",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-28",
-   "content": "名稱： Nike Mind 001「Racer Blue/Volt」配色： Racer Blue/Volt-Glacier BlueSKU： JA7753-489建議售價： $95 美元發售日期： 2027 年春季購買點： NikeNike 以全新 Nike Mind 001「Racer Blue/Volt」為其恢復系列鞋款注入活力。作為一款輪廓鮮明的套穿式穆勒鞋，即將推出的版本為這款品牌的休閒鞋型帶來了大膽的雙色調設計。Nike Mind 001 旨在提供球場或跑道外極致舒適度，採用以輪廓泡棉塑形為基礎的極簡一體式美學。模製鞋面以飽和的 Racer Blue 藍色包裹雙足，打造出流線型的外觀，無論是日常外出還是休息日都能輕鬆駕馭。在足底，該鞋款標誌性的感官凸起觸點系統以搶眼的 Volt 螢光黃色呈現，為流線型的鞋身結構注入鮮明的視覺對比。精心設計的鏤空細節和紋理表面完善了實用造型，同時保持鞋款輕盈透氣。設定提醒，緊貼 Hypebeast Drops 掌握最新發售情報。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fnike-mind-001-racer-blue-volt-ja7753-489-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/nike-mind-001-racer-blue-volt-ja7753-489-release-info",
-   "lang": "zh",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 12,
-   "title": "ASICS 推出全新極簡配色 GEL-KAYANO 14「Linen/Stone」",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-28",
-   "content": "鞋款名稱： ASICS GEL-KAYANO 14「Linen/Stone」配色： Linen/Stone產品編號： 1203B248-020建議售價： $165 美元發售日期： 2027 年 1 月 1 日購買點： ASICSASICS 為這款 2000 年代末的經典跑鞋注入同色系更新，以全新 GEL-KAYANO 14「Linen/Stone」迎來 2027 年。這款中性低筒鞋款採用低調的中性色調，將其經典性能結構轉化為適合日常穿著的設計。這雙鞋款採用多層次的合成物料鞋面，配以柔和的「Linen/Stone」配色，捨棄了誇張的金屬對比，展現出輕鬆的單色外觀。標誌性的覆蓋層包裹著鞋身，保留了定義 Kayano 系列第 14 代那豐滿且具技術感的外觀。在鞋底方面，這款鞋依然保持其以舒適為先的聲譽，配備 ASICS GEL 技術，為全天候的步伐提供穩定的緩震效果。內部採用了原液染色鞋墊，在生產過程中減少了用水量和碳排放，為這款復古風格的跑鞋增添了一絲環保氣息。設定提醒，搶先了解 Hypebeast Drops 接下來的最新發布。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fasics-gel-kayano-14-linen-stone-1203b248-020-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/asics-gel-kayano-14-linen-stone-1203b248-020-release-info",
-   "lang": "zh",
-   "relatedBrands": [
-    "ASICS"
-   ]
-  },
-  {
-   "id": 13,
+   "id": 22,
    "title": "Kevin Durant Brings Cowboy Boot Stitching to the Nike KD 19",
    "source": "Hypebeast",
    "date": "2026-12-28",
@@ -200,12 +308,12 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 14,
+   "id": 23,
    "title": "The Air Jordan ’72 SP Looks Like Two Different Sneakers From Each Side",
    "source": "Hypebeast",
    "date": "2026-12-28",
    "content": "Summary The Air Jordan ’72 SP pairs a slim upper with a center seam and contrasting side panels“Legion Green,” “Gum Yellow” and “Black” are reportedly due January 15 at $145 USD each Name: Air Jordan ’72 SPColorways: Legion Green, Gum Yellow and BlackSKUs: IX1587-300, IX1587-900 and IX1587-001, respectivelyMSRP: $145 USD each (reported)Release Date: January 15, 2027 (reported)Where to Buy: TBCLook down at the “Legion Green” Air Jordan ’72 SP and the seam running down the center of each toe explains why the two profiles look so different. Olive leather covers one side of the shoe and burgundy covers the other. The colors switch sides at the eyestays, where navy laces cross a tan tongue.Jordan Brand leaves both sides free of a Swoosh. A small 23 sits in a circle on the heel, while the Wings logo is tucked away on the insoles. The “Gum Yellow” pair splits tan and navy down the same seam. On",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F28%2Fair-jordan-72-sp-legion-green-00.jpg?w=800&cbr=1&q=90&fit=max",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F28%2Fair-jordan-72-sp-legion-green-01.jpg?w=800&cbr=1&q=90&fit=max",
    "link": "https://hypebeast.com/2026/12/air-jordan-72-sp-legion-green-gum-yellow-black-ix1587-release-info",
    "lang": "en",
    "relatedBrands": [
@@ -213,7 +321,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 15,
+   "id": 24,
    "title": "Jarrett Allen Put Up a Double-Double in Converse Chuck Taylors",
    "source": "Hypebeast",
    "date": "2026-12-28",
@@ -226,7 +334,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 16,
+   "id": 25,
    "title": "Nike Goes Full Safari on the Dunk Low \"Animal Print\"",
    "source": "Hypebeast",
    "date": "2026-12-28",
@@ -239,7 +347,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 17,
+   "id": 26,
    "title": "BEAUTY&YOUTH x PUMA Turn Back the Clock With the \"SUEDE CLASSIC\"",
    "source": "Hypebeast",
    "date": "2026-12-28",
@@ -252,7 +360,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 18,
+   "id": 27,
    "title": "Liberty Walk, atmos and adidas Originals Build a Show-Ready Superstar 82",
    "source": "Hypebeast",
    "date": "2026-12-28",
@@ -265,113 +373,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 19,
-   "title": "ADAM ET ROPÉ To Release an Exclusive Muted Yellow Salomon XT-6 GTX",
-   "source": "Hypebeast",
-   "date": "2026-12-28",
-   "content": "Name: Salomon for ADAM ET ROPÉ XT-6 GTXColorway: Thyme/Weathered Pine/Arctic WaterSKU: GKA17460MSRP: ¥31,900 JPY (approx. $ USD)Release Date: February 2027Where to Buy: ADAM ET ROPÉSalomon and Japanese retailer ADAM ET ROPÉ have teamed up on an exclusive take on the XT-6 GTX. This particular iteration adapts the mountain silhouette for city life, adding waterproofing for urban use, an ePE membrane, a dust-resistant mesh structure, and cushioning for stable walking during long wear. The rest of the XT-6 formula stays intact. Quicklace cords pull through a single toggle in a garage pocket on the tongue, the familiar zigzag SensiFit overlays wrap the midfoot, and a lugged rubber outsole with a red Contagrip badge provides grip below. A sculpted chassis with \"ACS\" detailing supports the heel, while a protective rubber toe cap shields the front of the shoe.Dressed in a \"Thyme/Weathered Pine/A",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F28%2Fftsalomon-for-adam-et-rope-xt-6-gore-tex-thyme-weathered-pine-arctic-gka17460-water-release-info.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/salomon-for-adam-et-rope-xt-6-gore-tex-thyme-weathered-pine-arctic-gka17460-water-release-info",
-   "lang": "en",
-   "relatedBrands": [
-    "SALOMON",
-    "UGG"
-   ]
-  },
-  {
-   "id": 20,
-   "title": "The Air Jordan 1 Low OG \"Chinese New Year\" Wraps Its Swoosh in Leather Clouds",
-   "source": "Hypebeast",
-   "date": "2026-12-28",
-   "content": "Name: Air Jordan 1 Low OG “Chinese New Year”Colorway: Tar/Palomino-Metallic Gold Tar/Palomino-Metallic GoldSKU: JF1951-020MSRP: $175 USDRelease Date: February 6Where to Buy: NikeJordan Brand is continuing its annual Lunar New Year series with the Air Jordan 1 Low OG \"Chinese New Year,\" celebrating the Year of the Goat. Stepping away from the bright reds and loud golds often tied to holiday drops, the low-top is dressed in a rich “Tar/Palomino-Metallic Gold” palette that builds depth through tonal material contrast.The design centers on xiangyun clouds, a traditional motif associated with prosperity and good fortune. Warm, medium-brown Palomino panels are featured across the toe box and midfoot, carrying intricate decorative perforation patterns. The swirling dark leather shapes curl across the quarters and wrap around the Swoosh, and the clouds are arranged above and below the Swoosh, so",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F28%2Fair-jordan-1-low-og-chinese-new-year-tar-palomino-metallic-gold-tar-palomino-metallic-gold-jf1951-020-official-images-release-info-0.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/air-jordan-1-low-og-chinese-new-year-tar-palomino-metallic-gold-tar-palomino-metallic-gold-jf1951-020-official-images-release-info",
-   "lang": "en",
-   "relatedBrands": [
-    "JORDAN",
-    "NIKE"
-   ]
-  },
-  {
-   "id": 21,
-   "title": "The Nike Zoom Vomero 5 \"Pink Spell\" Doesn't Even Spare the Midsole",
-   "source": "Hypebeast",
-   "date": "2026-12-28",
-   "content": "Name: Nike Zoom Vomero 5 “Pink Spell”Colorway: Pink Spell/Black-White-ChromeSKU: IR4327-600MSRP: $170 USDRelease Date: Spring 2027Where to Buy: NikeThe Nike Zoom Vomero 5 \"Pink Spell\" commits to a single color from the laces down to the midsole. Expected in Spring 2027 in women's sizing, the pair offsets its saturated look with chrome detailing and a black outsole.\"Pink Spell\" gets its impact from how little of the shoe it leaves untouched. The base of the upper, its overlays, the laces and the rear section all share the same shade, so the Nike silhouette’s many layers register as one continuous block of color. That tonal approach shifts attention to the silhouette's shape and the way its panels stack together.The midsole is where this colorway breaks from the usual formula. Extending the pink below the upper removes the visual divide between the top and bottom halves of the sneaker, an ",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F28%2FNike-Zoom-Vomero-5-Pink-Spell-IR4327-600-Release-Info.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/nike-zoom-vomero-5-pink-spell-ir4327-600-release-info",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 22,
-   "title": "Mattias Gollin Gives the Vans Authentic a Star-Studded Luxury Makeover",
-   "source": "Hypebeast",
-   "date": "2026-12-28",
-   "content": "Name: Vans “AUTENTICHE” by MATTIASGOLLIN PackMSRP: €620 - €1,000 EUR (approx. $664 - $1070 USD)Release Date: Available nowWhere to Buy: Mattias GollinVisionary designer Mattias Gollin is closing out the Fall/Winter 2026 season with a striking Vans collaboration. Putting an opulent twist on the storied American footwear label's iconic Authentic silhouette, the new \"Bianca\" and \"Nera\" pack elevates everyday canvas into a high-fashion showcase. The collection arrives in two distinct styles, each offered in Black and Off White colorways. Each pair features a star-patterned upper meticulously decorated by hand with pearl and rhinestone studs. For maximum impact, the \"Stellissima\" edition blankets the entire shoe in shimmering hardware. Meanwhile, the \"Vissute\" version takes a more restrained approach. It concentrates the sparkling accents on select sections while applying dirty, distressed fi",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F28%2Fvans-autentiche-by-mattiasgollin-pack-release-info-0000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/vans-autentiche-by-mattiasgollin-collab-release-info",
-   "lang": "en",
-   "relatedBrands": [
-    "VANS"
-   ]
-  },
-  {
-   "id": 23,
-   "title": "Nike Turns Up the Contrast on the Mind 001 \"Racer Blue/Volt\"",
-   "source": "Hypebeast",
-   "date": "2026-12-28",
-   "content": "Name: Nike Mind 001 “Racer Blue/Volt”Colorway: Racer Blue/Volt-Glacier BlueSKU: JA7753-489MSRP: $95 USDRelease Date: Spring 2027Where to Buy: NikeNike is energizing its recovery lineup with the Nike Mind 001 \"Racer Blue/Volt.\" Built as a sculpted slip-on mule, the upcoming edition brings a bold two-tone palette to the brand's off-duty silhouette.Designed to prioritize comfort off the court or track, the Nike Mind 001 leans on a minimalist, one-piece aesthetic anchored by contoured foam shaping. The molded upper wraps the foot in saturated Racer Blue, creating a sleek profile that transitions effortlessly between casual errands and recovery days.Underfoot, the model's signature sensory node system stands out in electric Volt, injecting sharp visual contrast into the streamlined build. Strategic cutouts and textured surfaces round out the utilitarian form, keeping the silhouette lightweigh",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F28%2Fnike-mind-001-racer-blue-volt-ja7753-489-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/nike-mind-001-racer-blue-volt-ja7753-489-release-info",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 24,
-   "title": "ASICS Strips Back the GEL-KAYANO 14 in \"Linen/Stone\"",
-   "source": "Hypebeast",
-   "date": "2026-12-28",
-   "content": "Name: ASICS GEL-KAYANO 14 \"Linen/Stone\"Colorway: Linen/StoneSKU: 1203B248-020MSRP: $165 USDRelease Date: January 1, 2027Where to Buy: ASICSASICS kicks off 2027 with the GEL-KAYANO 14 \"Linen/Stone,\" a tonal update to the brand's late-2000s runner. Dressed in understated neutral shades, the unisex low-cut silhouette adapts its archival performance build for daily wear.The pair sports a layered synthetic upper finished in a muted \"Linen/Stone\" palette, trading loud metallic contrasts for an easygoing monochrome look. Signature overlays wrap the body to preserve the voluminous, technical profile that defines the 14th entry in the Kayano line.Underfoot, the model keeps its comfort-first reputation intact with ASICS' GEL technology delivering stable cushioning for all-day strides. Inside, a solution-dyed sockliner reduces water usage and carbon emissions during production, adding a sustainable",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F27%2Fasics-gel-kayano-14-linen-stone-1203b248-020-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/asics-gel-kayano-14-linen-stone-1203b248-020-release-info",
-   "lang": "en",
-   "relatedBrands": [
-    "ASICS"
-   ]
-  },
-  {
-   "id": 25,
-   "title": "Converse’s Greasiest Chuck Taylors Belong in the 'Mad Max' Universe",
-   "source": "Highsnobiety",
-   "date": "2026-12-28",
-   "content": "Converse debuts a Distressed Leather Chuck 70 sneaker which looks like it survived the apocalypse in the most luxe way.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/converse-chuck-70-distressed-leather/",
-   "lang": "en",
-   "relatedBrands": [
-    "CONVERSE"
-   ]
-  },
-  {
-   "id": 26,
-   "title": "adidas’ Blue Leather Sneaker Is as Luxe as It Is Spezial",
-   "source": "Highsnobiety",
-   "date": "2026-12-28",
-   "content": "adidas drops a nice vintage-ish blue leather Handball Spezial sneaker. Here's everything on the luxe release.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/adidas-handball-spezial-leather/",
-   "lang": "en",
-   "relatedBrands": [
-    "ADIDAS"
-   ]
-  },
-  {
-   "id": 27,
+   "id": 28,
    "title": "Shai’s Signature Nike Hoops Shoe Is as Saucy as the Original",
    "source": "Highsnobiety",
    "date": "2026-12-28",
@@ -384,34 +386,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 28,
-   "title": "Nike’s All-New Thicc Sneaker Is Like a Swoosh Balenci-HOKA Runner",
-   "source": "Highsnobiety",
-   "date": "2026-12-28",
-   "content": "Nike's Flow Neva is a brand-new HOKA-coded sneaker developed by the Greater China team. Here's everything on the exclusive release.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/nike-flow-neva-sneakers/",
-   "lang": "en",
-   "relatedBrands": [
-    "HOKA",
-    "NIKE"
-   ]
-  },
-  {
    "id": 29,
-   "title": "Nike’s Winter-Worthy Air Max Has a Wild Side",
-   "source": "Highsnobiety",
-   "date": "2026-12-28",
-   "content": "Nike's Air Max 95 Big Bubble \"Fauna Brown\" sneaker is the latest wild & winter-ready sneaker wrapped in fur & reptilian textures.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/nike-air-max-95-fauna-brown-pony-hair/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 30,
    "title": "This Fiery Caitlin 1 Is a Love Letter to Kansas",
    "source": "Highsnobiety",
    "date": "2026-12-28",
@@ -424,20 +399,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 31,
-   "title": "Fugazi Put Your Full Winter Rotation in One Shoe",
-   "source": "Highsnobiety",
-   "date": "2026-12-28",
-   "content": "One modular system, three completely different silhouettes: the Fugazi x New Balance Tokyo Design Studio Niobium Concept 1 is built for any scenario.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/fugazi-new-balance-tokyo-design-studio-niobium/",
-   "lang": "en",
-   "relatedBrands": [
-    "NEW BALANCE"
-   ]
-  },
-  {
-   "id": 32,
+   "id": 30,
    "title": "Nike’s Doernbecher Freestyle 2026 Collection Continues a Legacy of Giving Back",
    "source": "Nice Kicks",
    "date": "2026-12-27",
@@ -450,7 +412,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 33,
+   "id": 31,
    "title": "Stepping Out: What NBA Stars Wore in Their Sneaker Free Agency Debut",
    "source": "Nice Kicks",
    "date": "2026-12-23",
@@ -461,7 +423,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 34,
+   "id": 32,
    "title": "PUMA and Another Cotton Lab Bring Back the Deviate Pure NITRO",
    "source": "Nice Kicks",
    "date": "2026-12-22",
@@ -474,7 +436,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 35,
+   "id": 33,
    "title": "Hartcopy Flips the Polka Dots on Its adidas Hyperboost Run",
    "source": "Nice Kicks",
    "date": "2026-12-21",
@@ -487,7 +449,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 36,
+   "id": 34,
    "title": "Friday Finds: MTA Air Max 95s, a $100 Satoshi Alternative and $500 New Balances",
    "source": "Nice Kicks",
    "date": "2026-12-18",
@@ -500,7 +462,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 37,
+   "id": 35,
    "title": "247 and PUMA Return With the Deviate NITRO Elite 4 and Deviate Pure NITRO",
    "source": "Nice Kicks",
    "date": "2026-12-17",
@@ -513,7 +475,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 38,
+   "id": 36,
    "title": "The Best Nike Vomero Styles for Every Rotation",
    "source": "Nice Kicks",
    "date": "2026-12-17",
@@ -526,7 +488,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 39,
+   "id": 37,
    "title": "Buyer’s Guide: The Best Nike Air Force 1s Available Right Now",
    "source": "Nice Kicks",
    "date": "2026-12-15",
