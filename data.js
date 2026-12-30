@@ -1,5 +1,5 @@
 window.SNEAKER_DATA = {
- "updatedAt": "2026-12-30 00:07",
+ "updatedAt": "2026-12-30 12:24",
  "sources": {
   "releases": "Sole Retriever (JSON-LD)",
   "news": [
@@ -17,17 +17,30 @@ window.SNEAKER_DATA = {
  "brands": [
   "ADIDAS",
   "CONVERSE",
-  "HOKA",
   "JORDAN",
   "NEW BALANCE",
   "NIKE",
   "PUMA",
+  "REEBOK",
   "UGG"
  ],
  "releases": [],
  "news": [
   {
    "id": 1,
+   "title": "SOMEWHERE 開放親友限定版 Reebok Workout Plus 抽籤活動",
+   "source": "Hypebeast 中文",
+   "date": "2026-12-29",
+   "content": "摘要 SOMEWHERE 正舉辦兩款「Set in Stone」配色的抽籤活動，每款售價為 $150 美元美國地區的抽籤登記截止時間分別為東部時間 1 月 5 日中午（灰色）及 1 月 6 日中午（藍色） SOMEWHERE 針對其藍色親友限定版 Reebok Workout Plus 開放了美國地區的抽籤活動。這家位於 Washington, D.C. 的零售商正分別為其「Set in Stone」聯乘系列的灰色版本接受登記。在灰色鞋款上，最引人注目的細節是一組藍色鞋帶，上面印有白色的店鋪名稱。親友限定版本則將這種藍色延伸至整個麂皮鞋面，從鞋頭到 H 形側邊裁片和鞋跟。兩者皆採用淺灰色鞋底。據 Modern Notoriety 報道，SOMEWHERE 的 Will Sharp 將這個企劃追溯到 1980 年代 Hip-hop 藝人穿著運動服的方式。名稱： SOMEWHERE x Reebok Workout Plus「Set in Stone」SKU： 100280120（灰色），100295025（藍色）建議零售價： 各 $150 美元參加方法： 灰色 將於 2027 年 1 月 5 日截止，藍色 將於 2027 年 1 月 6 日截止，兩者皆為美東時間中午 12 時結束。每項抽籤活動每人限參加一次，並會為已驗證的本地地址增加中籤機率。中籤者需支付額外 $5.25 美元的手續費。兩款鞋皆不提供國際寄送服務。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fsomewhere-reebok-workout-plus-stone-00.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2026/12/somewhere-reebok-workout-plus-set-in-stone-blue-grey-raffle-release-info",
+   "lang": "zh",
+   "relatedBrands": [
+    "REEBOK"
+   ]
+  },
+  {
+   "id": 2,
    "title": "Onitsuka Tiger 為 MEXICO 66 打造羊年專屬絨毛設計",
    "source": "Hypebeast 中文",
    "date": "2026-12-29",
@@ -38,7 +51,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 2,
+   "id": 3,
    "title": "Air Jordan OG 最新「Valentine’s Day」綻放「University Red」浪漫氣息",
    "source": "Hypebeast 中文",
    "date": "2026-12-29",
@@ -52,7 +65,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 3,
+   "id": 4,
    "title": "JAH JAH 重新演繹 adidas Harden Vol. 11",
    "source": "Hypebeast 中文",
    "date": "2026-12-29",
@@ -65,7 +78,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 4,
+   "id": 5,
    "title": "Nude Project 與 Sebago 為 Ranger 鞋款點綴櫻桃細節",
    "source": "Hypebeast 中文",
    "date": "2026-12-29",
@@ -76,7 +89,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 5,
+   "id": 6,
    "title": "Havaianas x P. Andrade「Top Cut」為經典人字拖注入分趾設計",
    "source": "Hypebeast 中文",
    "date": "2026-12-29",
@@ -87,7 +100,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 6,
+   "id": 7,
    "title": "New Balance 率先慶祝羊年 推出 10 款鞋履別注系列",
    "source": "Hypebeast 中文",
    "date": "2026-12-29",
@@ -100,7 +113,20 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 7,
+   "id": 8,
+   "title": "SOMEWHERE Opens a Draw for Its Friends & Family Reebok Workout Plus",
+   "source": "Hypebeast",
+   "date": "2026-12-29",
+   "content": "Summary SOMEWHERE is raffling two “Set in Stone” colorways for $150 USD eachUS entries close at noon ET on January 5 for gray and January 6 for blue SOMEWHERE has opened a US draw for its blue Friends & Family Reebok Workout Plus. The Washington, D.C. retailer is taking entries for the gray edition of its “Set in Stone” collaboration separately.On the gray pair, the brightest detail is a set of blue laces printed with the shop’s name in white. The Friends & Family version carries that blue across the suede upper, from the toe to the H-shaped side panel and heel. Both sit on pale gray soles.SOMEWHERE’s Will Sharp traced the project back to the way hip-hop artists wore sportswear in the 1980s, according to Modern Notoriety.Name: SOMEWHERE x Reebok Workout Plus “Set in Stone”SKU: 100280120 (Grey), 100295025 (Blue)MSRP: $150 USD eachWhere to enter: Grey closes January 5, 2027 and Blue closes",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F29%2Fsomewhere-reebok-workout-plus-stone-00.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/somewhere-reebok-workout-plus-set-in-stone-blue-grey-raffle-release-info",
+   "lang": "en",
+   "relatedBrands": [
+    "REEBOK"
+   ]
+  },
+  {
+   "id": 9,
    "title": "Onitsuka Tiger Gives the MEXICO 66 a Woolly Makeover for Year of the Goat",
    "source": "Hypebeast",
    "date": "2026-12-29",
@@ -111,7 +137,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 8,
+   "id": 10,
    "title": "The Air Jordan OG “Valentine’s Day” Blooms in “University Red”",
    "source": "Hypebeast",
    "date": "2026-12-29",
@@ -125,7 +151,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 9,
+   "id": 11,
    "title": "JAH JAH Takes On the adidas Harden Vol. 11",
    "source": "Hypebeast",
    "date": "2026-12-29",
@@ -138,7 +164,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 10,
+   "id": 12,
    "title": "Nude Project and Sebago Sweeten the Ranger With a Cherry on Top",
    "source": "Hypebeast",
    "date": "2026-12-29",
@@ -151,7 +177,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 11,
+   "id": 13,
    "title": "New Balance Celebrates the Year of the Goat Early With a 10-Sneaker Capsule",
    "source": "Hypebeast",
    "date": "2026-12-29",
@@ -164,60 +190,20 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 12,
-   "title": "Converse’s Greasiest Chuck Taylors Belong in the 'Mad Max' Universe",
-   "source": "Highsnobiety",
-   "date": "2026-12-29",
-   "content": "Converse debuts a Distressed Leather Chuck 70 sneaker which looks like it survived the apocalypse in the most luxe way.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/converse-chuck-70-distressed-leather/",
-   "lang": "en",
-   "relatedBrands": [
-    "CONVERSE"
-   ]
-  },
-  {
-   "id": 13,
-   "title": "adidas’ Blue Leather Sneaker Is as Luxe as It Is Spezial",
-   "source": "Highsnobiety",
-   "date": "2026-12-29",
-   "content": "adidas drops a nice vintage-ish blue leather Handball Spezial sneaker. Here's everything on the luxe release.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/adidas-handball-spezial-leather/",
-   "lang": "en",
-   "relatedBrands": [
-    "ADIDAS"
-   ]
-  },
-  {
    "id": 14,
-   "title": "Nike’s All-New Thicc Sneaker Is Like a Swoosh Balenci-HOKA Runner",
-   "source": "Highsnobiety",
+   "title": "Nike Introduces the Flyknit RNR for a New Generation",
+   "source": "Nice Kicks",
    "date": "2026-12-29",
-   "content": "Nike's Flow Neva is a brand-new HOKA-coded sneaker developed by the Greater China team. Here's everything on the exclusive release.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/nike-flow-neva-sneakers/",
+   "content": "Nike is revisiting one of its most recognizable footwear innovations with the introduction of the Nike Flyknit RNR. Drawing from the brand’s rich Flyknit… The post Nike Introduces the Flyknit RNR for a New Generation appeared first on Nice Kicks .",
+   "image": "https://www.nicekicks.com/files/2026/12/IMG_4608-e1798569242744.png",
+   "link": "https://www.nicekicks.com/nike-introduces-the-flyknit-rnr-for-a-new-generation/",
    "lang": "en",
    "relatedBrands": [
-    "HOKA",
     "NIKE"
    ]
   },
   {
    "id": 15,
-   "title": "Nike’s Winter-Worthy Air Max Has a Wild Side",
-   "source": "Highsnobiety",
-   "date": "2026-12-29",
-   "content": "Nike's Air Max 95 Big Bubble \"Fauna Brown\" sneaker is the latest wild & winter-ready sneaker wrapped in fur & reptilian textures.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/nike-air-max-95-fauna-brown-pony-hair/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 16,
    "title": "Kevin Durant 為 Nike KD 19 注入牛仔靴縫線設計",
    "source": "Hypebeast 中文",
    "date": "2026-12-28",
@@ -230,7 +216,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 17,
+   "id": 16,
    "title": "Air Jordan ’72 SP：兩側設計宛如截然不同的波鞋",
    "source": "Hypebeast 中文",
    "date": "2026-12-28",
@@ -243,7 +229,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 18,
+   "id": 17,
    "title": "Jarrett Allen 穿上 Converse Chuck Taylor 交出「雙雙」成績",
    "source": "Hypebeast 中文",
    "date": "2026-12-28",
@@ -256,7 +242,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 19,
+   "id": 18,
    "title": "Nike Dunk Low 最新「Animal Print」配色展現狂野動物紋理",
    "source": "Hypebeast 中文",
    "date": "2026-12-28",
@@ -269,7 +255,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 20,
+   "id": 19,
    "title": "BEAUTY&YOUTH x PUMA 攜手重塑「SUEDE CLASSIC」復古聯乘鞋款",
    "source": "Hypebeast 中文",
    "date": "2026-12-28",
@@ -282,20 +268,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 21,
-   "title": "Liberty Walk、atmos 及 adidas Originals 攜手打造全新 Superstar 82",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-28",
-   "content": "名稱： adidas Originals x Liberty Walk x atmos Superstar 82配色： Metallic Silver/Blue/BlackSKU： 待定建議售價： 待定發售日期： 2027 年 1 月 15 日發售地點： Tokyo Auto Salon 2027、Liberty Walk、atmos日本改裝車廠 Liberty Walk 今番與 adidas Originals 及東京知名球鞋店舖 atmos 聯手打造全新定制級 Superstar 82。這款三方聯乘之作與其靈感來源——寬體 Nissan GT-R 同步亮相，將改裝車文化注入經典街頭鞋款之中。呼應改裝車身的設計，此鞋款以金屬銀色皮革鞋面搭配同色調三間標誌、黑色貝殼頭與相稱的杯型大底。藍黑雙色賽車圖案掠過鞋身下半部，外側鞋跟飾有白色片假名字樣，內側則印有英文 Liberty Walk 字樣。俐落的白色鞋帶與寶藍色皮革鞋舌及鞋領內襯形成鮮明對比。不對稱的鞋舌標籤與黑色鞋跟貼片交替點綴經典三葉草標誌及堆疊的 LB 與 atmos 徽章，並配備聯乘鞋墊。adidas Originals x Liberty Walk x atmos Superstar 82 將分階段發售。繼 2027 年 1 月 15 日於展場率先登場後，鞋款將於 2027 年 1 月 23 日登陸 Liberty Walk 與 atmos 實體店舖，以及 atmos 官方網站作公開發售。此外，鞋款亦會透過 Liberty Walk 進行線上發售，惟只限寄送至日本國內地址。 View this post on InstagramA post shared by Wataru Kato (@libertywalkkato) Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fadidas-originals-x-liberty-walk-x-atmos-superstar-collab-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/adidas-originals-liberty-walk-atmos-superstar-82-collaboration-info",
-   "lang": "zh",
-   "relatedBrands": [
-    "ADIDAS"
-   ]
-  },
-  {
-   "id": 22,
+   "id": 20,
    "title": "Kevin Durant Brings Cowboy Boot Stitching to the Nike KD 19",
    "source": "Hypebeast",
    "date": "2026-12-28",
@@ -308,7 +281,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 23,
+   "id": 21,
    "title": "The Air Jordan ’72 SP Looks Like Two Different Sneakers From Each Side",
    "source": "Hypebeast",
    "date": "2026-12-28",
@@ -321,7 +294,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 24,
+   "id": 22,
    "title": "Jarrett Allen Put Up a Double-Double in Converse Chuck Taylors",
    "source": "Hypebeast",
    "date": "2026-12-28",
@@ -334,7 +307,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 25,
+   "id": 23,
    "title": "Nike Goes Full Safari on the Dunk Low \"Animal Print\"",
    "source": "Hypebeast",
    "date": "2026-12-28",
@@ -347,7 +320,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 26,
+   "id": 24,
    "title": "BEAUTY&YOUTH x PUMA Turn Back the Clock With the \"SUEDE CLASSIC\"",
    "source": "Hypebeast",
    "date": "2026-12-28",
@@ -360,46 +333,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 27,
-   "title": "Liberty Walk, atmos and adidas Originals Build a Show-Ready Superstar 82",
-   "source": "Hypebeast",
-   "date": "2026-12-28",
-   "content": "Name: adidas Originals x Liberty Walk x atmos Superstar 82Colorway: Metallic Silver/Blue/BlackSKU: TBCMSRP: TBCRelease Date: January 15, 2027Where to Buy: Tokyo Auto Salon 2027, Liberty Walk, atmosJapanese tuning powerhouse Liberty Walk is teaming up with adidas Originals and Tokyo sneaker mainstay atmos on a custom-built Superstar 82. Unveiled alongside the widebody Nissan GT-R it takes inspiration from, the triple collaboration channels aftermarket car culture into an archival streetwear icon.Echoing custom bodywork, the sneaker pairs a metallic silver leather upper with tonal Three Stripes, a black shell toe and a matching cupsole. Blue and black racing graphics streak across the lower profile, framing white katakana script on the lateral heel and English Liberty Walk lettering on the medial side. Crisp white laces contrast against a royal blue leather tongue and collar lining. Mismat",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F28%2Fadidas-originals-x-liberty-walk-x-atmos-superstar-collab-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/adidas-originals-liberty-walk-atmos-superstar-82-collaboration-info",
-   "lang": "en",
-   "relatedBrands": [
-    "ADIDAS"
-   ]
-  },
-  {
-   "id": 28,
-   "title": "Shai’s Signature Nike Hoops Shoe Is as Saucy as the Original",
-   "source": "Highsnobiety",
-   "date": "2026-12-28",
-   "content": "Nike reveals Shai Gilgeous-Alexander's signature shoe, the Shai 002. It's just as clean as his first sneaker.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/nike-shai-002/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 29,
-   "title": "This Fiery Caitlin 1 Is a Love Letter to Kansas",
-   "source": "Highsnobiety",
-   "date": "2026-12-28",
-   "content": "The Nike Caitlin 1 Sea of Red flips Caitlin Clark’s debut signature silhouette into an unofficial tribute to the Kansas City Chiefs.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/this-fiery-caitlin-1-is-a-love-letter-to-kansas/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 30,
+   "id": 25,
    "title": "Nike’s Doernbecher Freestyle 2026 Collection Continues a Legacy of Giving Back",
    "source": "Nice Kicks",
    "date": "2026-12-27",
@@ -412,7 +346,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 31,
+   "id": 26,
    "title": "Stepping Out: What NBA Stars Wore in Their Sneaker Free Agency Debut",
    "source": "Nice Kicks",
    "date": "2026-12-23",
@@ -423,7 +357,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 32,
+   "id": 27,
    "title": "PUMA and Another Cotton Lab Bring Back the Deviate Pure NITRO",
    "source": "Nice Kicks",
    "date": "2026-12-22",
@@ -436,7 +370,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 33,
+   "id": 28,
    "title": "Hartcopy Flips the Polka Dots on Its adidas Hyperboost Run",
    "source": "Nice Kicks",
    "date": "2026-12-21",
@@ -449,7 +383,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 34,
+   "id": 29,
    "title": "Friday Finds: MTA Air Max 95s, a $100 Satoshi Alternative and $500 New Balances",
    "source": "Nice Kicks",
    "date": "2026-12-18",
@@ -462,7 +396,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 35,
+   "id": 30,
    "title": "247 and PUMA Return With the Deviate NITRO Elite 4 and Deviate Pure NITRO",
    "source": "Nice Kicks",
    "date": "2026-12-17",
@@ -475,7 +409,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 36,
+   "id": 31,
    "title": "The Best Nike Vomero Styles for Every Rotation",
    "source": "Nice Kicks",
    "date": "2026-12-17",
@@ -488,13 +422,39 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 37,
+   "id": 32,
    "title": "Buyer’s Guide: The Best Nike Air Force 1s Available Right Now",
    "source": "Nice Kicks",
    "date": "2026-12-15",
    "content": "Few sneakers have stood the test of time quite like the Nike Air Force 1. Since its debut in 1982, the silhouette has evolved… The post Buyer’s Guide: The Best Nike Air Force 1s Available Right Now appeared first on Nice Kicks .",
    "image": "https://www.nicekicks.com/files/2026/12/IMG_4472-e1796932425812.jpg",
    "link": "https://www.nicekicks.com/best-nike-air-force-1-buyers-guide/",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 33,
+   "title": "Why Is Nike ACG Making Hockey Jerseys for a Small Italian Town?",
+   "source": "Highsnobiety",
+   "date": "2026-12-11",
+   "content": "A weekend in Cortina d'Ampezzo with the new Lava Flow Ultralight puffer.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/whats-nike-acg-doing-at-an-italian-hockey-game/",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 34,
+   "title": "Nike Serves Up a Bowl of 3D-Printed Oatmeal",
+   "source": "Highsnobiety",
+   "date": "2026-12-11",
+   "content": "The Air Max 1000 has been built out in several generations. Refining the sculptural blueprint for better wearability, Nike drops the Nike Air Max 1000.3 Oat.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/nike-air-max-1000-oat/",
    "lang": "en",
    "relatedBrands": [
     "NIKE"
