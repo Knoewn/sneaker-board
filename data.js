@@ -1,5 +1,5 @@
 window.SNEAKER_DATA = {
- "updatedAt": "2027-01-01 12:50",
+ "updatedAt": "2027-01-02 00:15",
  "sources": {
   "releases": "Sole Retriever (JSON-LD)",
   "news": [
@@ -29,6 +29,32 @@ window.SNEAKER_DATA = {
  "news": [
   {
    "id": 1,
+   "title": "GALLERY DEPT. 推出首款自家運動鞋 Thomas Sneaker「Black Flames」",
+   "source": "Hypebeast 中文",
+   "date": "2027-01-01",
+   "content": "名稱： GALLERY DEPT. Thomas Sneaker「Black Flames」款式代碼： SNK006-BLCK定價： $350 美元預購渠道： GALLERY DEPT.將 Thomas Sneaker 翻過來，就會發現 GALLERY DEPT. 擺脫了 Vans 的既有框架。有別於 12 月推出的 Checkerboard Authentic 44 的窩夫大底，這個來自 Los Angeles 品牌的全新低筒鞋款，換上了彷彿歷經歲月洗禮的仿舊顆粒鞋底。據 Modern Notoriety 報導，Thomas 是該品牌首款自家運動鞋。其中一個細節延續了早前的 Vans 聯乘設計：原本環繞右腳鞋身的紅色「ART THAT KILLS」字樣，現在點綴於兩側的奶油色鞋邊上。這名字源自創辦人 Josué Thomas 的唱片廠牌。黃色火焰圖案從鞋頭蔓延而上，沿著黑色帆布鞋眼片逐漸漸變成紅色。鞋帶下方帶有磨損細節的鏤空設計，透出白色小巧的 GALLERY DEPT. 標籤，而黃色鞋跟貼片則印有「GALLERY DEPT. HOLLYWOOD, CA.」字樣。GALLERY DEPT. 為「Black Flames」提供 39 至 48 碼，每張訂單限購兩對。預購商品預計將於 2027 年 3 月 1 日發貨。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2027%2F01%2Fgallery-dept-thomas-black-flames-00.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2027/1/gallery-dept-thomas-sneaker-black-flames-release-info",
+   "lang": "zh",
+   "relatedBrands": [
+    "VANS"
+   ]
+  },
+  {
+   "id": 2,
+   "title": "一鞋兩穿：PUMA Speedcat 最新「Year of the Goat」鞋款加入可拆式設計",
+   "source": "Hypebeast 中文",
+   "date": "2027-01-01",
+   "content": "名稱： PUMA Speedcat「Year of the Goat」配色： Aubergine/Alpine Snow貨號： 410366-01建議零售價： $110 美元發售日期： 2027 年 1 月 1 日發售點： PUMAPUMA Speedcat「Year of the Goat」以充滿節日氣氛的設計重塑品牌賽車鞋款，正式為 2027 年農曆新年揭開序幕。這對低筒運動鞋融合了豐富的季節色調與充滿趣味的觸感紋理，為街頭帶來大膽的視覺魅力。設計以深色 Aubergine 麂皮鞋面為主導，與兩側劃過的奶油色 Alpine Snow Formstrip 標誌形成強烈對比。充滿節慶氣息的點綴昇華了極簡的賽車輪廓，其中飾有串珠的度身訂製鞋帶更為前掌增添了微妙的動感與質感。鞋款的焦點在於正前方的可拆式超大毛絨鞋舌翻蓋，既可作為吸睛亮點，也可拆下以呈現更簡潔的輪廓。掀開翻蓋後可見隱藏於下方的「Gold Luck」字樣，將鞋款與慶祝主題直接聯繫起來。在底部，運動鞋保留了其經典 DNA，並配有向後跟平滑延伸的弧形橡膠賽車外底。PUMA Speedcat「Year of the Goat」將於 2027 年 1 月 1 日透過 PUMA 正式發售。設定好提醒，在 Hypebeast Drops 搶先掌握接下來的發售動態。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2027%2F01%2Fpuma-speedcat-year-of-the-goat-410366-01-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2027/1/puma-speedcat-year-of-the-goat-410366-01-release-info",
+   "lang": "zh",
+   "relatedBrands": [
+    "PUMA"
+   ]
+  },
+  {
+   "id": 3,
    "title": "Ja Morant 以 Nike Ja 4「Triple White」鞋款迎接新年",
    "source": "Hypebeast 中文",
    "date": "2027-01-01",
@@ -41,7 +67,47 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 2,
+   "id": 4,
+   "title": "GALLERY DEPT. Goes Solo With the Thomas Sneaker “Black Flames”",
+   "source": "Hypebeast",
+   "date": "2027-01-01",
+   "content": "Name: GALLERY DEPT. Thomas Sneaker “Black Flames”Style Code: SNK006-BLCKPrice: $350 USDWhere to Pre-Order: GALLERY DEPT.Turn the Thomas Sneaker over and you’ll see where GALLERY DEPT. strayed from the Vans playbook. In place of the waffle tread on December’s Checkerboard Authentic 44, the Los Angeles label’s new low-top has a pebbled sole that looks like it’s already seen a few miles.Modern Notoriety reports that the Thomas is the label’s first in-house sneaker. One detail made the jump from the Vans collaboration: the red “ART THAT KILLS” lettering that wrapped around the right shoe now runs along both cream sidewalls. The name comes from founder Josué Thomas’ record label.Yellow flames lick up from the toes, fading to red as they trace the black canvas eyestays. A frayed cutout reveals a small white GALLERY DEPT. label below the laces, while a yellow heel patch reads “GALLERY DEPT. HOL",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2027%2F01%2F01%2Fgallery-dept-thomas-black-flames-00.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2027/1/gallery-dept-thomas-sneaker-black-flames-release-info",
+   "lang": "en",
+   "relatedBrands": [
+    "VANS"
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Two Looks in One: The PUMA Speedcat \"Year of the Goat\" Goes Detachable",
+   "source": "Hypebeast",
+   "date": "2027-01-01",
+   "content": "Name: PUMA Speedcat “Year of the Goat”Colorway: Aubergine/Alpine SnowSKU: 410366-01MSRP: $110 USDRelease Date: January 1, 2027Where to Buy: PUMAThe PUMA Speedcat \"Year of the Goat\" officially kicks off Lunar New Year 2027 with a festive overhaul of the brand's motorsport silhouette. Blending rich seasonal tones with playful tactile textures, the low-profile sneaker brings bold visual flair straight to the street.Leading the design is a deep Aubergine suede upper contrasted sharply by a cream Alpine Snow Formstrip sweeping across the sides. Festive accents elevate the minimalist racing profile, highlighted by custom bead-trimmed laces that add subtle movement and texture to the forefoot.Front and center sits the pair's standout feature: a removable oversized shaggy tongue flap that can be worn as a statement piece or stripped back for a cleaner profile. Peeling back the flap reveals hidde",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F30%2Fpuma-speedcat-year-of-the-goat-410366-01-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2027/1/puma-speedcat-year-of-the-goat-410366-01-release-info",
+   "lang": "en",
+   "relatedBrands": [
+    "PUMA"
+   ]
+  },
+  {
+   "id": 6,
+   "title": "The Air Jordan 6 Returns to Black and Gold for the \"Year of the Goat\"",
+   "source": "Hypebeast",
+   "date": "2027-01-01",
+   "content": "Name: Air Jordan 6 “Year of the Goat”Colorway: Black/ Metallic Gold/ Dark Team RedSKU: JF1952-060MSRP: $235 USDRelease Date: Spring 2027Where to Buy: NikeJordan Brand is ringing in Lunar New Year 2027 with the Air Jordan 6 \"Year of the Goat.\" The festive release ties the Chinese zodiac directly to Michael Jordan's G.O.A.T. status through a familiar black and gold palette. First seen on 2006's Defining Moments Pack, the storied color scheme also surfaced on its 2020 retro release and earlier Lunar New Year editions.Up top, soft matte black leather constructs the bulk of the upper, accented by contrast top-stitching throughout. Metallic gold cloud graphics wrap around the toe area and extend upward onto the collar, nodding to traditional Chinese symbols of peace, luck, and prosperity. Custom touches continue across the lacing system, where gold lace locks arrive laser-etched with matching ",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F29%2Fair-jordan-6-year-of-the-goat-jf1952-060-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2027/1/air-jordan-6-year-of-the-goat-jf1952-060-release-info",
+   "lang": "en",
+   "relatedBrands": [
+    "JORDAN",
+    "NIKE"
+   ]
+  },
+  {
+   "id": 7,
    "title": "Ja Morant Welcomes the New Year With a Nike Ja 4 \"Triple White\" Release",
    "source": "Hypebeast",
    "date": "2027-01-01",
@@ -54,7 +120,20 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 3,
+   "id": 8,
+   "title": "This Jordan 3 Is a Stealthy Start to 2027",
+   "source": "Highsnobiety",
+   "date": "2027-01-01",
+   "content": "Tinker Hatfield’s 1988 court icon enters the new year with a shadow-heavy twist: the Air Jordan 3 Utility Black/Fire Red.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/air-jordan-3-utility-black/",
+   "lang": "en",
+   "relatedBrands": [
+    "JORDAN"
+   ]
+  },
+  {
+   "id": 9,
    "title": "Vans 釋出 Skate Loafer 全新大膽「2-Tone Pink/Black」配色",
    "source": "Hypebeast 中文",
    "date": "2026-12-31",
@@ -67,7 +146,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 4,
+   "id": 10,
    "title": "Vans 帶領重返 1977 年推出全新 Premium Old Skool 36 鞋款",
    "source": "Hypebeast 中文",
    "date": "2026-12-31",
@@ -80,7 +159,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 5,
+   "id": 11,
    "title": "Larry June 攜手 adidas 打造全新鱷魚皮紋 Rod Laver",
    "source": "Hypebeast 中文",
    "date": "2026-12-31",
@@ -93,7 +172,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 6,
+   "id": 12,
    "title": "Vans Updates the Skate Loafer in a Bold \"2-Tone Pink/Black\" Colorway",
    "source": "Hypebeast",
    "date": "2026-12-31",
@@ -107,7 +186,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 7,
+   "id": 13,
    "title": "Vans Rewinds to 1977 for the New Premium Old Skool 36 Duo",
    "source": "Hypebeast",
    "date": "2026-12-31",
@@ -120,7 +199,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 8,
+   "id": 14,
    "title": "Larry June Gives the adidas Rod Laver a Croc-Textured Makeover",
    "source": "Hypebeast",
    "date": "2026-12-31",
@@ -133,7 +212,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 9,
+   "id": 15,
    "title": "Young Thug 旗下 SP5DER 推出 adidas Superstar 最新「Snakeskin」配色，連貝殼頭亦佈滿蛇皮紋理",
    "source": "Hypebeast 中文",
    "date": "2026-12-30",
@@ -146,7 +225,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 10,
+   "id": 16,
    "title": "Star Wars x adidas 為 Superstar 帶來「Darth Vader」裝甲升級",
    "source": "Hypebeast 中文",
    "date": "2026-12-30",
@@ -159,7 +238,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 11,
+   "id": 17,
    "title": "OTW by Vans x Satoshi Nakamoto 聯乘 Era 95 最新配色「Tropical Orange」發佈",
    "source": "Hypebeast 中文",
    "date": "2026-12-30",
@@ -172,7 +251,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 12,
+   "id": 18,
    "title": "ASICS GEL-DS Trainer SP 攜兩款純色配色再度回歸",
    "source": "Hypebeast 中文",
    "date": "2026-12-30",
@@ -185,7 +264,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 13,
+   "id": 19,
    "title": "Young Thug's SP5DER Covers the adidas Superstar \"Snakeskin\" in Scales, Shell Toe Included",
    "source": "Hypebeast",
    "date": "2026-12-30",
@@ -198,7 +277,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 14,
+   "id": 20,
    "title": "'Star Wars' x adidas Give the Superstar a \"Darth Vader\" Armor Overhaul",
    "source": "Hypebeast",
    "date": "2026-12-30",
@@ -211,7 +290,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 15,
+   "id": 21,
    "title": "OTW by Vans x Satoshi Nakamoto Cover the Era 95 \"Tropical Orange\" in Palm Trees",
    "source": "Hypebeast",
    "date": "2026-12-30",
@@ -224,7 +303,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 16,
+   "id": 22,
    "title": "ASICS GEL-DS Trainer SP Returns for a Monochromatic Encore",
    "source": "Hypebeast",
    "date": "2026-12-30",
@@ -237,7 +316,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 17,
+   "id": 23,
    "title": "New Balance Dresses the Made in UK Allerdale in Triple \"Black Leather\"",
    "source": "Hypebeast",
    "date": "2026-12-30",
@@ -251,7 +330,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 18,
+   "id": 24,
    "title": "SOMEWHERE 開放親友限定版 Reebok Workout Plus 抽籤活動",
    "source": "Hypebeast 中文",
    "date": "2026-12-29",
@@ -264,7 +343,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 19,
+   "id": 25,
    "title": "Onitsuka Tiger 為 MEXICO 66 打造羊年專屬絨毛設計",
    "source": "Hypebeast 中文",
    "date": "2026-12-29",
@@ -275,72 +354,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 20,
-   "title": "Air Jordan OG 最新「Valentine’s Day」綻放「University Red」浪漫氣息",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-29",
-   "content": "名稱：Air Jordan OG「Valentine’s Day」配色：University Red/Black貨號：JA6745-600建議零售價：$165 美元發售日期：2027 年發售點：NikeJordan Brand 為慶祝 2027 年情人節，特別為極具歷史意義的女裝鞋款 Air Jordan OG 注入浪漫氣息。今回鞋款以「University Red/Black」配色亮相，捨棄了俗套的粉紅色調與心形圖案，改以華麗的布料訴說浪漫故事。鞋面採用皮革與提花布料結合而成，深邃的「University Red」上點綴著同色系的玫瑰、樹葉與小花，近看細節豐富，遠觀則融為濃郁的深紅色調。類似 Air Jordan 13 的流線型波浪裁片從前足一路延伸至腳踝與鞋踭，俐落的黑色滾邊與低調的紅色縫線，讓雕塑般的線條在滿佈圖案的鞋面上依然清晰可見。黑色鞋帶與花卉編織鞋舌互相呼應，配合柔軟的黑色鞋領與內襯，完美勾勒出深紅色的編織細節。鞋舌頂部與鞋踭中央皆繡有黑色 Jumpman 標誌，靜靜地融入圖案之中，而紅色鞋墊上亦印有對比鮮明的黑色 Jumpman 標誌。敬請設定好提醒，並緊貼 Hypebeast Drops 掌握最新發售情報。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fair-jordan-og-valentines-day-university-red-black-ja6745-600-official-images-release-info-0.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/air-jordan-og-valentines-day-university-red-black-ja6745-600-official-images-release-info",
-   "lang": "zh",
-   "relatedBrands": [
-    "JORDAN",
-    "NIKE"
-   ]
-  },
-  {
-   "id": 21,
-   "title": "JAH JAH 重新演繹 adidas Harden Vol. 11",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-29",
-   "content": "鞋款： JAH JAH x adidas Harden Vol. 11配色： Core Black/Team Collegiate Red-Yellow型號： LB9018建議零售價： $160 美元發售日期： 2027 年 1 月 1 日發售地點： adidasJAH JAH x adidas Harden Vol. 11 是 James Harden 最新簽名籃球鞋的首批聯乘版本之一。是次合作將泛非主義圖案帶到球場上，為這款鞋履帶來了大膽的視覺重塑。隨著 adidas Basketball 不斷擴大其創意合作夥伴陣容，JAH JAH 亦踏上籃球場，重新演繹 Harden 的最新鞋款。這家總部設於巴黎的創意工作室以官方「Core Black/Team Collegiate Red-Yellow」配色為基礎，將綠、黃、橙及紅色的流動漸變色彩注入鞋款的模製合成鞋籠之中。暖色調的覆蓋層與深色基礎形成強烈對比，突顯出運動鞋流暢的幾何形狀，同時沒有改變其核心結構。JAH JAH 的聯乘標誌印在鞋舌外側、鞋舌拉環及鞋墊上，令整體設計更趨完善而不會顯得擁擠。JAH JAH x adidas Harden Vol. 11 將於 2027 年 1 月 1 日發售。敬請設定提醒，並在 Hypebeast Drops 搶先掌握最新發售資訊。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fjah-jah-studio-adidas-harden-vol-11-lb9018-collaboration-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/jah-jah-studio-adidas-harden-vol-11-lb9018-collaboration-release-info",
-   "lang": "zh",
-   "relatedBrands": [
-    "ADIDAS"
-   ]
-  },
-  {
-   "id": 22,
-   "title": "SOMEWHERE Opens a Draw for Its Friends & Family Reebok Workout Plus",
-   "source": "Hypebeast",
-   "date": "2026-12-29",
-   "content": "Summary SOMEWHERE is raffling two “Set in Stone” colorways for $150 USD eachUS entries close at noon ET on January 5 for gray and January 6 for blue SOMEWHERE has opened a US draw for its blue Friends & Family Reebok Workout Plus. The Washington, D.C. retailer is taking entries for the gray edition of its “Set in Stone” collaboration separately.On the gray pair, the brightest detail is a set of blue laces printed with the shop’s name in white. The Friends & Family version carries that blue across the suede upper, from the toe to the H-shaped side panel and heel. Both sit on pale gray soles.SOMEWHERE’s Will Sharp traced the project back to the way hip-hop artists wore sportswear in the 1980s, according to Modern Notoriety.Name: SOMEWHERE x Reebok Workout Plus “Set in Stone”SKU: 100280120 (Grey), 100295025 (Blue)MSRP: $150 USD eachWhere to enter: Grey closes January 5, 2027 and Blue closes",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F29%2Fsomewhere-reebok-workout-plus-stone-00.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/somewhere-reebok-workout-plus-set-in-stone-blue-grey-raffle-release-info",
-   "lang": "en",
-   "relatedBrands": [
-    "REEBOK"
-   ]
-  },
-  {
-   "id": 23,
-   "title": "Onitsuka Tiger Gives the MEXICO 66 a Woolly Makeover for Year of the Goat",
-   "source": "Hypebeast",
-   "date": "2026-12-29",
-   "content": "Name: Onitsuka Tiger MEXICO 66 New Year 2027 Special EditionColorway: Cream/Classic RedSKU: 1183C811-020MSRP: HK$1,420 (Hong Kong); NT$5,880 (Taiwan)Availability: Taiwan preorders are expected to ship on January 4, 2027Where to Buy: Onitsuka Tiger · Onitsuka Tiger TaiwanOnitsuka Tiger celebrates New Year 2027 with a tactile reinterpretation of its flagship MEXICO 66. Moving beyond standard archival finishes, this special edition channels the playful character of the Year of the Goat. The Japanese label leans into unexpected surface contrast, updating the familiar silhouette without sacrificing its heritage roots.Material contrast anchors the design. A crisp white upper features a textured finish inspired by goatskin, setting a refined backdrop for bolder elements. Across the Onitsuka Tiger Stripes and heel, deep red plush pile mimics the soft loft of sheep's wool. White embroidery pops a",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F29%2Fonitsuka-tiger-mexico-66-new-year-2027-special-edition-info-0000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/onitsuka-tiger-mexico-66-new-year-2027-special-edition-release-info",
-   "lang": "en",
-   "relatedBrands": []
-  },
-  {
-   "id": 24,
-   "title": "The Air Jordan OG “Valentine’s Day” Blooms in “University Red”",
-   "source": "Hypebeast",
-   "date": "2026-12-29",
-   "content": "Name: Air Jordan OG “Valentine’s Day”Colorway: University Red/BlackSKU: JA6745-600MSRP: $165 USDRelease Date: 2027Where to Buy: NikeJordan Brand is celebrating Valentine's Day 2027 with a romantic take on one of its most historically significant women's models: the Air Jordan OG.For this iteration, the sneaker arrives in a “University Red/Black” colorway that trades predictable pink accents and heart graphics for ornate textile storytelling. Crafted from a combination of leather and woven jacquard fabric, the upper is draped in deep \"University Red\" featuring tonal roses, leaves and small blossoms that read richly up close while coalescing into a dense crimson finish from afar.Sweeping, Air Jordan 13–adjacent wavy panels wrap dynamically from the forefoot up around the ankle and heel, delineated by crisp black piping and subtle tonal red stitching that keep the sculptural lines legible b",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F29%2Fair-jordan-og-valentines-day-university-red-black-ja6745-600-official-images-release-info-0.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/air-jordan-og-valentines-day-university-red-black-ja6745-600-official-images-release-info",
-   "lang": "en",
-   "relatedBrands": [
-    "JORDAN",
-    "NIKE"
-   ]
-  },
-  {
-   "id": 25,
+   "id": 26,
    "title": "Nike Introduces the Flyknit RNR for a New Generation",
    "source": "Nice Kicks",
    "date": "2026-12-29",
@@ -353,7 +367,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 26,
+   "id": 27,
    "title": "Nike’s Doernbecher Freestyle 2026 Collection Continues a Legacy of Giving Back",
    "source": "Nice Kicks",
    "date": "2026-12-27",
@@ -366,7 +380,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 27,
+   "id": 28,
    "title": "Stepping Out: What NBA Stars Wore in Their Sneaker Free Agency Debut",
    "source": "Nice Kicks",
    "date": "2026-12-23",
@@ -377,7 +391,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 28,
+   "id": 29,
    "title": "PUMA and Another Cotton Lab Bring Back the Deviate Pure NITRO",
    "source": "Nice Kicks",
    "date": "2026-12-22",
@@ -390,7 +404,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 29,
+   "id": 30,
    "title": "Hartcopy Flips the Polka Dots on Its adidas Hyperboost Run",
    "source": "Nice Kicks",
    "date": "2026-12-21",
@@ -403,7 +417,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 30,
+   "id": 31,
    "title": "Friday Finds: MTA Air Max 95s, a $100 Satoshi Alternative and $500 New Balances",
    "source": "Nice Kicks",
    "date": "2026-12-18",
@@ -416,7 +430,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 31,
+   "id": 32,
    "title": "247 and PUMA Return With the Deviate NITRO Elite 4 and Deviate Pure NITRO",
    "source": "Nice Kicks",
    "date": "2026-12-17",
@@ -429,7 +443,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 32,
+   "id": 33,
    "title": "The Best Nike Vomero Styles for Every Rotation",
    "source": "Nice Kicks",
    "date": "2026-12-17",
@@ -442,7 +456,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 33,
+   "id": 34,
    "title": "Buyer’s Guide: The Best Nike Air Force 1s Available Right Now",
    "source": "Nice Kicks",
    "date": "2026-12-15",
