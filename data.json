@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31 23:53",
+ "updatedAt": "2027-01-01 12:50",
  "sources": {
   "releases": "Sole Retriever (JSON-LD)",
   "news": [
@@ -29,6 +29,32 @@
  "news": [
   {
    "id": 1,
+   "title": "Ja Morant 以 Nike Ja 4「Triple White」鞋款迎接新年",
+   "source": "Hypebeast 中文",
+   "date": "2027-01-01",
+   "content": "名稱：Nike Ja 4「Triple White」配色：White/Cobalt BlissSKU：IM4135-101建議售價：$130 美元發售日期：2027 年 1 月 1 日發售點：NikeNike Ja 4「Triple White」將 Ja Morant 的最新簽名鞋款化繁為簡，回歸形狀與紋理本身。在幾乎摒棄色彩點綴的情況下，焦點轉移至立體鞋面、倒置 Swoosh 標誌以及融入鞋底的一系列個人細節。鞋面主要依賴紋理呈現視覺效果，凸起的鑽石圖案覆蓋幾乎整個表面。過於複雜的色彩搭配容易搶去圖案的風頭，而純白飾面則讓光影勾勒出每條棱線。這使得鞋款無需依賴對比色塊，亦能展現立體感。Nike 標誌在鞋側佔據了非傳統的位置。Swoosh 標誌被倒置並貼近中底，以亮面飾面與周圍的紋理表面區分開來。這種光澤變化既能保持標誌清晰可見，又能維持整體的純色外觀。鞋底蘊含最多個人細節，中底的三角形開口展露出一塊印有「JA」字樣的透明板。在腳下，Morant 的球衣號碼以多排形式橫跨外底的大部分區域。乍看之下，數字融入了鞋底紋理之中，但仔細觀察抓地圖案便會發現這份巧思。「Triple White」亦成為 Morant 系列的固定配置，Ja 4 是連續第 3 款採用該配色的簽名鞋款。Nike 官方將此版本列為 White/Cobalt Bliss。設置提醒，在 Hypebeast Drops 上搶先了解最新發售資訊。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2027%2F01%2FNike-Ja-4-Triple-White-IM4135-101-Release-Info.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2027/1/nike-ja-4-triple-white-im4135-101-release-info",
+   "lang": "zh",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Ja Morant Welcomes the New Year With a Nike Ja 4 \"Triple White\" Release",
+   "source": "Hypebeast",
+   "date": "2027-01-01",
+   "content": "Name: Nike Ja 4 “Triple White”Colorway: White/Cobalt BlissSKU: IM4135-101MSRP: $130 USDRelease Date: January 1, 2027Where to Buy: NikeThe Nike Ja 4 \"Triple White\" strips Ja Morant's latest signature shoe down to its shapes and textures. With color largely out of the picture, the focus moves to a sculpted upper, an inverted Swoosh and a series of personal details built into the sole.Texture does most of the visual work on the upper, where raised diamonds repeat across nearly the entire surface. A busier palette could easily compete with the pattern, but the white finish lets light and shadow define each ridge. The result gives the shoe dimension without relying on contrasting panels.Nike's branding takes a less conventional position along the sidewall. The Swoosh is flipped and set close to the midsole, with a glossy finish separating it from the textured surface around it. That shift in ",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F29%2FNike-Ja-4-Triple-White-IM4135-101-Release-Info.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2026/12/nike-ja-4-triple-white-im4135-101-release-info",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 3,
    "title": "Vans 釋出 Skate Loafer 全新大膽「2-Tone Pink/Black」配色",
    "source": "Hypebeast 中文",
    "date": "2026-12-31",
@@ -41,7 +67,7 @@
    ]
   },
   {
-   "id": 2,
+   "id": 4,
    "title": "Vans 帶領重返 1977 年推出全新 Premium Old Skool 36 鞋款",
    "source": "Hypebeast 中文",
    "date": "2026-12-31",
@@ -54,7 +80,7 @@
    ]
   },
   {
-   "id": 3,
+   "id": 5,
    "title": "Larry June 攜手 adidas 打造全新鱷魚皮紋 Rod Laver",
    "source": "Hypebeast 中文",
    "date": "2026-12-31",
@@ -67,7 +93,7 @@
    ]
   },
   {
-   "id": 4,
+   "id": 6,
    "title": "Vans Updates the Skate Loafer in a Bold \"2-Tone Pink/Black\" Colorway",
    "source": "Hypebeast",
    "date": "2026-12-31",
@@ -81,7 +107,7 @@
    ]
   },
   {
-   "id": 5,
+   "id": 7,
    "title": "Vans Rewinds to 1977 for the New Premium Old Skool 36 Duo",
    "source": "Hypebeast",
    "date": "2026-12-31",
@@ -94,7 +120,7 @@
    ]
   },
   {
-   "id": 6,
+   "id": 8,
    "title": "Larry June Gives the adidas Rod Laver a Croc-Textured Makeover",
    "source": "Hypebeast",
    "date": "2026-12-31",
@@ -107,7 +133,7 @@
    ]
   },
   {
-   "id": 7,
+   "id": 9,
    "title": "Young Thug 旗下 SP5DER 推出 adidas Superstar 最新「Snakeskin」配色，連貝殼頭亦佈滿蛇皮紋理",
    "source": "Hypebeast 中文",
    "date": "2026-12-30",
@@ -120,7 +146,7 @@
    ]
   },
   {
-   "id": 8,
+   "id": 10,
    "title": "Star Wars x adidas 為 Superstar 帶來「Darth Vader」裝甲升級",
    "source": "Hypebeast 中文",
    "date": "2026-12-30",
@@ -133,7 +159,7 @@
    ]
   },
   {
-   "id": 9,
+   "id": 11,
    "title": "OTW by Vans x Satoshi Nakamoto 聯乘 Era 95 最新配色「Tropical Orange」發佈",
    "source": "Hypebeast 中文",
    "date": "2026-12-30",
@@ -146,7 +172,7 @@
    ]
   },
   {
-   "id": 10,
+   "id": 12,
    "title": "ASICS GEL-DS Trainer SP 攜兩款純色配色再度回歸",
    "source": "Hypebeast 中文",
    "date": "2026-12-30",
@@ -159,7 +185,7 @@
    ]
   },
   {
-   "id": 11,
+   "id": 13,
    "title": "Young Thug's SP5DER Covers the adidas Superstar \"Snakeskin\" in Scales, Shell Toe Included",
    "source": "Hypebeast",
    "date": "2026-12-30",
@@ -172,7 +198,7 @@
    ]
   },
   {
-   "id": 12,
+   "id": 14,
    "title": "'Star Wars' x adidas Give the Superstar a \"Darth Vader\" Armor Overhaul",
    "source": "Hypebeast",
    "date": "2026-12-30",
@@ -185,7 +211,7 @@
    ]
   },
   {
-   "id": 13,
+   "id": 15,
    "title": "OTW by Vans x Satoshi Nakamoto Cover the Era 95 \"Tropical Orange\" in Palm Trees",
    "source": "Hypebeast",
    "date": "2026-12-30",
@@ -198,7 +224,7 @@
    ]
   },
   {
-   "id": 14,
+   "id": 16,
    "title": "ASICS GEL-DS Trainer SP Returns for a Monochromatic Encore",
    "source": "Hypebeast",
    "date": "2026-12-30",
@@ -211,7 +237,7 @@
    ]
   },
   {
-   "id": 15,
+   "id": 17,
    "title": "New Balance Dresses the Made in UK Allerdale in Triple \"Black Leather\"",
    "source": "Hypebeast",
    "date": "2026-12-30",
@@ -225,20 +251,7 @@
    ]
   },
   {
-   "id": 16,
-   "title": "This Air Max Pair Welcomes a Clean New Chapter for R9's Legacy",
-   "source": "Highsnobiety",
-   "date": "2026-12-30",
-   "content": "The Nike Air Max Joga Bonito White/Metallic Gold continues Nike’s push to make archive football silhouettes ready for lifestyle rotations.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/nike-air-max-joga-bonito-white-gold/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 17,
+   "id": 18,
    "title": "SOMEWHERE 開放親友限定版 Reebok Workout Plus 抽籤活動",
    "source": "Hypebeast 中文",
    "date": "2026-12-29",
@@ -251,7 +264,7 @@
    ]
   },
   {
-   "id": 18,
+   "id": 19,
    "title": "Onitsuka Tiger 為 MEXICO 66 打造羊年專屬絨毛設計",
    "source": "Hypebeast 中文",
    "date": "2026-12-29",
@@ -262,7 +275,7 @@
    "relatedBrands": []
   },
   {
-   "id": 19,
+   "id": 20,
    "title": "Air Jordan OG 最新「Valentine’s Day」綻放「University Red」浪漫氣息",
    "source": "Hypebeast 中文",
    "date": "2026-12-29",
@@ -276,7 +289,7 @@
    ]
   },
   {
-   "id": 20,
+   "id": 21,
    "title": "JAH JAH 重新演繹 adidas Harden Vol. 11",
    "source": "Hypebeast 中文",
    "date": "2026-12-29",
@@ -287,17 +300,6 @@
    "relatedBrands": [
     "ADIDAS"
    ]
-  },
-  {
-   "id": 21,
-   "title": "Nude Project 與 Sebago 為 Ranger 鞋款點綴櫻桃細節",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-29",
-   "content": "名稱：Nude Project x Sebago Campsides Ranger配色：粉色/酒紅/啡色SKU：待定建議零售價：待定發售日期：現已發售購買渠道：Nude Project繼 2025 年首度合作大獲成功後，Nude Project 與 Sebago 再次攜手展開鞋履企劃的第二章。這個巴塞隆拿街頭品牌再次重新演繹 Sebago Campsides 系列標誌性的 Ranger 輪廓，為這款美國傳統經典注入隨性態度。最新版本以溫暖的三色麂皮為這雙粗獷的莫卡辛鞋注入新鮮感。柔軟的粉紅色覆蓋鞋面與鞋跟提環，深酒紅色則包覆鞋領與鞋眼片。濃郁的啡色麂皮包覆下半部以穩固鞋面，並搭載厚實的淺啡色凸紋外底。俐落的白色對比縫線勾勒出鞋頭輪廓，配以斑點啡色鞋帶、銀色鞋眼及低調的 Nude Project 側面編織標籤。深色鞋墊上印有雙方品牌標誌，而標誌性的櫻桃造型吊飾則為 Nude Project 的創意世界增添了一絲玩味點綴。為慶祝是次發布，雙方打造了以復古平面廣告為靈感的企劃。這場視覺敘事以一張復古海報為核心，將永恆造型與詼諧標語「你的父親在 1987 年穿著，你的心上人在 2027 年穿著」完美結合。這句略帶戲謔的標語突顯了 Ranger 鞋款的持久魅力，展現出這款經典輪廓如何輕鬆跨越世代與風格。 View this post on InstagramA post shared by NUDE PROJECT (@nudeproject) Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fnude-project-x-sebago-capsides-ranger-collab-release-info-0000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/nude-project-sebago-capsides-ranger-collaboration-release-info",
-   "lang": "zh",
-   "relatedBrands": []
   },
   {
    "id": 22,
@@ -339,19 +341,6 @@
   },
   {
    "id": 25,
-   "title": "JAH JAH Takes On the adidas Harden Vol. 11",
-   "source": "Hypebeast",
-   "date": "2026-12-29",
-   "content": "Name: JAH JAH x adidas Harden Vol. 11Colorway: Core Black/Team Collegiate Red-YellowSKU: LB9018MSRP: $160 USDRelease Date: January 1, 2027Where to Buy: adidasThe JAH JAH x adidas Harden Vol. 11 marks one of the very first collaborative takes on James Harden's newest signature basketball shoe. Bringing Pan-African motifs to the court, the partnership delivers a bold visual rework of the silhouette.As adidas Basketball deepens its roster of creative partners, JAH JAH steps onto the hardwood to reinterpret Harden's latest model. Dressed in an official \"Core Black/Team Collegiate Red-Yellow\" colorway, the Paris-based creative studio drenches the shoe's molded synthetic cage in a flowing gradient of green, yellow, orange, and red.The warm-toned overlay cuts sharply against the dark foundation, drawing attention to the sneaker's sweeping geometry without altering its core build. Co-branded JAH",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F29%2Fjah-jah-studio-adidas-harden-vol-11-lb9018-collaboration-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/jah-jah-studio-adidas-harden-vol-11-lb9018-collaboration-release-info",
-   "lang": "en",
-   "relatedBrands": [
-    "ADIDAS"
-   ]
-  },
-  {
-   "id": 26,
    "title": "Nike Introduces the Flyknit RNR for a New Generation",
    "source": "Nice Kicks",
    "date": "2026-12-29",
@@ -364,7 +353,7 @@
    ]
   },
   {
-   "id": 27,
+   "id": 26,
    "title": "Nike’s Doernbecher Freestyle 2026 Collection Continues a Legacy of Giving Back",
    "source": "Nice Kicks",
    "date": "2026-12-27",
@@ -377,7 +366,7 @@
    ]
   },
   {
-   "id": 28,
+   "id": 27,
    "title": "Stepping Out: What NBA Stars Wore in Their Sneaker Free Agency Debut",
    "source": "Nice Kicks",
    "date": "2026-12-23",
@@ -388,7 +377,7 @@
    "relatedBrands": []
   },
   {
-   "id": 29,
+   "id": 28,
    "title": "PUMA and Another Cotton Lab Bring Back the Deviate Pure NITRO",
    "source": "Nice Kicks",
    "date": "2026-12-22",
@@ -401,7 +390,7 @@
    ]
   },
   {
-   "id": 30,
+   "id": 29,
    "title": "Hartcopy Flips the Polka Dots on Its adidas Hyperboost Run",
    "source": "Nice Kicks",
    "date": "2026-12-21",
@@ -414,7 +403,7 @@
    ]
   },
   {
-   "id": 31,
+   "id": 30,
    "title": "Friday Finds: MTA Air Max 95s, a $100 Satoshi Alternative and $500 New Balances",
    "source": "Nice Kicks",
    "date": "2026-12-18",
@@ -427,7 +416,7 @@
    ]
   },
   {
-   "id": 32,
+   "id": 31,
    "title": "247 and PUMA Return With the Deviate NITRO Elite 4 and Deviate Pure NITRO",
    "source": "Nice Kicks",
    "date": "2026-12-17",
@@ -440,7 +429,7 @@
    ]
   },
   {
-   "id": 33,
+   "id": 32,
    "title": "The Best Nike Vomero Styles for Every Rotation",
    "source": "Nice Kicks",
    "date": "2026-12-17",
@@ -453,7 +442,7 @@
    ]
   },
   {
-   "id": 34,
+   "id": 33,
    "title": "Buyer’s Guide: The Best Nike Air Force 1s Available Right Now",
    "source": "Nice Kicks",
    "date": "2026-12-15",
