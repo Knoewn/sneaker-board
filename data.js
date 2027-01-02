@@ -1,5 +1,5 @@
 window.SNEAKER_DATA = {
- "updatedAt": "2027-01-02 12:19",
+ "updatedAt": "2027-01-02 22:58",
  "sources": {
   "releases": "Sole Retriever (JSON-LD)",
   "news": [
@@ -16,7 +16,6 @@ window.SNEAKER_DATA = {
  ],
  "brands": [
   "ADIDAS",
-  "ASICS",
   "JORDAN",
   "NEW BALANCE",
   "NIKE",
@@ -28,6 +27,32 @@ window.SNEAKER_DATA = {
  "news": [
   {
    "id": 1,
+   "title": "Nike Air Max Joga Bonito 呈現變色龍效果",
+   "source": "Hypebeast 中文",
+   "date": "2027-01-02",
+   "content": "名稱：Nike Air Max Joga Bonito「Iridescent/Black」配色：Multi-ColorSKU：JA7697-920建議零售價：$190 美元發售日期：2027 年春季購買地點：NikeNike 憑藉這款大膽的 Air Max Joga Bonito，重拾其足球故事的黃金時代。這款混合鞋型受 2000 年代由 Ronaldo 主演的企劃啟發，為其「play beautifully」的理念注入新意。Swoosh 從 1998 年的 Mercurial 足球鞋汲取靈感，將其流線型輪廓重塑為現代生活風格跑鞋。幻彩效果奠定鞋面基調。平滑的合成物料外殼在光線變化下，於 Racer Blue、水綠色和 Court Purple 之間變幻。縫製的黑色飾邊勾勒出從鞋頭至鞋跟的羅紋線條，在閃亮表面上刻畫出流暢動感。靠近鞋領處，立體的 Swoosh 隱藏於彎曲的接縫中。斑點抽繩鞋帶及橢圓形鞋舌標誌，完善了整體俐落的設計。鮮明的對比延續至鞋內與鞋底。黑色鞋墊飾有傾斜的金屬銀色標誌，啞黑色中底則為閃亮的外部帶來沉穩感。透明 Air 氣墊貫穿前掌與鞋跟，外露的後置氣墊增加視覺層次。下方設有凹槽橡膠外底，露出深色半透明中底穩定片，為日常穿搭注入比賽日活力。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2027%2F01%2Fnike-air-max-joga-bonito-iridescentblack-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2027/1/nike-air-max-joga-bonito-iridescent-black-ja7697-920-release-info",
+   "lang": "zh",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Nike 為情人節將 Air Force 1 腳跟標籤重塑為蠟封信封",
+   "source": "Hypebeast 中文",
+   "date": "2027-01-02",
+   "content": "名稱： Nike Air Force 1 Low「Valentine’s Day」配色： Sail/Multi-Color-Barely Grape-SailSKU： JF1977-119建議零售價： 待定發售日期： 2027 年發售地點： Nike繼早前充滿個性氛圍的「Black/Metallic Gold-Challenge Red」Air Force 1 Low「Valentine's Day」後，Nike 為其 2027 年節日陣容增添了一款更柔和甜美的選擇。此女裝 Air Force 1 Low「Valentine's Day」採用「Sail/Multi-Color-Barely Grape-Sail」配色，並以鞋面上低調的米白至粉紅漸變效果，取代了黑色版本的漆皮光澤與紅色心形標籤。浪漫細節雖小卻見心思。鞋頭佈滿微小的心形鏤空設計，並選擇性地點綴於中足面板下方。同時，亮面的米白緞面 Swoosh 標誌為啞面皮革增添了一抹精緻光澤；配搭的「Sail」扁平鞋帶穿過小型緞帶蝴蝶結，取代了傳統的金屬鞋帶扣。而帶有軟墊的 Sail 色內襯內，鞋墊上更印有淡淡的粉彩多色圖案。在腳跟位置，一塊帶有凹壓 Swoosh 標誌的軟墊蠟封風格標籤取代了常見的腳跟標誌，而中底則保留了同色系的經典「AIR」字樣。鞋盒內的配件同樣豐富，包括一張印有心形圖案與 Air Force 1 手稿的素描風格設計卡，以及附有心形吊飾的黑色絲帶和備用黑色鞋帶，讓穿著者能隨心從甜美造型切換至更具個性的風格。設定提醒，緊貼 Hypebeast Drops 搶先了解即將發售的新品。 Click here to view full gallery at Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2027%2F01%2Fnike-air-force-1-low-valentines-day-sail-multi-color-barely-grape-sail-jf1977-119-official-images-release-info-0.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/zh/2027/1/nike-air-force-1-low-valentines-day-sail-multi-color-barely-grape-sail-jf1977-119-official-images-release-info",
+   "lang": "zh",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 3,
    "title": "Nike Mind 001 全新「Bright Crimson」配色配備 Volt 泡棉凸點引人矚目",
    "source": "Hypebeast 中文",
    "date": "2027-01-02",
@@ -40,7 +65,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 2,
+   "id": 4,
    "title": "Nike 為 Kobe 5 Protro 打造全新費城主題配色",
    "source": "Hypebeast 中文",
    "date": "2027-01-02",
@@ -53,7 +78,33 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 3,
+   "id": 5,
+   "title": "The Nike Air Max Joga Bonito Goes Full Chameleon",
+   "source": "Hypebeast",
+   "date": "2027-01-02",
+   "content": "Name: Nike Air Max Joga Bonito “Iridescent/Black”Colorway: Multi-ColorSKU: JA7697-920MSRP: $190 USDRelease Date: Spring 2027Where to Buy: NikeNike revisits its golden era of football storytelling with a bold take on the Air Max Joga Bonito. Inspired by the 2000s campaign starring Ronaldo, this hybrid puts a fresh spin on its “play beautifully” ethos. Drawing cues from the 1998 Mercurial cleat, the Swoosh reshapes its sleek profile into a modern lifestyle runner.Iridescent drama anchors the upper. A smooth synthetic shell shifts between Racer Blue, teal, and Court Purple under changing light. Stitched black trim traces ribbed lines from toe to heel, carving fluid motion across the luminous surface. Near the collar, a raised Swoosh tucks into the curved seam. Speckled cord laces and an oval tongue badge complete the crisp finish.That sharp contrast continues inside and underfoot. Black ins",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2027%2F01%2F02%2Fnike-air-max-joga-bonito-iridescentblack-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2027/1/nike-air-max-joga-bonito-iridescent-black-ja7697-920-release-info",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 6,
+   "title": "Nike Reworks the Air Force 1 Heel Tab Into a Wax-Sealed Envelope for Valentines Day",
+   "source": "Hypebeast",
+   "date": "2027-01-02",
+   "content": "Name: Nike Air Force 1 Low “Valentine’s Day”Colorway: Sail/Multi-Color-Barely Grape-SailSKU: JF1977-119MSRP: TBCRelease Date: 2027Where to Buy: NikeFollowing the moody \"Black/Metallic Gold-Challenge Red\" Air Force 1 Low \"Valentine's Day,\" Nike is adding a softer, sweeter option to its 2027 holiday lineup. The women's Air Force 1 Low \"Valentine's Day\" comes in a \"Sail/Multi-Color-Barely Grape-Sail\" palette, swapping the black pair's patent shine and red heart tab for a subtle, off-white-to-pink gradient across the upper.The romantic details are small but deliberate. Tiny heart-shaped cutouts are mixed across the toe box, dotted selectively beneath the midfoot paneling. Meanwhile, glossy, off-white satin Swooshes add a delicate sheen against the matte leather, echoed by matching \"Sail\" flat laces threaded through small folded satin ribbon bows in place of traditional metal dubraes, while t",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2027%2F01%2F02%2Fnike-air-force-1-low-valentines-day-sail-multi-color-barely-grape-sail-jf1977-119-official-images-release-info-0.jpg?w=800&cbr=1&q=90&fit=max",
+   "link": "https://hypebeast.com/2027/1/nike-air-force-1-low-valentines-day-sail-multi-color-barely-grape-sail-jf1977-119-official-images-release-info",
+   "lang": "en",
+   "relatedBrands": [
+    "NIKE"
+   ]
+  },
+  {
+   "id": 7,
    "title": "The Nike Mind 001 \"Bright Crimson\" Makes Waves With Volt Foam Nodes",
    "source": "Hypebeast",
    "date": "2027-01-02",
@@ -66,7 +117,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 4,
+   "id": 8,
    "title": "Nike Gives the Kobe 5 Protro a Philly Homecoming",
    "source": "Hypebeast",
    "date": "2027-01-02",
@@ -79,7 +130,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 5,
+   "id": 9,
    "title": "GALLERY DEPT. 推出首款自家運動鞋 Thomas Sneaker「Black Flames」",
    "source": "Hypebeast 中文",
    "date": "2027-01-01",
@@ -92,7 +143,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 6,
+   "id": 10,
    "title": "一鞋兩穿：PUMA Speedcat 最新「Year of the Goat」鞋款加入可拆式設計",
    "source": "Hypebeast 中文",
    "date": "2027-01-01",
@@ -105,7 +156,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 7,
+   "id": 11,
    "title": "Ja Morant 以 Nike Ja 4「Triple White」鞋款迎接新年",
    "source": "Hypebeast 中文",
    "date": "2027-01-01",
@@ -118,7 +169,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 8,
+   "id": 12,
    "title": "GALLERY DEPT. Goes Solo With the Thomas Sneaker “Black Flames”",
    "source": "Hypebeast",
    "date": "2027-01-01",
@@ -131,7 +182,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 9,
+   "id": 13,
    "title": "Two Looks in One: The PUMA Speedcat \"Year of the Goat\" Goes Detachable",
    "source": "Hypebeast",
    "date": "2027-01-01",
@@ -144,7 +195,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 10,
+   "id": 14,
    "title": "The Air Jordan 6 Returns to Black and Gold for the \"Year of the Goat\"",
    "source": "Hypebeast",
    "date": "2027-01-01",
@@ -158,7 +209,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 11,
+   "id": 15,
    "title": "Ja Morant Welcomes the New Year With a Nike Ja 4 \"Triple White\" Release",
    "source": "Hypebeast",
    "date": "2027-01-01",
@@ -171,7 +222,20 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 12,
+   "id": 16,
+   "title": "This Jordan 3 Is a Stealthy Start to 2027",
+   "source": "Highsnobiety",
+   "date": "2027-01-01",
+   "content": "Tinker Hatfield’s 1988 court icon enters the new year with a shadow-heavy twist: the Air Jordan 3 Utility Black/Fire Red.",
+   "image": "",
+   "link": "https://www.highsnobiety.com/p/air-jordan-3-utility-black/",
+   "lang": "en",
+   "relatedBrands": [
+    "JORDAN"
+   ]
+  },
+  {
+   "id": 17,
    "title": "Vans 釋出 Skate Loafer 全新大膽「2-Tone Pink/Black」配色",
    "source": "Hypebeast 中文",
    "date": "2026-12-31",
@@ -184,7 +248,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 13,
+   "id": 18,
    "title": "Vans 帶領重返 1977 年推出全新 Premium Old Skool 36 鞋款",
    "source": "Hypebeast 中文",
    "date": "2026-12-31",
@@ -197,7 +261,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 14,
+   "id": 19,
    "title": "Larry June 攜手 adidas 打造全新鱷魚皮紋 Rod Laver",
    "source": "Hypebeast 中文",
    "date": "2026-12-31",
@@ -210,7 +274,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 15,
+   "id": 20,
    "title": "Vans Updates the Skate Loafer in a Bold \"2-Tone Pink/Black\" Colorway",
    "source": "Hypebeast",
    "date": "2026-12-31",
@@ -224,7 +288,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 16,
+   "id": 21,
    "title": "Vans Rewinds to 1977 for the New Premium Old Skool 36 Duo",
    "source": "Hypebeast",
    "date": "2026-12-31",
@@ -237,7 +301,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 17,
+   "id": 22,
    "title": "Larry June Gives the adidas Rod Laver a Croc-Textured Makeover",
    "source": "Hypebeast",
    "date": "2026-12-31",
@@ -250,7 +314,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 18,
+   "id": 23,
    "title": "Young Thug 旗下 SP5DER 推出 adidas Superstar 最新「Snakeskin」配色，連貝殼頭亦佈滿蛇皮紋理",
    "source": "Hypebeast 中文",
    "date": "2026-12-30",
@@ -263,7 +327,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 19,
+   "id": 24,
    "title": "Star Wars x adidas 為 Superstar 帶來「Darth Vader」裝甲升級",
    "source": "Hypebeast 中文",
    "date": "2026-12-30",
@@ -276,33 +340,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 20,
-   "title": "OTW by Vans x Satoshi Nakamoto 聯乘 Era 95 最新配色「Tropical Orange」發佈",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-30",
-   "content": "鞋款：OTW by VANS x SATOSHI NAKAMOTO ERA 95「Tropical Orange」配色：「Tropical Orange」型號：有待確認建議售價：$195 美元發售日期：2027 年購買點：Vans繼全黑色的「Lucky Charm」Era 95 與深藍色撕裂設計的 Era 95 Gems 之後，OTW by Vans 與 Satoshi Nakamoto 再度合作推出聯乘 Era 95，今次則換上「Tropical Orange」配色。與深藍色版本相同，這款新作亦採用磨損設計，會展露出內層的棋盤格紋。「Tropical Orange」配色一開始已呈現仿舊效果，將橙色帆布鞋面結合破損細節與黑色棕櫚樹圖案，邊緣磨毛、泡棉外露及刻意撕裂的帆布，均強調了穿著過的復古感。雙方的標誌性裝飾同樣回歸。與粗獷的仿舊結構形成對比的是，鞋領邊緣、鞋面縫線及鞋頭均點綴了彩色水鑽，黑色的珠飾則固定於褪色米色鞋帶的底部。鞋舌上的白色 Satoshi Nakamoto 刺繡標誌則以寬鬆的手寫字體呈現。鞋底部分配備印有 Vans 棋盤格紋的泛黃橡膠中底，「Satoshi Nakamoto」的字樣逐字顯示於每個方格內。泛黃的側邊及磨損的鞋頭令復古效果更臻完美。在底部，半透明生膠窩夫大底分別展現出大型的手寫「Satoshi」與「Nakamoto」字樣；鞋墊印有 OTW by Vans 與 Satoshi Nakamoto 的聯乘標誌，兩側則飾有經典的 Vans 旗幟標籤。設定提醒，緊貼 Hypebeast Drops 掌握最新發售情報。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fotw-by-vans-x-satoshi-nakamoto-era-95-tropical-orange-collaboration-official-images-release-info-0.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/otw-by-vans-x-satoshi-nakamoto-era-95-tropical-orange-collaboration-official-images-release-info",
-   "lang": "zh",
-   "relatedBrands": [
-    "VANS"
-   ]
-  },
-  {
-   "id": 21,
-   "title": "ASICS GEL-DS Trainer SP 攜兩款純色配色再度回歸",
-   "source": "Hypebeast 中文",
-   "date": "2026-12-30",
-   "content": "鞋款名稱： ASICS GEL-DS TRAINER SP配色： White, Olive型號： 1203B482-100, 1203B482-020建議售價： $130 美元發售日期： 2027 年 1 月 1 日購買點： ASICSASICS 再次擴展其主打女性市場的鞋履系列，於 2027 年初帶回以芭蕾為靈感的 GEL-DS Trainer SP。這款混合輪廓鞋型於 2026 年早些時候與 Gohar World 的聯乘系列中首度亮相，透過當代的 balletcore（芭蕾風）美學，重新演繹經典的 GEL-Trainer DS 14。繼 9 月推出黑色、銀色和奶油色的三款配色後，這家日本運動服飾品牌繼續將這款低筒重新設計的鞋款鞏固為其生活風格產品線的核心一員。即將發售的新作採用了從頭到腳的同色系搭配，帶來兩款純色配色：白色和橄欖綠色。清新的白色版本以明亮統一的飾面覆蓋整個外觀，突顯其流線型的比例與立體的線條。另一款則走向更大地的風格，橄欖綠配色將鞋面和鞋底單元包裹在柔和的綠色調中，專為低調的日常穿搭而設。兩個版本均保留了 DS 14 專業跑鞋的基礎，同時散發出一種優雅、適合休閒運動場合的美學。ASICS GEL-DS Trainer SP「White」和「Olive」的定價為 $130 美元，預計將於 2027 年 1 月 1 日透過官方 ASICS 網上商店及指定零售商發售。 Click here to view full gallery at Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Fasics-gel-ds-trainer-sp-1203b482-100-release-info-0000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/zh/2026/12/asics-gel-ds-trainer-sp-1203b482-100-release-info",
-   "lang": "zh",
-   "relatedBrands": [
-    "ASICS"
-   ]
-  },
-  {
-   "id": 22,
+   "id": 25,
    "title": "Young Thug's SP5DER Covers the adidas Superstar \"Snakeskin\" in Scales, Shell Toe Included",
    "source": "Hypebeast",
    "date": "2026-12-30",
@@ -315,33 +353,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 23,
-   "title": "'Star Wars' x adidas Give the Superstar a \"Darth Vader\" Armor Overhaul",
-   "source": "Hypebeast",
-   "date": "2026-12-30",
-   "content": "Name: Star Wars x adidas Superstar “Darth Vader”Colorway: Black/Red/WhiteSKU: TBCMSRP: TBCRelease Date: Spring 2027Where to Buy: adidas and select retailersThe Star Wars x adidas Superstar \"Darth Vader\" is officially set to land in Spring 2027. Timed for the 50th anniversary of A New Hope, the special-edition shell-toe brings one of cinema's most recognizable villains back to the Three Stripes roster.Mirroring the texture of Darth Vader's cybernetic suit, the upper relies on black quilted leather paired directly with a matching black rubber shell toe. Glossy black patent leather heel pulls stamped with debossed Star Wars logos introduce subtle shine at the back, complemented by an embossed Darth Vader graphic positioned along the rear lateral panel.Sharp red and white 3-Stripes slice across the dark base as a direct callout to Vader's lightsaber. Finer details round out the commemorative",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F30%2Fstar-wars-adidas-superstar-darth-vader-collab-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/star-wars-adidas-superstar-darth-vader-collab-release-info",
-   "lang": "en",
-   "relatedBrands": [
-    "ADIDAS"
-   ]
-  },
-  {
-   "id": 24,
-   "title": "OTW by Vans x Satoshi Nakamoto Cover the Era 95 \"Tropical Orange\" in Palm Trees",
-   "source": "Hypebeast",
-   "date": "2026-12-30",
-   "content": "Name: OTW by VANS x SATOSHI NAKAMOTO ERA 95 “Tropical Orange”Colorway: “Tropical Orange”SKU: TBCMSRP: $195 USDRelease Date: 2027Where to Buy: VansBuilding on its blacked-out “Lucky Charm” Era 95 release and the tearaway navy Era 95 Gems, OTW by Vans and Satoshi Nakamoto reunite for another collaborative Era 95, but this time, featuring a “Tropical Orange” colorway.Like the navy variant, this new iteration is designed to wear away, revealing a checkerboard underlay. \"Tropical Orange\" colorway is built to look worn in from the start, pairing orange-hued canvas uppers with distressed detailing, black palm tree graphics, leaning into a lived-in look with frayed edges, exposed foam and deliberately torn canvas.The duo's signature embellishments return as well. Contrasting the raw, lived-in construction, multicolored rhinestones line the collars, follow the upper stitch lines, and scatter acro",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F30%2Fotw-by-vans-x-satoshi-nakamoto-era-95-tropical-orange-collaboration-official-images-release-info-0.jpg?w=800&cbr=1&q=90&fit=max",
-   "link": "https://hypebeast.com/2026/12/otw-by-vans-x-satoshi-nakamoto-era-95-tropical-orange-collaboration-official-images-release-info",
-   "lang": "en",
-   "relatedBrands": [
-    "VANS"
-   ]
-  },
-  {
-   "id": 25,
+   "id": 26,
    "title": "Nike Introduces the Flyknit RNR for a New Generation",
    "source": "Nice Kicks",
    "date": "2026-12-29",
@@ -354,7 +366,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 26,
+   "id": 27,
    "title": "Nike’s Doernbecher Freestyle 2026 Collection Continues a Legacy of Giving Back",
    "source": "Nice Kicks",
    "date": "2026-12-27",
@@ -367,7 +379,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 27,
+   "id": 28,
    "title": "Stepping Out: What NBA Stars Wore in Their Sneaker Free Agency Debut",
    "source": "Nice Kicks",
    "date": "2026-12-23",
@@ -378,7 +390,7 @@ window.SNEAKER_DATA = {
    "relatedBrands": []
   },
   {
-   "id": 28,
+   "id": 29,
    "title": "PUMA and Another Cotton Lab Bring Back the Deviate Pure NITRO",
    "source": "Nice Kicks",
    "date": "2026-12-22",
@@ -391,7 +403,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 29,
+   "id": 30,
    "title": "Hartcopy Flips the Polka Dots on Its adidas Hyperboost Run",
    "source": "Nice Kicks",
    "date": "2026-12-21",
@@ -404,7 +416,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 30,
+   "id": 31,
    "title": "Friday Finds: MTA Air Max 95s, a $100 Satoshi Alternative and $500 New Balances",
    "source": "Nice Kicks",
    "date": "2026-12-18",
@@ -417,7 +429,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 31,
+   "id": 32,
    "title": "247 and PUMA Return With the Deviate NITRO Elite 4 and Deviate Pure NITRO",
    "source": "Nice Kicks",
    "date": "2026-12-17",
@@ -430,7 +442,7 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 32,
+   "id": 33,
    "title": "The Best Nike Vomero Styles for Every Rotation",
    "source": "Nice Kicks",
    "date": "2026-12-17",
@@ -443,39 +455,13 @@ window.SNEAKER_DATA = {
    ]
   },
   {
-   "id": 33,
+   "id": 34,
    "title": "Buyer’s Guide: The Best Nike Air Force 1s Available Right Now",
    "source": "Nice Kicks",
    "date": "2026-12-15",
    "content": "Few sneakers have stood the test of time quite like the Nike Air Force 1. Since its debut in 1982, the silhouette has evolved… The post Buyer’s Guide: The Best Nike Air Force 1s Available Right Now appeared first on Nice Kicks .",
    "image": "https://www.nicekicks.com/files/2026/12/IMG_4472-e1796932425812.jpg",
    "link": "https://www.nicekicks.com/best-nike-air-force-1-buyers-guide/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 34,
-   "title": "Why Is Nike ACG Making Hockey Jerseys for a Small Italian Town?",
-   "source": "Highsnobiety",
-   "date": "2026-12-11",
-   "content": "A weekend in Cortina d'Ampezzo with the new Lava Flow Ultralight puffer.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/whats-nike-acg-doing-at-an-italian-hockey-game/",
-   "lang": "en",
-   "relatedBrands": [
-    "NIKE"
-   ]
-  },
-  {
-   "id": 35,
-   "title": "Nike Serves Up a Bowl of 3D-Printed Oatmeal",
-   "source": "Highsnobiety",
-   "date": "2026-12-11",
-   "content": "The Air Max 1000 has been built out in several generations. Refining the sculptural blueprint for better wearability, Nike drops the Nike Air Max 1000.3 Oat.",
-   "image": "",
-   "link": "https://www.highsnobiety.com/p/nike-air-max-1000-oat/",
    "lang": "en",
    "relatedBrands": [
     "NIKE"
